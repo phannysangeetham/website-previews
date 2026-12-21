@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Huntsville Auto &amp; Truck Salvage | Concept Redesign</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121110;--bg2:#1a1816;--card:#211e1b;--line:#33302c;--rust:#d0582a;--rust2:#f07a3f;--amber:#f0b429;--text:#f1ece6;--muted:#a09a92}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"IBM Plex Sans",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.blk{font-family:"Archivo Black",sans-serif;font-weight:400;letter-spacing:-.01em}
+.mono{font-family:"IBM Plex Mono",monospace}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.concept{font-size:12px;text-align:center;padding:7px 12px;background:#0b0a09;color:#857e76;border-bottom:1px solid var(--line)}
+/* hazard stripe */
+.hazard{height:10px;background:repeating-linear-gradient(-45deg,var(--amber) 0 14px,#121110 14px 28px)}
+
+header{position:sticky;top:0;z-index:30;background:rgba(18,17,16,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hb{display:flex;align-items:center;justify-content:space-between;height:68px;gap:18px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .sq{width:40px;height:40px;background:var(--rust);display:grid;place-items:center;font-family:"Archivo Black";font-size:15px;color:#121110;clip-path:polygon(0 0,100% 0,100% 75%,75% 100%,0 100%)}
+.logo b{font-family:"Archivo Black";font-size:16px;line-height:1.05}
+.logo small{display:block;font-size:11px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+nav{display:flex;gap:24px;font-weight:600;font-size:14px;color:var(--muted)}
+nav a:hover{color:var(--text)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;font-size:12px;font-weight:700}
+.lang button{background:none;border:0;color:var(--muted);padding:7px 12px;cursor:pointer;font:inherit}
+.lang button.on{background:var(--amber);color:#121110}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:8px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:.2s;font-family:inherit}
+.btn.rust{background:var(--rust);color:#fff}
+.btn.rust:hover{background:var(--rust2)}
+.btn.ghost{border:1px solid var(--line);color:var(--text)}
+.btn.ghost:hover{border-color:var(--amber)}
+
+/* hero: buy/sell switch */
+.hero{padding:64px 0 70px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-80px;width:520px;height:520px;border-radius:50%;background:radial-gradient(var(--rust),transparent 65%);opacity:.22}
+.hero .wrap{position:relative;z-index:1}
+.switch{display:inline-flex;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:5px;margin-bottom:30px}
+.switch button{border:0;background:none;color:var(--muted);font:700 15px "IBM Plex Sans";padding:12px 22px;border-radius:10px;cursor:pointer;transition:.25s}
+.switch button.on{background:var(--rust);color:#fff;box-shadow:0 6px 20px rgba(208,88,42,.35)}
+.hgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,78px);line-height:.98;margin-bottom:20px}
+.hero h1 .hl{color:var(--amber)}
+.hero p.lead{font-size:18px;color:var(--muted);max-width:540px;margin-bottom:28px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chips span{font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+.ticket{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;position:relative}
+.ticket::before{content:"";position:absolute;left:-1px;right:-1px;top:56px;border-top:2px dashed var(--line)}
+.ticket .tt{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-weight:700;height:30px}
+.ticket .tt b{color:var(--amber)}
+.ticket h3{font-family:"Archivo Black";font-size:22px;margin:22px 0 4px}
+.ticket .steps{list-style:none;counter-reset:s;display:grid;gap:12px;margin:16px 0 20px}
+.ticket .steps li{counter-increment:s;display:flex;gap:12px;color:var(--muted);font-size:15px}
+.ticket .steps li::before{content:counter(s);width:26px;height:26px;flex:none;border-radius:50%;background:var(--bg);border:1px solid var(--rust);display:grid;place-items:center;font-size:13px;color:var(--rust2);font-weight:700}
+.ticket .btn{width:100%}
+
+/* parts catalog */
+section{padding:90px 0}
+.eye{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--rust2);margin-bottom:10px;display:block}
+h2{font-size:clamp(32px,4.2vw,52px);line-height:1.02;margin-bottom:14px}
+.sub{color:var(--muted);max-width:600px;font-size:17px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 22px}
+.filters button{border:1px solid var(--line);background:none;color:var(--muted);font:600 14px "IBM Plex Sans";padding:9px 16px;border-radius:999px;cursor:pointer;transition:.2s}
+.filters button.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+.catalog{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.part{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;transition:.25s;position:relative;overflow:hidden}
+.part:hover{transform:translateY(-4px);border-color:var(--rust)}
+.part .tag{font-size:11px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+.part h3{font-family:"Archivo Black";font-size:19px;margin:8px 0 6px}
+.part .price{font-family:"IBM Plex Mono";color:var(--amber);font-size:14px}
+.part .price.call{color:var(--muted)}
+.part.hide{display:none}
+.part::after{content:"";position:absolute;right:-30px;bottom:-30px;width:90px;height:90px;border-radius:50%;border:12px solid rgba(208,88,42,.08)}
+
+/* we buy cars band */
+.buy{background:linear-gradient(120deg,#2a160d,#1a1816 60%);border-block:1px solid var(--line)}
+.buy .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.cond{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.cond div{padding:16px;border-radius:10px;background:rgba(0,0,0,.25);border:1px solid var(--line);font-weight:700}
+.cond div small{display:block;font-weight:400;color:var(--muted);font-size:13px}
+.truck{font-family:"Archivo Black";font-size:clamp(60px,9vw,120px);line-height:.85;color:transparent;-webkit-text-stroke:2px var(--rust);opacity:.8}
+
+/* warranty receipt */
+.receipt{max-width:560px;margin:40px auto 0;background:#efe9df;color:#2a2622;padding:34px 34px 40px;font-family:"IBM Plex Mono",monospace;font-size:14px;position:relative;box-shadow:0 30px 60px rgba(0,0,0,.5);transform:rotate(-1deg)}
+.receipt::after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:12px;background:linear-gradient(-45deg,transparent 8px,#efe9df 0) 0 0/16px 12px,linear-gradient(45deg,transparent 8px,#efe9df 0) 0 0/16px 12px}
+.receipt h3{font-family:"Archivo Black";font-size:20px;text-align:center;margin-bottom:4px}
+.receipt .c{text-align:center;color:#6a645c;margin-bottom:18px}
+.receipt .l{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed #b9b1a5}
+.receipt .l span:last-child{text-align:right}
+.receipt .tot{margin-top:16px;text-align:center;font-weight:700}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px}
+label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin:14px 0 6px}
+input,select,textarea{width:100%;padding:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit;border-radius:8px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rust)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .btn{width:100%;margin-top:22px}
+.big{font-family:"Archivo Black";font-size:clamp(36px,4.6vw,56px);color:var(--amber);display:block;margin:10px 0}
+.hrs{display:grid;gap:8px;margin:20px 0}
+.hrs div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)}
+.hrs span{color:var(--muted)}
+.map{height:210px;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-top:18px}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(1) invert(.9) sepia(.3)}
+footer{padding:28px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+.fab{display:none}
+@media(max-width:960px){
+  nav{display:none}
+  .hgrid,.buy .wrap,.contact .wrap{grid-template-columns:1fr}
+  .catalog{grid-template-columns:1fr 1fr}
+  section{padding:70px 0}
+  .fab{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:40}
+  header .btn{display:none}
+}
+@media(max-width:520px){.catalog{grid-template-columns:1fr}.switch button{padding:10px 14px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for Huntsville Auto &amp; Truck Salvage. Not the official website.</div>
+<div class="hazard"></div>
+<header><div class="wrap hb">
+  <a href="#" class="logo"><div class="sq">H</div><div><b>Huntsville Auto<br>&amp; Truck Salvage</b></div></a>
+  <nav><a href="#parts" data-i18n="nParts">Parts</a><a href="#sell" data-i18n="nSell">Sell your car</a><a href="#warranty" data-i18n="nWar">Warranty</a><a href="#contact" data-i18n="nCon">Contact</a></nav>
+  <div class="lang"><button class="on" data-l="en">EN</button><button data-l="es">ES</button></div>
+  <a href="tel:+19362938000" class="btn rust">936-293-8000</a>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="switch rv"><button class="on" data-m="buy" data-i18n="sBuy">I need a part</button><button data-m="sell" data-i18n="sSell">I want to sell a car</button></div>
+  <div class="hgrid">
+    <div class="rv">
+      <h1 class="blk" id="h1"></h1>
+      <p class="lead" id="lead"></p>
+      <div class="row"><a href="tel:+19362938000" class="btn rust" data-i18n="call">Call 936-293-8000</a><a href="#contact" class="btn ghost" id="cta2"></a></div>
+      <div class="chips"><span data-i18n="c1">30-day warranty</span><span data-i18n="c2">We pull the parts</span><span data-i18n="c3">Delivery in Texas</span><span>¡Hablamos español!</span></div>
+    </div>
+    <div class="ticket rv">
+      <div class="tt"><span data-i18n="tk">Yard ticket</span><b id="tkMode"></b></div>
+      <h3 id="tkH"></h3>
+      <ol class="steps" id="tkSteps"></ol>
+      <a href="tel:+19362938000" class="btn rust" data-i18n="callNow">Call the yard</a>
+    </div>
+  </div>
+</div></section>
+
+<section id="parts" style="padding-top:30px"><div class="wrap">
+  <div class="rv"><span class="eye" data-i18n="pEye">Parts on the lot</span><h2 class="blk" data-i18n="pH">Original parts, made to last.</h2>
+  <p class="sub" data-i18n="pSub">For individuals and resellers. Call to check what's on the lot. Engines are ordered by year, make and model.</p></div>
+  <div class="filters rv" id="filters">
+    <button class="on" data-f="all" data-i18n="fAll">All</button><button data-f="mech" data-i18n="fMech">Mechanical</button><button data-f="body" data-i18n="fBody">Body</button><button data-f="int" data-i18n="fInt">Interior</button><button data-f="wheel" data-i18n="fWheel">Wheels &amp; power</button>
+  </div>
+  <div class="catalog" id="catalog">
+    <div class="part" data-c="mech"><span class="tag">Mechanical</span><h3>Engines</h3><span class="price call">By year, make &amp; model</span></div>
+    <div class="part" data-c="mech"><span class="tag">Mechanical</span><h3>Transmissions</h3><span class="price call">Call to check stock</span></div>
+    <div class="part" data-c="mech"><span class="tag">Mechanical</span><h3>Starters</h3><span class="price call">Call to check stock</span></div>
+    <div class="part" data-c="mech"><span class="tag">Mechanical</span><h3>A/C compressors</h3><span class="price call">Call to check stock</span></div>
+    <div class="part" data-c="mech"><span class="tag">Mechanical</span><h3>Fuel pumps</h3><span class="price call">Call to check stock</span></div>
+    <div class="part" data-c="body"><span class="tag">Body</span><h3>Headlights</h3><span class="price">From $75</span></div>
+    <div class="part" data-c="body"><span class="tag">Body</span><h3>Doors</h3><span class="price call">Call to check stock</span></div>
+    <div class="part" data-c="body"><span class="tag">Body</span><h3>Bumpers &amp; grilles</h3><span class="price call">Call to check stock</span></div>
+    <div class="part" data-c="body"><span class="tag">Body</span><h3>Mirrors &amp; handles</h3><span class="price call">Call to check stock</span></div>
+    <div class="part" data-c="int"><span class="tag">Interior</span><h3>Seats</h3><span class="price call">Call to check stock</span></div>
+    <div class="part" data-c="int"><span class="tag">Interior</span><h3>Steering columns</h3><span class="price call">Call to check stock</span></div>
+    <div class="part" data-c="wheel"><span class="tag">Wheels &amp; power</span><h3>Batteries</h3><span class="price">From $45 w/ exchange</span></div>
+    <div class="part" data-c="wheel"><span class="tag">Wheels &amp; power</span><h3>Used tires</h3><span class="price">From $35</span></div>
+    <div class="part" data-c="wheel"><span class="tag">Wheels &amp; power</span><h3>Rims</h3><span class="price call">Call to check stock</span></div>
+  </div>
+  <p class="sub" style="margin-top:18px;font-size:14px" data-i18n="pNote">Prices depend on year, make and model. Can't come to us? We deliver within Texas, and small parts can ship by UPS.</p>
+</div></section>
+
+<section class="buy" id="sell"><div class="wrap">
+  <div class="rv">
+    <span class="eye" data-i18n="bEye">We buy cars</span>
+    <h2 class="blk" data-i18n="bH">Got a car you want gone?</h2>
+    <p class="sub" data-i18n="bSub">Wrecked, unwanted, running or not, we'll buy it. Can't bring it to us? Not a problem: we offer pick-up service. Call, tell us about the vehicle, and we'll give you a quote.</p>
+    <div class="cond">
+      <div data-i18n="k1">Wrecked<small>Accident damage</small></div>
+      <div data-i18n="k2">Not running<small>Won't start</small></div>
+      <div data-i18n="k3">Unwanted<small>Just sitting there</small></div>
+      <div data-i18n="k4">Running<small>Still drives</small></div>
+    </div>
+    <a href="tel:+19362938000" class="btn rust" style="margin-top:24px" data-i18n="quote">Get a quote</a>
+  </div>
+  <div class="truck rv">CASH<br>FOR<br>CARS</div>
+</div></section>
+
+<section id="warranty"><div class="wrap">
+  <div class="rv" style="text-align:center"><span class="eye" data-i18n="wEye">Warranty &amp; payment</span><h2 class="blk" data-i18n="wH">Buy with confidence.</h2></div>
+  <div class="receipt rv">
+    <h3>HUNTSVILLE AUTO &amp; TRUCK SALVAGE</h3>
+    <div class="c">3010 TX-19 · HUNTSVILLE, TX</div>
+    <div class="l"><span>WARRANTY</span><span>30 DAYS, EXCHANGE OR REFUND</span></div>
+    <div class="l"><span>ELECTRICAL PARTS</span><span>STORE CREDIT ONLY</span></div>
+    <div class="l"><span>RETURNS</span><span>SALES RECEIPT REQUIRED</span></div>
+    <div class="l"><span>VOIDS WARRANTY</span><span>TAMPERED OR INCOMPLETE ITEMS</span></div>
+    <div class="l"><span>ZELLE / CASH APP</span><span>NO FEE</span></div>
+    <div class="l"><span>DEBIT / CREDIT</span><span>3.5% FEE</span></div>
+    <div class="l"><span>SHIPPING</span><span>SMALL PARTS BY UPS</span></div>
+    <div class="tot">KEEP THIS RECEIPT · THANK YOU!</div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <form class="rv" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks! We\'ll get back to you.'">
+    <h3 class="blk" style="font-size:26px" data-i18n="fH">Request a part or a quote</h3>
+    <div class="two"><div><label data-i18n="lName">Name</label><input></div><div><label data-i18n="lPhone">Phone</label><input></div></div>
+    <div class="two"><div><label data-i18n="lWant">I want to</label><select><option>Buy a part</option><option>Sell my car</option></select></div><div><label data-i18n="lYmm">Year, make, model</label><input></div></div>
+    <label data-i18n="lPart">Part needed (or vehicle condition)</label><input>
+    <label data-i18n="lMore">Anything else?</label><textarea rows="3"></textarea>
+    <button class="btn rust" type="submit" data-i18n="send">Send request</button>
+  </form>
+  <div class="rv">
+    <span class="eye" data-i18n="cEye">Call the yard</span>
+    <a href="tel:+19362938000" class="big">936-293-8000</a>
+    <div class="hrs">
+      <div><span data-i18n="h1">Mon – Fri</span>8:00 AM – 5:00 PM</div>
+      <div><span data-i18n="h2">Saturday</span>8:00 AM – 3:00 PM</div>
+      <div><span data-i18n="h3">Address</span>3010 TX-19, Huntsville, TX 77320</div>
+      <div><span>Email</span>huntsvilleats@gmail.com</div>
+    </div>
+    <div class="map"><iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=3010%20TX-19%2C%20Huntsville%2C%20TX%2077320&z=13&output=embed"></iframe></div>
+  </div>
+</div></section>
+
+<div class="hazard"></div>
+<footer><div class="wrap"><span><b style="color:var(--text)">Huntsville Auto &amp; Truck Salvage</b> · 3010 TX-19, Huntsville, TX 77320 · 936-293-8000 · Fax 936-439-6090</span><span>¡Hablamos español! · Concept redesign</span></div></footer>
+<a href="tel:+19362938000" class="btn rust fab">Call the yard</a>
+
+<script>
+const T={en:{nParts:"Parts",nSell:"Sell your car",nWar:"Warranty",nCon:"Contact",sBuy:"I need a part",sSell:"I want to sell a car",call:"Call 936-293-8000",c1:"30-day warranty",c2:"We pull the parts",c3:"Delivery in Texas",tk:"Yard ticket",callNow:"Call the yard",pEye:"Parts on the lot",pH:"Original parts, made to last.",pSub:"For individuals and resellers. Call to check what's on the lot. Engines are ordered by year, make and model.",fAll:"All",fMech:"Mechanical",fBody:"Body",fInt:"Interior",fWheel:"Wheels & power",pNote:"Prices depend on year, make and model. Can't come to us? We deliver within Texas, and small parts can ship by UPS.",bEye:"We buy cars",bH:"Got a car you want gone?",bSub:"Wrecked, unwanted, running or not, we'll buy it. Can't bring it to us? Not a problem: we offer pick-up service. Call, tell us about the vehicle, and we'll give you a quote.",quote:"Get a quote",wEye:"Warranty & payment",wH:"Buy with confidence.",fH:"Request a part or a quote",lName:"Name",lPhone:"Phone",lWant:"I want to",lYmm:"Year, make, model",lPart:"Part needed (or vehicle condition)",lMore:"Anything else?",send:"Send request",cEye:"Call the yard",h1:"Mon – Fri",h2:"Saturday",h3:"Address",
+ buy:{h:'Quality <span class="hl">used parts</span> in Huntsville.',lead:"Motors, transmissions, doors, seats, headlights, rims and more. Our part pullers do the pulling for you, and we deliver within Texas.",cta:"Request a part →",mode:"PARTS",th:"Getting your part",s:["Call or send the year, make, model and part.","Our part pullers find and pull it.","Pick it up on TX-19, or get it delivered in Texas."]},
+ sell:{h:'We <span class="hl">buy cars.</span> Running or not.',lead:"Wrecked, unwanted, running or not. Can't bring it in? We offer pick-up service.",cta:"Get a quote →",mode:"CAR BUYING",th:"Selling your car",s:["Call and tell us about the vehicle.","We give you a quote.","Bring it in, or we pick it up."]}},
+es:{nParts:"Piezas",nSell:"Venda su carro",nWar:"Garantía",nCon:"Contacto",sBuy:"Necesito una pieza",sSell:"Quiero vender un carro",call:"Llame al 936-293-8000",c1:"Garantía de 30 días",c2:"Nosotros sacamos las piezas",c3:"Entrega en Texas",tk:"Su boleto",callNow:"Llámenos",pEye:"Piezas en el lote",pH:"Piezas originales, hechas para durar.",pSub:"Para particulares y revendedores. Llame para ver qué hay en el lote. Los motores se piden por año, marca y modelo.",fAll:"Todo",fMech:"Mecánica",fBody:"Carrocería",fInt:"Interior",fWheel:"Ruedas y energía",pNote:"Los precios dependen del año, marca y modelo. ¿No puede venir? Entregamos dentro de Texas, y las piezas pequeñas se pueden enviar por UPS.",bEye:"Compramos carros",bH:"¿Tiene un carro que ya no quiere?",bSub:"Chocado, sin uso, funcione o no, lo compramos. ¿No lo puede traer? No hay problema: ofrecemos servicio de recogida. Llame, cuéntenos del vehículo y le damos una cotización.",quote:"Pida una cotización",wEye:"Garantía y pago",wH:"Compre con confianza.",fH:"Pida una pieza o una cotización",lName:"Nombre",lPhone:"Teléfono",lWant:"Quiero",lYmm:"Año, marca, modelo",lPart:"Pieza (o condición del vehículo)",lMore:"¿Algo más?",send:"Enviar",cEye:"Llámenos",h1:"Lun – Vie",h2:"Sábado",h3:"Dirección",
+ buy:{h:'Piezas <span class="hl">usadas</span> de calidad en Huntsville.',lead:"Motores, transmisiones, puertas, asientos, faros, rines y más. Nosotros sacamos las piezas, y entregamos dentro de Texas.",cta:"Pida una pieza →",mode:"PIEZAS",th:"Su pieza",s:["Llame o mande el año, marca, modelo y la pieza.","Nuestro equipo la encuentra y la saca.","Recójala en TX-19, o se la entregamos en Texas."]},
+ sell:{h:'<span class="hl">Compramos carros.</span> Funcionen o no.',lead:"Chocados, sin uso, funcionen o no. ¿No lo puede traer? Ofrecemos servicio de recogida.",cta:"Pida una cotización →",mode:"COMPRA",th:"Vender su carro",s:["Llame y cuéntenos del vehículo.","Le damos una cotización.","Tráigalo, o lo recogemos."]}}};
+let lang='en',mode='buy';
+function render(){const t=T[lang];document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(t[k]){const sm=e.querySelector('small');e.firstChild&&e.firstChild.nodeType===3&&sm?e.firstChild.nodeValue=t[k]:e.textContent=t[k]}});
+ const m=t[mode];document.getElementById('h1').innerHTML=m.h;document.getElementById('lead').textContent=m.lead;document.getElementById('cta2').textContent=m.cta;
+ document.getElementById('tkMode').textContent=m.mode;document.getElementById('tkH').textContent=m.th;document.getElementById('tkSteps').innerHTML=m.s.map(x=>'<li>'+x+'</li>').join('');
+ document.querySelectorAll('.switch button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));document.documentElement.lang=lang}
+document.querySelectorAll('.switch button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;render()});
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;render()});
+render();
+document.querySelectorAll('#filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;document.querySelectorAll('.part').forEach(p=>p.classList.toggle('hide',f!=='all'&&p.dataset.c!==f))});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
