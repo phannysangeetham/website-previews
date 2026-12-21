@@ -10,3 +10,5 @@
 | Tom's Quality Comfort Air & Heat | Tomball, TX | 2026-12-21 | https://phannysangeetham.github.io/website-previews/toms-quality-comfort/ | Yes (qualitycomfortac@yahoo.com) |
 | Roof Top Innovations | Tomball, TX | 2026-12-21 | https://phannysangeetham.github.io/website-previews/roof-top-innovations/ | Yes (info@rooftopinnovations.com) |
 | Vernon's Kuntry Katfish | Conroe, TX | 2026-12-21 | https://phannysangeetham.github.io/website-previews/kuntry-katfish/ | Yes (info@kuntrykatfish.com) |
+| Penick Tire & Auto Supply | Hearne, TX | 2026-12-21 | https://phannysangeetham.github.io/website-previews/penick-tire-auto/ | Yes (pautosupply@att.net) |
+| Whistle Stop Cafe | Conroe, TX | 2026-12-21 | https://phannysangeetham.github.io/website-previews/whistle-stop-cafe/ | No (phone only) |
