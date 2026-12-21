@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Wilde Auto Plus | Your Complete Home and Auto Center | Caldwell, TX</title>
+<meta name="description" content="Family-owned since 1938. Auto repair, tires, appliances, lawn equipment and hardware in Caldwell, TX.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0e1411; --deep:#13201a; --panel:#182a21; --line:#2a4034;
+  --brass:#c9a24a; --brass2:#e2c27a; --rust:#b5462e; --cream:#efe8d8; --mute:#a8b3ab;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:'Work Sans',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.disp{font-family:'Bebas Neue',Impact,sans-serif;letter-spacing:.02em;font-weight:400;line-height:.95}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.concept{background:var(--brass);color:#1a1405;text-align:center;font-size:13px;font-weight:600;padding:8px 16px;position:relative;z-index:60}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(14,20,17,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:12px}
+.badge{width:46px;height:46px;border:2px solid var(--brass);border-radius:50%;display:grid;place-items:center;font-family:'Bebas Neue';font-size:15px;color:var(--brass);line-height:1;text-align:center}
+.brand b{font-family:'Bebas Neue';font-size:28px;letter-spacing:.04em;font-weight:400}
+.brand small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-top:-4px}
+nav.main{display:flex;gap:26px;font-size:14px;font-weight:500}
+nav.main a{color:var(--mute);transition:color .2s}
+nav.main a:hover{color:var(--brass2)}
+.call{background:var(--rust);color:#fff;padding:11px 18px;border-radius:4px;font-weight:600;font-size:14px;white-space:nowrap;transition:transform .2s,background .2s}
+.call:hover{background:#c9533a;transform:translateY(-2px)}
+/* hero */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 500px at 85% 20%,rgba(201,162,74,.16),transparent 60%),repeating-linear-gradient(90deg,transparent 0 79px,rgba(255,255,255,.025) 79px 80px)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.25fr .9fr;gap:48px;padding:84px 0 72px;align-items:center}
+.since{display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass2);font-weight:600}
+.since::before{content:"";width:34px;height:2px;background:var(--brass)}
+.hero h1{font-size:clamp(58px,9vw,124px);margin:18px 0 10px}
+.hero h1 em{font-style:normal;color:var(--brass)}
+.hero p.lead{font-size:18px;color:var(--mute);max-width:540px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:4px;font-weight:600;transition:all .25s}
+.btn.gold{background:var(--brass);color:#1a1405}
+.btn.gold:hover{background:var(--brass2);transform:translateY(-2px)}
+.btn.ghost{border:1px solid var(--line);color:var(--cream)}
+.btn.ghost:hover{border-color:var(--brass);color:var(--brass2)}
+.hours-card{background:linear-gradient(160deg,var(--panel),var(--deep));border:1px solid var(--line);border-radius:10px;padding:28px;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.hours-card h3{font-size:30px;margin-bottom:6px}
+.open-now{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:5px 10px;border-radius:20px;background:rgba(255,255,255,.06);margin-bottom:16px}
+.open-now i{width:8px;height:8px;border-radius:50%;background:#7a8a80}
+.open-now.on i{background:#5fd08a;box-shadow:0 0 0 4px rgba(95,208,138,.2)}
+.hrs{list-style:none;font-size:15px}
+.hrs li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line)}
+.hrs li.today{color:var(--brass2);font-weight:600}
+.hours-card .addr{margin-top:16px;font-size:14px;color:var(--mute)}
+/* ticker */
+.ticker{background:var(--deep);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:16px 0}
+.ticker .track{display:inline-flex;gap:46px;animation:tick 38s linear infinite}
+.ticker span{font-family:'Bebas Neue';font-size:24px;color:#5d6e63;letter-spacing:.06em}
+.ticker span b{color:var(--brass);font-weight:400;margin-right:46px}
+@keyframes tick{to{transform:translateX(-50%)}}
+/* departments - signature */
+section{padding:96px 0}
+.kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass2);font-weight:600;margin-bottom:12px}
+h2.disp{font-size:clamp(44px,6vw,76px);margin-bottom:16px}
+.sub{color:var(--mute);max-width:620px;font-size:17px}
+.switch{display:flex;margin:40px 0 0;border:1px solid var(--line);border-radius:999px;padding:5px;width:max-content;max-width:100%;background:var(--deep);position:relative;flex-wrap:wrap}
+.switch button{appearance:none;border:0;background:none;color:var(--mute);font:600 14px 'Work Sans';padding:12px 22px;border-radius:999px;cursor:pointer;position:relative;z-index:1;transition:color .25s}
+.switch button[aria-selected=true]{color:#1a1405;background:var(--brass)}
+.dept{display:none;margin-top:36px;grid-template-columns:.9fr 1.4fr;gap:40px;animation:fadeUp .5s ease both}
+.dept.show{display:grid}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.dept-intro{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:30px;position:relative;overflow:hidden}
+.dept-intro .big{font-family:'Bebas Neue';font-size:110px;line-height:.8;color:rgba(201,162,74,.12);position:absolute;right:-6px;bottom:-10px}
+.dept-intro h3{font-size:38px;margin-bottom:10px}
+.dept-intro p{color:var(--mute);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{font-size:12px;font-weight:600;border:1px solid var(--line);padding:5px 10px;border-radius:20px;color:var(--brass2)}
+.svc-list{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--line)}
+.svc-list li{list-style:none;padding:15px 6px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px;font-weight:500;transition:background .2s,padding .2s}
+.svc-list li:hover{background:rgba(201,162,74,.06);padding-left:14px}
+.svc-list li::before{content:"";width:7px;height:7px;background:var(--brass);transform:rotate(45deg);flex:none}
+/* how */
+.how{background:var(--deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:44px;counter-reset:s}
+.step{border-top:3px solid var(--brass);padding-top:20px}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:'Bebas Neue';font-size:44px;color:var(--brass);display:block;line-height:1}
+.step h4{font-size:19px;margin:8px 0 6px}
+.step p{color:var(--mute);font-size:15px}
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.year{font-family:'Bebas Neue';font-size:clamp(130px,20vw,250px);line-height:.8;background:linear-gradient(180deg,var(--brass2),#6b5525);-webkit-background-clip:text;background-clip:text;color:transparent}
+.story blockquote{font-size:22px;line-height:1.45;border-left:3px solid var(--rust);padding-left:22px;margin:22px 0}
+.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px}
+.perk{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;transition:transform .3s,border-color .3s}
+.perk:hover{transform:translateY(-5px);border-color:var(--brass)}
+.perk h4{font-size:17px;margin-bottom:4px}
+.perk p{font-size:14px;color:var(--mute)}
+.pay{margin-top:40px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pay div{border:1px dashed var(--line);border-radius:10px;padding:20px}
+.pay h4{font-size:15px;color:var(--brass2);text-transform:uppercase;letter-spacing:.12em;margin-bottom:6px}
+.pay p{font-size:15px;color:var(--mute)}
+/* area */
+.area{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.area span{font-family:'Bebas Neue';font-size:40px;padding:8px 22px;border:1px solid var(--line);border-radius:8px}
+.area span:first-child{background:var(--brass);color:#1a1405;border-color:var(--brass)}
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+form{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:30px}
+label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px;color:var(--mute)}
+input,select,textarea{width:100%;background:var(--ink);border:1px solid var(--line);color:var(--cream);border-radius:6px;padding:12px 14px;font:15px 'Work Sans'}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brass);border-color:transparent}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .btn{margin-top:20px;border:0;cursor:pointer;font-size:15px}
+.note{font-size:13px;color:var(--brass2);margin-top:12px;min-height:20px}
+.info{display:flex;flex-direction:column;gap:16px}
+.info .card{background:var(--deep);border:1px solid var(--line);border-radius:12px;padding:22px}
+.info .card h4{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass2);margin-bottom:6px}
+.info .card a.tel{font-family:'Bebas Neue';font-size:40px;color:var(--cream)}
+.map{border-radius:12px;overflow:hidden;border:1px solid var(--line);flex:1;min-height:240px}
+.map iframe{width:100%;height:100%;min-height:240px;border:0;filter:grayscale(.4) contrast(1.05)}
+footer{border-top:1px solid var(--line);padding:40px 0 100px;color:var(--mute);font-size:14px}
+.ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+.ft b{font-family:'Bebas Neue';font-size:26px;color:var(--cream);font-weight:400}
+.fab{display:none;position:fixed;bottom:16px;left:16px;right:16px;z-index:70;background:var(--rust);color:#fff;text-align:center;padding:15px;border-radius:8px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (max-width:900px){
+  nav.main{display:none}
+  .hero-grid,.dept.show,.story,.contact-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .perks{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .hd{height:64px}
+  .brand b{font-size:22px}
+  .brand small{display:none}
+  .call{padding:9px 12px;font-size:13px}
+  section{padding:68px 0}
+  .hero-grid{padding:48px 0}
+  .svc-list,.steps,.perks,.pay,.row2{grid-template-columns:1fr}
+  .switch{width:100%}
+  .switch button{flex:1;padding:11px 10px;font-size:13px}
+  .area span{font-size:30px}
+  .fab{display:block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for Wilde Auto Plus. Not the official website.</div>
+<header>
+  <div class="wrap hd">
+    <a href="#top" class="brand"><span class="badge">EST<br>1938</span><span><b>Wilde Auto Plus</b><small>Home &amp; Auto Center</small></span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#departments">Services</a><a href="#how">How it works</a><a href="#story">Our story</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="call" href="tel:+19795673842">Call (979) 567-3842</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="since">Family-owned &amp; operated since 1938</span>
+      <h1 class="disp">Your complete <em>home</em> and <em>auto</em> center</h1>
+      <p class="lead">Auto repair, tires, appliances, lawn equipment and hardware, all under one roof on Highway 36 in Caldwell. We serve our customers with honesty, integrity, and quality.</p>
+      <div class="cta-row">
+        <a class="btn gold" href="#contact">Request service</a>
+        <a class="btn ghost" href="tel:+19795673842">(979) 567-3842</a>
+      </div>
+    </div>
+    <aside class="hours-card rv" aria-label="Store hours">
+      <h3 class="disp">Store hours</h3>
+      <div class="open-now" id="openNow"><i></i><span>Checking hours…</span></div>
+      <ul class="hrs" id="hrs">
+        <li data-d="1"><span>Monday</span><span>8:00 AM – 5:30 PM</span></li>
+        <li data-d="2"><span>Tuesday</span><span>8:00 AM – 5:30 PM</span></li>
+        <li data-d="3"><span>Wednesday</span><span>8:00 AM – 5:30 PM</span></li>
+        <li data-d="4"><span>Thursday</span><span>8:00 AM – 5:30 PM</span></li>
+        <li data-d="5"><span>Friday</span><span>8:00 AM – 5:30 PM</span></li>
+        <li data-d="6"><span>Saturday</span><span>8:00 AM – 3:00 PM</span></li>
+        <li data-d="0"><span>Sunday</span><span>Closed</span></li>
+      </ul>
+      <p class="addr">155 HWY 36 South, Caldwell, TX 77836</p>
+    </aside>
+  </div>
+</section>
+
+<div class="ticker" aria-label="Tire brands we carry">
+  <div class="track">
+    <span><b>✦</b>Michelin</span><span><b>✦</b>Goodyear</span><span><b>✦</b>Continental</span><span><b>✦</b>General</span><span><b>✦</b>Falken</span><span><b>✦</b>Dunlop</span><span><b>✦</b>Kelly</span><span><b>✦</b>Kumho</span><span><b>✦</b>Cooper</span><span><b>✦</b>Toyo</span><span><b>✦</b>Hankook</span>
+    <span><b>✦</b>Michelin</span><span><b>✦</b>Goodyear</span><span><b>✦</b>Continental</span><span><b>✦</b>General</span><span><b>✦</b>Falken</span><span><b>✦</b>Dunlop</span><span><b>✦</b>Kelly</span><span><b>✦</b>Kumho</span><span><b>✦</b>Cooper</span><span><b>✦</b>Toyo</span><span><b>✦</b>Hankook</span>
+  </div>
+</div>
+
+<section id="departments">
+  <div class="wrap">
+    <p class="kicker rv">One stop, three departments</p>
+    <h2 class="disp rv">What can we help with today?</h2>
+    <p class="sub rv">Pick a department. From brakes and alignments to a new washer or a mower tune-up, it's all here.</p>
+    <div class="switch" role="tablist" aria-label="Departments">
+      <button role="tab" aria-selected="true" data-t="auto">Auto repair</button>
+      <button role="tab" aria-selected="false" data-t="tires">Tires</button>
+      <button role="tab" aria-selected="false" data-t="home">Home &amp; garden</button>
+    </div>
+
+    <div class="dept show" id="auto" role="tabpanel">
+      <div class="dept-intro">
+        <h3 class="disp">Auto repair</h3>
+        <p>Domestic and foreign auto repair by ASE-certified mechanics, plus auto parts sales. Jasper engines and transmissions available.</p>
+        <div class="chips"><span>ASE-certified</span><span>USAF warranty</span><span>Nationwide warranty</span><span>24-hr towing</span></div>
+        <span class="big">AUTO</span>
+      </div>
+      <ul class="svc-list">
+        <li>A/C repair</li><li>Alternator repair</li><li>Batteries</li><li>Belts &amp; hoses</li>
+        <li>Brake repair</li><li>Computerized diagnostics</li><li>Driveline repair</li><li>Engine repair &amp; diagnostics</li>
+        <li>Fuel system service</li><li>Preventative maintenance</li><li>Muffler repair</li><li>Oil changes</li>
+        <li>Radiators</li><li>Tune-ups</li><li>U-joints &amp; water pumps</li><li>Shuttle service</li>
+      </ul>
+    </div>
+
+    <div class="dept" id="tires" role="tabpanel">
+      <div class="dept-intro">
+        <h3 class="disp">Tires &amp; alignment</h3>
+        <p>Name-brand tires installed, balanced and aligned, plus repairs and rotations to keep them lasting.</p>
+        <div class="chips"><span>Michelin</span><span>Goodyear</span><span>Continental</span><span>Cooper</span><span>Toyo</span><span>+6 more</span></div>
+        <span class="big">TIRES</span>
+      </div>
+      <ul class="svc-list">
+        <li>Tire installation</li><li>Tire balancing</li><li>Tire repair</li><li>Tire rotation</li>
+        <li>Wheel alignments</li><li>Brands: General, Falken</li><li>Dunlop, Kelly, Kumho</li><li>Hankook</li>
+      </ul>
+    </div>
+
+    <div class="dept" id="home" role="tabpanel">
+      <div class="dept-intro">
+        <h3 class="disp">Home &amp; garden</h3>
+        <p>Appliance sales, repair and delivery, with Whirlpool, Frigidaire, Amana, Speed Queen and GE. Plus lawn equipment and small engine repair.</p>
+        <div class="chips"><span>Whirlpool</span><span>Frigidaire</span><span>Amana</span><span>Speed Queen</span><span>GE</span></div>
+        <span class="big">HOME</span>
+      </div>
+      <ul class="svc-list">
+        <li>Refrigerators</li><li>Washers &amp; dryers</li><li>Dishwashers</li><li>Ranges &amp; microwaves</li>
+        <li>Water heaters</li><li>Air conditioners</li><li>Appliance repair &amp; delivery</li><li>Lawn care equipment</li>
+        <li>Small engine repair</li><li>Hardware &amp; plumbing supplies</li><li>Seasonal items</li><li>Auto parts sales</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <p class="kicker rv">How it works</p>
+    <h2 class="disp rv">Easy in, easy out</h2>
+    <div class="steps">
+      <div class="step rv"><h4>Call or send a request</h4><p>Tell us what your vehicle or appliance is doing. We'll find a time that works.</p></div>
+      <div class="step rv"><h4>Drop it off your way</h4><p>Early bird drop-off, after-hours key drop, or local pickup and drop-off.</p></div>
+      <div class="step rv"><h4>Relax while we work</h4><p>Wait in our clean waiting area with free Wi-Fi, a coffee bar and water, or take the shuttle.</p></div>
+      <div class="step rv"><h4>Back on the road</h4><p>Pay with cash, check or card, or use one of our financing options.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap">
+    <div class="story">
+      <div class="rv">
+        <p class="kicker">Our story</p>
+        <div class="year">1938</div>
+      </div>
+      <div class="rv">
+        <h2 class="disp">Family-owned for generations</h2>
+        <p class="sub">Since 1938, Wilde Auto Plus has been family-owned and operated. Our goal is to be a leader in the retail market of Caldwell, Texas while supporting our local community.</p>
+        <blockquote>"We serve our customers with honesty, integrity, and quality."</blockquote>
+        <p class="sub">We are confident you will become a part of the Wilde Auto family.</p>
+      </div>
+    </div>
+    <div class="perks">
+      <div class="perk rv"><h4>Coffee bar &amp; free Wi-Fi</h4><p>A clean waiting area with water and coffee.</p></div>
+      <div class="perk rv"><h4>Early bird drop-off</h4><p>Plus an after-hours key drop.</p></div>
+      <div class="perk rv"><h4>Local pickup &amp; drop-off</h4><p>Shuttle service when you need it.</p></div>
+      <div class="perk rv"><h4>Dog-friendly</h4><p>Bring your four-legged co-pilot.</p></div>
+      <div class="perk rv"><h4>24-hr towing</h4><p>Help when you're stuck.</p></div>
+      <div class="perk rv"><h4>Warranty-backed</h4><p>USAF and Nationwide warranties.</p></div>
+    </div>
+    <div class="pay rv">
+      <div><h4>Financing</h4><p>Synchrony Car Care credit card, American First Finance, Easypay, Westcreek and Sheffield.</p></div>
+      <div><h4>Payment</h4><p>Cash, check, Visa, Mastercard and Discover.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <p class="kicker rv">Service area</p>
+    <h2 class="disp rv">Proudly serving Burleson County</h2>
+    <div class="area rv"><span>Caldwell</span><span>Somerville</span><span>Deanville</span></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="kicker rv">Get in touch</p>
+    <h2 class="disp rv">Request service or a quote</h2>
+    <div class="contact-grid">
+      <form class="rv" id="qf">
+        <div class="row2">
+          <div><label for="fn">First name</label><input id="fn" required></div>
+          <div><label for="ln">Last name</label><input id="ln"></div>
+        </div>
+        <div class="row2">
+          <div><label for="em">Email</label><input id="em" type="email" required></div>
+          <div><label for="ph">Phone</label><input id="ph" type="tel"></div>
+        </div>
+        <label for="dp">Department</label>
+        <select id="dp"><option>Auto repair</option><option>Tires &amp; alignment</option><option>Appliances</option><option>Lawn equipment / small engine</option><option>Something else</option></select>
+        <label for="ms">How can we help?</label>
+        <textarea id="ms" rows="4" required placeholder="Year, make and model, or the appliance and what it's doing"></textarea>
+        <button class="btn gold" type="submit">Send request</button>
+        <p class="note" id="fnote" aria-live="polite"></p>
+      </form>
+      <div class="info rv">
+        <div class="card"><h4>Call us</h4><a class="tel" href="tel:+19795673842">(979) 567-3842</a></div>
+        <div class="card"><h4>Visit</h4><p>155 HWY 36 South<br>Caldwell, TX 77836</p></div>
+        <div class="map"><iframe title="Map to Wilde Auto Plus" loading="lazy" src="https://maps.google.com/maps?q=30.53646,-96.692&z=15&output=embed"></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap ft">
+    <div><b>Wilde Auto Plus</b><br>Your complete home and auto center since 1938.<br>155 HWY 36 South, Caldwell, TX 77836 · <a href="tel:+19795673842">(979) 567-3842</a></div>
+    <div>Mon–Fri 8:00 AM – 5:30 PM<br>Sat 8:00 AM – 3:00 PM · Sun closed<br><a href="https://www.facebook.com/WildeAutoPlus" rel="noopener">Facebook</a></div>
+  </div>
+  <div class="wrap" style="margin-top:20px;font-size:12px">Concept redesign prepared for Wilde Auto Plus by Phanny Sangeetham. Not the official website.</div>
+</footer>
+<a class="fab" href="tel:+19795673842">Call Wilde Auto Plus</a>
+
+<script>
+// department tabs
+document.querySelectorAll('.switch button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.switch button').forEach(x=>x.setAttribute('aria-selected',x===b));
+  document.querySelectorAll('.dept').forEach(d=>d.classList.toggle('show',d.id===b.dataset.t));
+}));
+// open now (Central time)
+(function(){
+  const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+  const d=now.getDay(),m=now.getHours()*60+now.getMinutes();
+  const close=d===0?null:(d===6?900:1050);
+  const li=document.querySelector('#hrs li[data-d="'+d+'"]'); if(li) li.classList.add('today');
+  const el=document.getElementById('openNow');
+  const open=close&&m>=480&&m<close;
+  el.classList.toggle('on',!!open);
+  el.querySelector('span').textContent=open?'Open now':'Closed right now';
+})();
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// preview form
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('fnote').textContent='Thanks! (Preview only: this form will be connected when the site goes live.)';});
+</script>
+</body>
+</html>

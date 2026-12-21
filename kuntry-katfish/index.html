@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vernon's Kuntry Katfish | Fried Catfish, Seafood &amp; Country Meals | Conroe, TX</title>
+<meta name="description" content="Conroe's favorite for fried catfish and seafood since 1984. Home-style Southern cooking, made fresh daily.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#120c07;--wood2:#1b130b;--board:#1a1f1a;--board2:#222822;--ln:#3a2c1c;--gold:#fdc134;--gold2:#ffd76a;--rust:#a8432a;--cream:#f4ead6;--mu:#b9a98d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--wood);color:var(--cream);font-family:'Karla',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.slab{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;letter-spacing:.01em}
+.hand{font-family:'Caveat',cursive}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.concept{background:var(--gold);color:#2a1a05;text-align:center;font-weight:700;font-size:13px;padding:8px 16px}
+header{position:sticky;top:0;z-index:50;background:rgba(18,12,7,.94);border-bottom:3px double var(--ln);backdrop-filter:blur(8px)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.lg{display:flex;flex-direction:column;line-height:1}
+.lg small{font:600 20px 'Caveat';color:var(--gold)}
+.lg b{font:400 24px 'Alfa Slab One';letter-spacing:.02em}
+nav.m{display:flex;gap:26px;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--mu)}
+nav.m a:hover{color:var(--gold)}
+.call{background:var(--gold);color:#2a1a05;font-weight:700;padding:11px 18px;border-radius:6px;white-space:nowrap;transition:transform .2s}
+.call:hover{transform:rotate(-2deg) scale(1.03)}
+/* hero board */
+.hero{padding:56px 0 70px;background:radial-gradient(800px 400px at 50% 0%,rgba(253,193,52,.12),transparent 70%),repeating-linear-gradient(90deg,#140d08 0 120px,#160f09 120px 240px)}
+.board{background:var(--board);border:14px solid #3b2a17;border-radius:6px;box-shadow:inset 0 0 80px rgba(0,0,0,.6),0 30px 70px -20px rgba(0,0,0,.8);padding:48px;position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.board::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(255,255,255,.04),transparent 40%),radial-gradient(circle at 80% 70%,rgba(255,255,255,.03),transparent 40%);pointer-events:none}
+.est{font:600 30px 'Caveat';color:var(--gold)}
+.hero h1{font:400 clamp(44px,7vw,96px)/.95 'Alfa Slab One';margin:6px 0 18px;text-shadow:0 2px 0 rgba(0,0,0,.4)}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#cfc6b2;font-size:18px;max-width:500px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:14px 22px;border-radius:6px;font-weight:700;transition:all .25s;border:0;cursor:pointer;font:700 15px 'Karla'}
+.btn.y{background:var(--gold);color:#2a1a05}
+.btn.y:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.c{border:2px dashed rgba(244,234,214,.4);color:var(--cream)}
+.btn.c:hover{border-color:var(--gold);color:var(--gold)}
+/* rotating special - signature */
+.spin{perspective:1000px;height:340px;position:relative}
+.card3d{position:absolute;inset:0;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.5,.1,.2,1)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:2px dashed rgba(244,234,214,.35);border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:26px;background:var(--board2)}
+.face .tagl{font:600 26px 'Caveat';color:var(--gold)}
+.face h3{font:400 40px/1.05 'Alfa Slab One';margin:8px 0 10px}
+.face p{color:#cfc6b2;font-size:16px;max-width:280px}
+.face svg{width:110px;height:70px;margin-bottom:6px}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:16px}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;background:#4a4a40;cursor:pointer;padding:0}
+.dots button.on{background:var(--gold)}
+/* hours ribbon */
+.ribbon{background:var(--rust);color:#fff;padding:18px 0;border-top:3px double #7a2f1c;border-bottom:3px double #7a2f1c}
+.ribbon .wrap{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;font-weight:700;text-align:center}
+.ribbon b{font-family:'Alfa Slab One';font-weight:400;margin-right:8px}
+section{padding:96px 0}
+.kick{font:600 28px 'Caveat';color:var(--gold)}
+h2{font:400 clamp(36px,5vw,62px)/1 'Alfa Slab One';margin:4px 0 16px}
+.lede{color:var(--mu);font-size:18px;max-width:620px}
+/* menu board grid */
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
+.mi{background:var(--wood2);border:1px solid var(--ln);border-radius:10px;padding:28px;position:relative;transition:transform .3s,border-color .3s}
+.mi:hover{transform:translateY(-6px) rotate(-.4deg);border-color:var(--gold)}
+.mi .no{font:600 24px 'Caveat';color:var(--gold)}
+.mi h3{font:400 26px 'Alfa Slab One';margin:4px 0 8px}
+.mi p{color:var(--mu);font-size:15px}
+.mi.big{grid-column:span 2;background:linear-gradient(135deg,#2a1d0c,#1b130b);border-color:#5a4220}
+.mi.big h3{font-size:38px;color:var(--gold)}
+.menu-note{margin-top:26px;text-align:center;color:var(--mu)}
+.menu-note a{color:var(--gold);font-weight:700;border-bottom:2px solid var(--gold)}
+/* story */
+.story{background:var(--wood2);border-top:3px double var(--ln);border-bottom:3px double var(--ln)}
+.sg{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.frame{border:10px solid #3b2a17;background:var(--board);padding:40px;text-align:center;transform:rotate(-1.5deg);box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.frame .yr{font:400 110px/1 'Alfa Slab One';color:var(--gold)}
+.frame p{font:600 28px 'Caveat';color:var(--cream)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.facts div{border-top:3px solid var(--gold);padding-top:10px}
+.facts b{font:400 30px 'Alfa Slab One';display:block}
+.facts span{font-size:14px;color:var(--mu)}
+/* how / visit */
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.how>div{text-align:center;padding:26px 18px;border:2px dashed var(--ln);border-radius:10px}
+.how .ic{font:400 34px 'Alfa Slab One';color:var(--gold)}
+.how h4{font:400 20px 'Alfa Slab One';margin:6px 0}
+.how p{color:var(--mu);font-size:15px}
+/* events */
+.events{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:40px}
+.ev{background:var(--board);border:8px solid #3b2a17;padding:30px}
+.ev h3{font:400 28px 'Alfa Slab One';color:var(--gold);margin-bottom:6px}
+.ev p{color:#cfc6b2}
+/* contact */
+.cg{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;margin-top:40px}
+form{background:var(--wood2);border:1px solid var(--ln);border-radius:12px;padding:30px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-weight:700;font-size:13px;color:var(--mu);margin:14px 0 6px;text-transform:uppercase;letter-spacing:.08em}
+input,select,textarea{width:100%;background:var(--wood);border:1px solid var(--ln);color:var(--cream);border-radius:8px;padding:12px 14px;font:15px 'Karla'}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+form .btn{margin-top:20px}
+.fm{color:var(--gold);margin-top:12px;min-height:20px;font-size:14px}
+.side{display:grid;gap:14px}
+.bx{background:var(--wood2);border:1px solid var(--ln);border-radius:12px;padding:22px}
+.bx h4{font:600 24px 'Caveat';color:var(--gold)}
+.bx .ph{font:400 30px 'Alfa Slab One'}
+.bx table{width:100%;border-collapse:collapse}
+.bx td{padding:6px 0;border-bottom:1px dashed var(--ln)}
+.bx td:last-child{text-align:right;color:var(--mu)}
+.mp{height:230px;border-radius:12px;overflow:hidden;border:1px solid var(--ln)}
+.mp iframe{width:100%;height:100%;border:0;filter:sepia(.5) contrast(1.05) brightness(.85)}
+footer{border-top:3px double var(--ln);padding:44px 0 110px;color:var(--mu);font-size:14px;text-align:center}
+footer .slab{color:var(--cream);font-size:24px}
+.fab{display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:60;background:var(--gold);color:#2a1a05;text-align:center;font-weight:700;padding:15px;border-radius:10px;box-shadow:0 12px 30px rgba(0,0,0,.6)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:940px){
+  nav.m{display:none}
+  .board,.sg,.cg{grid-template-columns:1fr}
+  .menu{grid-template-columns:1fr 1fr}
+  .how{grid-template-columns:1fr 1fr}
+  .events{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .wrap{padding:0 16px}
+  .lg b{font-size:18px}.lg small{font-size:17px}
+  .call{padding:9px 12px;font-size:13px}
+  .hero{padding:28px 0 40px}
+  .board{padding:26px 20px;border-width:9px}
+  .spin{height:320px}
+  .face h3{font-size:32px}
+  section{padding:68px 0}
+  .menu,.how,.facts,.r2{grid-template-columns:1fr}
+  .mi.big{grid-column:auto}
+  .ribbon .wrap{gap:8px;flex-direction:column}
+  .fab{display:block}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for Vernon's Kuntry Katfish. Not the official website.</div>
+<header>
+  <div class="wrap hd">
+    <a href="#top" class="lg"><small>Vernon's</small><b>Kuntry Katfish</b></a>
+    <nav class="m"><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#events">Catering &amp; events</a><a href="#visit">Visit</a></nav>
+    <a class="call" href="tel:+19367603386">Call (936) 760-3386</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="board">
+      <div>
+        <span class="est">Since 1984 · Conroe, Texas</span>
+        <h1>Conroe's favorite for fried <span>catfish</span> &amp; seafood</h1>
+        <p>Home-style Southern cooking in a casual setting. Everything cooked to order and made fresh daily. Open every day for lunch and dinner.</p>
+        <div class="cta"><a class="btn y" href="#menu">See what's cooking</a><a class="btn c" href="tel:+19367603386">Call for take-out</a></div>
+      </div>
+      <div>
+        <div class="spin" aria-live="polite">
+          <div class="card3d" id="c3d"></div>
+        </div>
+        <div class="dots" id="dots" aria-label="Featured dishes"></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="ribbon">
+  <div class="wrap"><span><b>Sun – Thu</b>11:00 am – 8:30 pm</span><span><b>Fri – Sat</b>11:00 am – 9:30 pm</span><span><b>5901 W. Davis St</b>Conroe, TX</span></div>
+</div>
+
+<section id="menu">
+  <div class="wrap">
+    <span class="kick rv">Fresh off the board</span>
+    <h2 class="rv">The menu favorites</h2>
+    <p class="lede rv">Our famous Katfish leads the way, with plenty of seafood and country classics alongside it.</p>
+    <div class="menu">
+      <div class="mi big rv"><span class="no">The one that started it all</span><h3>Famous Katfish</h3><p>Fried catfish the way Conroe has loved it since 1984, cooked to order.</p></div>
+      <div class="mi rv"><span class="no">From the coast</span><h3>Shrimp</h3><p>Seafood made fresh daily.</p></div>
+      <div class="mi rv"><span class="no">From the coast</span><h3>Scallops</h3><p>A seafood favorite on our menu.</p></div>
+      <div class="mi rv"><span class="no">From the coast</span><h3>Oysters</h3><p>For the oyster lovers at the table.</p></div>
+      <div class="mi rv"><span class="no">Country classic</span><h3>Chicken Fried Steak</h3><p>Home-style Southern comfort on a plate.</p></div>
+    </div>
+    <p class="menu-note rv">Want the whole lineup? <a href="#visit">See our full menu</a> or call <a href="tel:+19367603386">(936) 760-3386</a>.</p>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap sg">
+    <div class="frame rv"><div class="yr">1984</div><p>Ten tables. Forty seats.<br>One big dream.</p></div>
+    <div class="rv">
+      <span class="kick">Our story</span>
+      <h2>A Conroe family tradition</h2>
+      <p class="lede">In 1984, Vernon and Mary Bowers opened Kuntry Katfish with its original ten tables and seating for forty. Since 2001 the restaurant has been carried on by the family, and it's still locally owned and operated today, known for its involvement in the Conroe community.</p>
+      <div class="facts">
+        <div><b>1984</b><span>Opened by Vernon &amp; Mary</span></div>
+        <div><b>Daily</b><span>Lunch &amp; dinner</span></div>
+        <div><b>Fresh</b><span>Cooked to order</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="kick rv">How it works</span>
+    <h2 class="rv">Come hungry</h2>
+    <div class="how">
+      <div class="rv"><div class="ic">1</div><h4>Pull up a chair</h4><p>Casual dining, open every day for lunch and dinner.</p></div>
+      <div class="rv"><div class="ic">2</div><h4>Order your favorite</h4><p>Catfish, seafood or a country classic.</p></div>
+      <div class="rv"><div class="ic">3</div><h4>Cooked to order</h4><p>Made fresh daily, never rushed.</p></div>
+      <div class="rv"><div class="ic">4</div><h4>Bring the crew</h4><p>We've got a large room for groups and events.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="events" style="padding-top:0">
+  <div class="wrap">
+    <span class="kick rv">Feeding a crowd?</span>
+    <h2 class="rv">Catering &amp; events</h2>
+    <div class="events">
+      <div class="ev rv"><h3>Catering</h3><p>Bring Kuntry Katfish to your next get-together. Send us a catering request below or give us a call.</p></div>
+      <div class="ev rv"><h3>Event room</h3><p>Our large room is ready for your family gathering, team lunch or celebration.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="background:var(--wood2);border-top:3px double var(--ln)">
+  <div class="wrap">
+    <span class="kick rv">Come see us</span>
+    <h2 class="rv">Visit or get in touch</h2>
+    <div class="cg">
+      <form class="rv" id="qf">
+        <div class="r2"><div><label for="n">Name</label><input id="n" required></div><div><label for="p">Phone</label><input id="p" type="tel"></div></div>
+        <label for="e">Email</label><input id="e" type="email" required>
+        <label for="h">How can we help you?</label>
+        <select id="h"><option>Catering</option><option>Event room</option><option>Donations</option><option>Menu questions</option><option>Other</option></select>
+        <label for="m">Comment or message</label><textarea id="m" rows="4" required></textarea>
+        <button class="btn y" type="submit">Send message</button>
+        <p class="fm" id="fm" aria-live="polite"></p>
+      </form>
+      <div class="side rv">
+        <div class="bx"><h4>Call us</h4><a class="ph" href="tel:+19367603386">(936) 760-3386</a><p style="color:var(--mu)"><a href="mailto:info@kuntrykatfish.com">info@kuntrykatfish.com</a></p></div>
+        <div class="bx"><h4>Hours</h4><table><tr><td>Sunday – Thursday</td><td>11:00 am – 8:30 pm</td></tr><tr><td>Friday – Saturday</td><td>11:00 am – 9:30 pm</td></tr></table><p style="color:var(--mu);font-size:14px;margin-top:8px">Follow us on social media for holiday hours.</p></div>
+        <div class="bx"><h4>Find us</h4><p>5901 West Davis Street<br>Conroe, TX 77304</p></div>
+        <div class="mp"><iframe title="Map to Kuntry Katfish" loading="lazy" src="https://maps.google.com/maps?q=5901+West+Davis+Street,+Conroe,+TX+77304&z=15&output=embed"></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="slab">Vernon's Kuntry Katfish</div>
+    <p>Fried catfish, seafood &amp; country meals · Since 1984<br>5901 West Davis Street, Conroe, TX 77304 · <a href="tel:+19367603386">(936) 760-3386</a></p>
+    <p style="margin-top:14px;font-size:12px">Concept redesign prepared for Vernon's Kuntry Katfish by Phanny Sangeetham. Not the official website.</p>
+  </div>
+</footer>
+<a class="fab" href="tel:+19367603386">Call (936) 760-3386</a>
+<script>
+const fish='<svg viewBox="0 0 110 70" aria-hidden="true"><path d="M10 35 C30 10 70 10 88 35 C70 60 30 60 10 35Z" fill="none" stroke="#fdc134" stroke-width="3"/><path d="M88 35 L106 20 L106 50Z" fill="none" stroke="#fdc134" stroke-width="3"/><circle cx="28" cy="31" r="3" fill="#fdc134"/><path d="M12 33 L2 26 M12 37 L2 44" stroke="#fdc134" stroke-width="2"/></svg>';
+const shell='<svg viewBox="0 0 110 70" aria-hidden="true"><path d="M20 60 Q55 0 90 60Z" fill="none" stroke="#fdc134" stroke-width="3"/><path d="M55 60 L55 14 M40 60 L48 18 M70 60 L62 18 M28 60 L40 26 M82 60 L70 26" stroke="#fdc134" stroke-width="2"/></svg>';
+const plate='<svg viewBox="0 0 110 70" aria-hidden="true"><ellipse cx="55" cy="40" rx="48" ry="22" fill="none" stroke="#fdc134" stroke-width="3"/><ellipse cx="55" cy="38" rx="30" ry="12" fill="none" stroke="#fdc134" stroke-width="2"/><path d="M40 30 Q55 22 70 32" stroke="#fdc134" stroke-width="2" fill="none"/></svg>';
+const items=[
+ {t:'House favorite',h:'Famous Katfish',p:'The dish that built the place in 1984.',i:fish},
+ {t:'From the coast',h:'Shrimp, Scallops & Oysters',p:'Seafood made fresh daily.',i:shell},
+ {t:'Country classic',h:'Chicken Fried Steak',p:'Home-style Southern cooking at its best.',i:plate},
+ {t:'Every day',h:'Cooked to Order',p:'Lunch and dinner, seven days a week.',i:fish}
+];
+const c=document.getElementById('c3d'),dots=document.getElementById('dots');
+const n=items.length,step=360/n;
+items.forEach((it,k)=>{const f=document.createElement('div');f.className='face';f.style.transform='rotateY('+(k*step)+'deg) translateZ(var(--tz))';
+  f.innerHTML=it.i+'<span class="tagl">'+it.t+'</span><h3>'+it.h+'</h3><p>'+it.p+'</p>';c.appendChild(f);
+  const b=document.createElement('button');b.setAttribute('aria-label',it.h);b.onclick=()=>{go(k);reset()};dots.appendChild(b);});
+function tz(){const w=c.offsetWidth;c.style.setProperty('--tz',(w/2/Math.tan(Math.PI/n))+'px');}
+tz();addEventListener('resize',tz);
+let cur=0,timer;
+function go(k){cur=k;c.style.transform='translateZ(calc(var(--tz) * -1)) rotateY('+(-k*step)+'deg)';
+  [...c.children].forEach((f,j)=>f.style.opacity=j===k?1:.0);
+  [...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k));}
+function reset(){clearInterval(timer);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)timer=setInterval(()=>go((cur+1)%n),3600);}
+c.querySelectorAll('.face').forEach(f=>f.style.transition='opacity .6s');
+go(0);reset();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('fm').textContent='Thanks! (Preview only: this form will be connected when the site goes live.)'});
+</script>
+</body>
+</html>

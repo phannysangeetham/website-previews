@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tom's Quality Comfort Air &amp; Heat | Tomball, TX HVAC since 2004</title>
+<meta name="description" content="Family-owned heating and air conditioning in Tomball, TX since 2004. Free same-day estimates, all brands, Daikin mini-splits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#080c16; --bg2:#0d1424; --card:#111a2e; --line:#1f2b45; --txt:#e8edf7; --mute:#93a0ba;
+  --fire:#d2412f; --fire2:#f07a3c; --ice:#2f86d6; --ice2:#7cc4f2;
+  --acc:var(--ice); --acc2:var(--ice2);
+}
+body.heat{--acc:var(--fire);--acc2:var(--fire2)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;transition:background .6s}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4,.sg{font-family:'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.concept{background:linear-gradient(90deg,var(--fire),var(--ice));color:#fff;text-align:center;font-size:13px;font-weight:700;padding:8px 16px}
+header{position:sticky;top:0;z-index:50;background:rgba(8,12,22,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:74px;gap:18px}
+.logo{display:flex;align-items:center;gap:12px}
+.mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(180deg,var(--fire) 0 50%,var(--ice) 50% 100%);display:grid;place-items:center;font:700 18px 'Space Grotesk';color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.08)}
+.logo b{font:700 18px 'Space Grotesk';display:block;line-height:1.1}
+.logo small{font-size:12px;color:var(--mute)}
+nav.m{display:flex;gap:24px;font-size:14px;color:var(--mute)}
+nav.m a:hover{color:var(--txt)}
+.tel{display:flex;align-items:center;gap:10px;white-space:nowrap;background:var(--acc);color:#fff;padding:11px 18px;border-radius:999px;font-weight:700;font-size:14px;transition:background .5s,transform .2s}
+.tel:hover{transform:translateY(-2px)}
+/* split hero */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:620px;position:relative;border-bottom:1px solid var(--line)}
+.half{position:relative;overflow:hidden;padding:80px 48px;display:flex;flex-direction:column;justify-content:flex-end}
+.half.h{background:radial-gradient(600px 400px at 30% 100%,rgba(210,65,47,.35),transparent 70%),linear-gradient(180deg,#140b0d,#0a0c14)}
+.half.c{background:radial-gradient(600px 400px at 70% 0%,rgba(47,134,214,.35),transparent 70%),linear-gradient(180deg,#0a1222,#080c16)}
+.half .ghost{position:absolute;font:700 220px/0.8 'Space Grotesk';opacity:.06;top:40px;left:30px}
+.half.c .ghost{left:auto;right:30px}
+.hero-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px;pointer-events:none}
+.hero-center>*{pointer-events:auto}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700;border:1px solid var(--line);background:rgba(8,12,22,.6);padding:7px 14px;border-radius:999px;color:var(--mute)}
+.hero h1{font-size:clamp(42px,6.4vw,86px);line-height:.98;margin:20px 0 16px;max-width:900px}
+.hero h1 .f{color:var(--fire2)} .hero h1 .i{color:var(--ice2)}
+.hero p{max-width:560px;color:var(--mute);font-size:18px}
+.ctas{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap;justify-content:center}
+.btn{padding:14px 22px;border-radius:999px;font-weight:700;transition:all .25s;display:inline-block;border:0;cursor:pointer;font:700 15px 'DM Sans'}
+.btn.p{background:var(--acc);color:#fff}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 12px 30px -10px var(--acc)}
+.btn.o{border:1px solid var(--line);color:var(--txt);background:rgba(255,255,255,.03)}
+.btn.o:hover{border-color:var(--acc2)}
+.flames span{position:absolute;bottom:-20px;width:10px;height:10px;border-radius:50%;background:var(--fire2);opacity:.0;animation:rise 6s linear infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.6}100%{transform:translateY(-560px) scale(.3);opacity:0}}
+.snow span{position:absolute;top:-20px;width:6px;height:6px;border-radius:50%;background:var(--ice2);opacity:0;animation:fall 8s linear infinite}
+@keyframes fall{0%{transform:translateY(0);opacity:0}15%{opacity:.7}100%{transform:translateY(620px);opacity:0}}
+/* strip */
+.strip{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.strip div{padding:26px 24px;border-right:1px solid var(--line)}
+.strip div:last-child{border-right:0}
+.strip b{font:700 30px 'Space Grotesk';display:block;color:var(--acc2);transition:color .5s}
+.strip span{font-size:14px;color:var(--mute)}
+section{padding:100px 0}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);transition:color .5s}
+h2{font-size:clamp(34px,4.6vw,56px);line-height:1.04;margin:10px 0 14px}
+.lede{color:var(--mute);font-size:17px;max-width:600px}
+/* signature: comfort switch */
+.dial{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center;margin-top:48px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px;position:relative;overflow:hidden}
+.dial::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:var(--acc);filter:blur(120px);opacity:.18;right:-120px;top:-140px;transition:background .6s}
+.temp{font:700 120px/1 'Space Grotesk';color:var(--acc2);transition:color .5s;text-align:center}
+.temp small{font-size:40px;vertical-align:top}
+.slider{margin-top:20px}
+.slider input{width:100%;appearance:none;-webkit-appearance:none;height:10px;border-radius:10px;background:linear-gradient(90deg,var(--ice),#6a5fb0,var(--fire));outline:none}
+.slider input::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:#fff;border:4px solid var(--acc);cursor:grab;box-shadow:0 4px 14px rgba(0,0,0,.5)}
+.slider input::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:4px solid var(--acc);cursor:grab}
+.slider .lbl{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:10px}
+.mode h3{font-size:30px;margin-bottom:10px}
+.mode p{color:var(--mute)}
+.mode ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+.mode li{display:flex;gap:12px;align-items:flex-start;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.mode li::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;border-radius:50%;background:var(--acc);transition:background .5s}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(180px,auto);gap:16px;margin-top:48px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;position:relative;overflow:hidden;transition:transform .35s,border-color .35s}
+.tile:hover{transform:translateY(-6px);border-color:var(--acc)}
+.tile h3{font-size:22px;margin-bottom:8px}
+.tile p{color:var(--mute);font-size:15px}
+.tile .n{font:700 13px 'Space Grotesk';color:var(--acc2);letter-spacing:.1em}
+.t-wide{grid-column:span 2}
+.t-tall{grid-row:span 2}
+.t-deal{background:linear-gradient(150deg,#2a0f10,#140b10);border-color:#4a1d1c}
+.t-deal .price{font:700 72px/1 'Space Grotesk';color:var(--fire2);margin:12px 0}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.brands span{font-size:13px;border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+/* how */
+.how{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.st{padding:30px;border-radius:20px;border:1px solid var(--line);background:var(--card)}
+.st .num{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 18px 'Space Grotesk';background:var(--acc);color:#fff;margin-bottom:16px;transition:background .5s}
+.st h3{font-size:21px;margin-bottom:6px}
+.st p{color:var(--mute)}
+/* why */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ck{border-left:3px solid var(--acc);padding:6px 0 6px 16px;transition:border-color .5s}
+.ck b{display:block;font-family:'Space Grotesk';font-size:18px}
+.ck span{font-size:14px;color:var(--mute)}
+/* faq */
+.faq{margin-top:40px;display:grid;gap:12px;max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+summary{cursor:pointer;font:600 18px 'Space Grotesk';list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--acc2);font-size:24px;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);margin-top:10px}
+/* contact */
+.cgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;margin-top:40px}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:13px;font-weight:700;color:var(--mute);margin:14px 0 6px}
+input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--line);color:var(--txt);border-radius:12px;padding:13px 14px;font:15px 'DM Sans'}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--acc);border-color:transparent}
+form .btn{margin-top:22px}
+.fmsg{margin-top:12px;font-size:14px;color:var(--acc2);min-height:20px}
+.side{display:grid;gap:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.box h4{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--acc2);margin-bottom:8px}
+.box .big{font:700 30px 'Space Grotesk'}
+.box table{width:100%;font-size:15px;border-collapse:collapse}
+.box td{padding:5px 0;border-bottom:1px dashed var(--line)}
+.box td:last-child{text-align:right;color:var(--mute)}
+.mapbox{border-radius:18px;overflow:hidden;border:1px solid var(--line);height:240px}
+.mapbox iframe{width:100%;height:100%;border:0;filter:invert(.9) hue-rotate(180deg) saturate(.6)}
+footer{padding:40px 0 110px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+.fab{display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:60;background:var(--acc);color:#fff;text-align:center;font-weight:700;padding:15px;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+.rv{opacity:0;transform:translateY(30px) scale(.98);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:960px){
+  nav.m{display:none}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .half{display:none}
+  .hero-center{position:relative;padding:80px 24px;background:radial-gradient(500px 300px at 0% 100%,rgba(210,65,47,.3),transparent 70%),radial-gradient(500px 300px at 100% 0%,rgba(47,134,214,.3),transparent 70%)}
+  .strip{grid-template-columns:1fr 1fr}
+  .strip div:nth-child(2){border-right:0}
+  .strip div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .dial,.why,.cgrid{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .wrap{padding:0 16px}
+  .logo small{display:none}
+  .logo b{font-size:15px}
+  .tel{padding:9px 13px;font-size:13px}
+  .tel .t2{display:none}
+  section{padding:70px 0}
+  .bento{grid-template-columns:1fr}
+  .t-wide,.t-tall{grid-column:auto;grid-row:auto}
+  .checks,.r2{grid-template-columns:1fr}
+  .dial{padding:26px}
+  .temp{font-size:92px}
+  .fab{display:block}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for Tom's Quality Comfort Air &amp; Heat. Not the official website.</div>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top"><span class="mark">T</span><span><b>Tom's Quality Comfort</b><small>Air &amp; Heat · Tomball, TX</small></span></a>
+    <nav class="m"><a href="#comfort">Heating &amp; cooling</a><a href="#services">Services</a><a href="#why">Why us</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    <a class="tel" href="tel:+12816121016">Call <span class="t2">or text</span> (281) 612-1016</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="half h"><span class="ghost">HEAT</span><div class="flames" aria-hidden="true"></div></div>
+  <div class="half c"><span class="ghost">COOL</span><div class="snow" aria-hidden="true"></div></div>
+  <div class="hero-center">
+    <span class="pill">Family owned · Serving Tomball since 2004</span>
+    <h1>Hot Texas summer or a <span class="i">cold snap</span>, we keep your home <span class="f">comfortable</span>.</h1>
+    <p>Air conditioning and heating installation, repair and maintenance for all brands, with free same-day estimates and flat-rate pricing you approve before we start.</p>
+    <div class="ctas"><a class="btn p" href="#contact">Get a free same-day estimate</a><a class="btn o" href="tel:+12816121016">(281) 612-1016</a></div>
+  </div>
+</section>
+<div class="strip">
+  <div><b>2004</b><span>Serving Tomball since</span></div>
+  <div><b>120+ yrs</b><span>Combined experience</span></div>
+  <div><b>Same day</b><span>Call before 2 PM CST</span></div>
+  <div><b>10% off</b><span>Veterans, police &amp; seniors</span></div>
+</div>
+
+<section id="comfort">
+  <div class="wrap">
+    <p class="eyebrow rv">Heating or cooling?</p>
+    <h2 class="rv">Slide to see how we help</h2>
+    <p class="lede rv">Drag the dial. Whatever the season, we've got your system covered.</p>
+    <div class="dial rv">
+      <div>
+        <div class="temp" id="tempOut" aria-live="polite">72<small>°</small></div>
+        <div class="slider">
+          <input type="range" id="temp" min="55" max="95" value="72" aria-label="Outdoor temperature">
+          <div class="lbl"><span>Cold snap</span><span>Texas summer</span></div>
+        </div>
+      </div>
+      <div class="mode" id="mode"></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="padding-top:20px">
+  <div class="wrap">
+    <p class="eyebrow rv">Services</p>
+    <h2 class="rv">Everything your HVAC system needs</h2>
+    <div class="bento">
+      <div class="tile t-wide t-tall rv"><span class="n">01</span><h3>AC services</h3><p>Installation, repair and maintenance for all brands, with flat-rate pricing. We're an Amana Authorized Dealer, install Daikin, and service Carrier, Trane, Lennox and more.</p><div class="brands"><span>Amana</span><span>Daikin</span><span>Carrier</span><span>Trane</span><span>Lennox</span></div></div>
+      <div class="tile t-deal rv"><span class="n">SEASONAL</span><h3>Winter heating tune-up</h3><div class="price">$79</div><p>Checks safety controls, electrical connections and performance. Running through February.</p></div>
+      <div class="tile rv"><span class="n">02</span><h3>Heating services</h3><p>Keep the heat reliable when the temperature drops.</p></div>
+      <div class="tile rv"><span class="n">03</span><h3>Emergency repair</h3><p>Heating and air emergencies, often same-day.</p></div>
+      <div class="tile rv"><span class="n">04</span><h3>Daikin mini-splits</h3><p>Ductless comfort with zone control, great for additions.</p></div>
+      <div class="tile t-wide rv"><span class="n">05</span><h3>HVAC assessments</h3><p>Written quotes you can use for insurance claims.</p></div>
+      <div class="tile rv"><span class="n">06</span><h3>Air filtration</h3><p>Cleaner air for your household.</p></div>
+      <div class="tile rv"><span class="n">07</span><h3>Commercial HVAC</h3><p>Fast turnaround with stocked trucks.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="how">
+  <div class="wrap">
+    <p class="eyebrow rv">How it works</p>
+    <h2 class="rv">Comfort in three steps</h2>
+    <div class="steps">
+      <div class="st rv"><div class="num">1</div><h3>Call, text or request online</h3><p>Reach us at (281) 612-1016. Call before 2 PM CST for same-day service.</p></div>
+      <div class="st rv"><div class="num">2</div><h3>Free estimate, approved upfront</h3><p>Flat-rate pricing. You approve the cost before any work starts.</p></div>
+      <div class="st rv"><div class="num">3</div><h3>Licensed techs fix it right</h3><p>Background-checked, drug-tested technicians who are licensed, insured and EPA-certified.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap why">
+    <div class="rv">
+      <p class="eyebrow">Why Tom's</p>
+      <h2>Family owned. Tomball proud.</h2>
+      <p class="lede">We've been keeping Tomball homes and businesses comfortable since 2004. Our team brings over 120 years of combined experience to every job, and we treat your home like our own.</p>
+    </div>
+    <div class="checks">
+      <div class="ck rv"><b>Free same-day estimates</b><span>No cost to find out what you need.</span></div>
+      <div class="ck rv"><b>All brands</b><span>Whatever system you have.</span></div>
+      <div class="ck rv"><b>10% off</b><span>For veterans, police and seniors.</span></div>
+      <div class="ck rv"><b>Licensed &amp; insured</b><span>EPA-certified, too.</span></div>
+      <div class="ck rv"><b>Vetted technicians</b><span>Background-checked and drug-tested.</span></div>
+      <div class="ck rv"><b>Family owned</b><span>Serving Tomball since 2004.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="how">
+  <div class="wrap">
+    <p class="eyebrow rv">FAQ</p>
+    <h2 class="rv">Good questions</h2>
+    <div class="faq">
+      <details class="rv"><summary>How fast can you get here?</summary><p>Call before 2 PM CST and we can usually provide same-day service. Emergency heating and air repairs are often handled the same day.</p></details>
+      <details class="rv"><summary>Can your assessment help with an insurance claim?</summary><p>Yes. Our HVAC assessments come with written quotes you can use for insurance claims.</p></details>
+      <details class="rv"><summary>Is a mini-split right for my addition?</summary><p>Daikin ductless mini-splits are a great fit for additions, with zone control so you can set each room's comfort.</p></details>
+      <details class="rv"><summary>Why add air filtration?</summary><p>Better filtration means cleaner air for your household. Ask us which option fits your system.</p></details>
+      <details class="rv"><summary>Do you work on commercial systems?</summary><p>Yes. We provide commercial HVAC service with fast turnaround and stocked trucks.</p></details>
+      <details class="rv"><summary>What's in the $79 winter heating tune-up?</summary><p>We check safety controls, electrical connections and performance. The deal runs through February.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <p class="eyebrow rv">Contact</p>
+    <h2 class="rv">Request service</h2>
+    <p class="lede rv">Fill out this short form and we'll contact you shortly, or call or text (281) 612-1016.</p>
+    <div class="cgrid">
+      <form class="rv" id="qf">
+        <div class="r2"><div><label for="n">Full name</label><input id="n" required></div><div><label for="p">Phone</label><input id="p" type="tel" required></div></div>
+        <label for="e">Email</label><input id="e" type="email" required>
+        <label for="s">Service</label>
+        <select id="s"><option>AC repair</option><option>AC installation</option><option>Heating service</option><option>Winter heating tune-up</option><option>Daikin mini-split</option><option>HVAC assessment</option><option>Air filtration</option><option>Commercial HVAC</option><option>Emergency</option></select>
+        <label for="m">Message</label><textarea id="m" rows="4"></textarea>
+        <button class="btn p" type="submit">Send request</button>
+        <p class="fmsg" id="fm" aria-live="polite"></p>
+      </form>
+      <div class="side rv">
+        <div class="box"><h4>Call or text</h4><a class="big" href="tel:+12816121016">(281) 612-1016</a><p style="color:var(--mute);margin-top:4px">Local: <a href="tel:+12813511616">(281) 351-1616</a><br><a href="mailto:qualitycomfortac@yahoo.com">qualitycomfortac@yahoo.com</a></p></div>
+        <div class="box"><h4>Hours</h4><table><tr><td>Mon – Fri</td><td>8:00 am – 5:00 pm</td></tr><tr><td>Sat – Sun</td><td>8:00 am – 4:00 pm</td></tr></table></div>
+        <div class="box"><h4>Location &amp; service area</h4><p>22806 Industry Ln, Tomball, TX 77375<br><span style="color:var(--mute)">Serving Tomball, TX and surrounding areas</span></p></div>
+        <div class="mapbox"><iframe title="Map to Tom's Quality Comfort" loading="lazy" src="https://maps.google.com/maps?q=22806+Industry+Ln,+Tomball,+TX+77375&z=14&output=embed"></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap ft">
+    <div><b class="sg" style="color:var(--txt);font-size:18px">Tom's Quality Comfort Air &amp; Heat</b><br>Family owned · Serving Tomball since 2004<br>22806 Industry Ln, Tomball, TX 77375</div>
+    <div><a href="tel:+12816121016">(281) 612-1016</a><br><a href="mailto:qualitycomfortac@yahoo.com">qualitycomfortac@yahoo.com</a></div>
+  </div>
+  <div class="wrap" style="margin-top:18px;font-size:12px">Concept redesign prepared for Tom's Quality Comfort Air &amp; Heat by Phanny Sangeetham. Not the official website.</div>
+</footer>
+<a class="fab" href="tel:+12816121016">Call or text (281) 612-1016</a>
+<script>
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce){
+  const f=document.querySelector('.flames'),s=document.querySelector('.snow');
+  for(let i=0;i<18;i++){const a=document.createElement('span');a.style.left=Math.random()*100+'%';a.style.animationDelay=(Math.random()*6)+'s';a.style.width=a.style.height=(6+Math.random()*10)+'px';f.appendChild(a);
+    const b=document.createElement('span');b.style.left=Math.random()*100+'%';b.style.animationDelay=(Math.random()*8)+'s';s.appendChild(b);}
+}
+const modes={
+  heat:{t:'Heating season',p:'When a Texas cold snap hits, we keep the heat running.',l:['Heating repair and service for all brands','$79 winter heating tune-up: safety controls, electrical connections and performance','Emergency heating repair, often same-day']},
+  mild:{t:'Perfect weather? Plan ahead.',p:'Mild days are the best time to get your system checked or upgraded.',l:['Free same-day estimates','Daikin ductless mini-splits with zone control','Air filtration for cleaner indoor air']},
+  cool:{t:'Cooling season',p:'Tomball summers are no joke. We keep the cold air coming.',l:['AC installation, repair and maintenance','Flat-rate pricing you approve upfront','Same-day service when you call before 2 PM CST']}
+};
+const r=document.getElementById('temp'),o=document.getElementById('tempOut'),m=document.getElementById('mode');
+function upd(){const v=+r.value;o.innerHTML=v+'<small>°</small>';const k=v<66?'heat':v>80?'cool':'mild';
+  document.body.classList.toggle('heat',k==='heat');const d=modes[k];
+  m.innerHTML='<h3>'+d.t+'</h3><p>'+d.p+'</p><ul>'+d.l.map(x=>'<li>'+x+'</li>').join('')+'</ul>';}
+r.addEventListener('input',upd);upd();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.getElementById('qf').addEventListener('submit',e=>{e.preventDefault();document.getElementById('fm').textContent='Thanks! (Preview only: this form will be connected when the site goes live.)'});
+</script>
+</body>
+</html>
