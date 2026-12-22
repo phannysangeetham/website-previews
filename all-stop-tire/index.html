@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>All Stop Tire Shop | New &amp; Used Tires, Flat Repair, Tow Service | Spring, TX</title>
+<meta name="description" content="All Stop Tire Shop on Spring Cypress Rd in Spring, TX. New and used tires, flat repair, mounting, balancing, alignment, rims, commercial tires and tow service, 24 hours a day. Call ahead.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0b;--bg2:#121214;--card:#18181b;--ln:#2a2a2f;--or:#ff5a1f;--or2:#ff7a45;--ch:#c9ccd3;--tx:#f2f2f4;--mu:#9a9ba3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'Sora',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.t{font-family:'Teko',Impact,sans-serif;font-weight:600;letter-spacing:.01em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.concept{background:var(--or);color:#140600;text-align:center;font-size:13px;font-weight:700;padding:8px 16px}
+.topbar{background:#000;border-bottom:1px solid var(--ln);font-size:13px;color:var(--mu)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.live{display:inline-flex;align-items:center;gap:8px;color:var(--tx);font-weight:600}
+.live i{width:8px;height:8px;border-radius:50%;background:#3ee07a;box-shadow:0 0 0 0 rgba(62,224,122,.6);animation:pl 2s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 9px rgba(62,224,122,0)}100%{box-shadow:0 0 0 0 rgba(62,224,122,0)}}
+header{position:sticky;top:0;z-index:50;background:rgba(10,10,11,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:72px;gap:18px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{flex:none}
+.brand b{font:700 30px/0.9 'Teko',sans-serif;letter-spacing:.02em;text-transform:uppercase}
+.brand b span{color:var(--or)}
+.brand small{display:block;font-size:10px;letter-spacing:.24em;color:var(--mu);text-transform:uppercase}
+nav{display:flex;gap:26px;font-size:14px;font-weight:500;color:var(--mu)}
+nav a:hover{color:var(--or2)}
+.call{background:var(--or);color:#140600;font-weight:700;padding:11px 18px;border-radius:6px;white-space:nowrap;transition:all .2s;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.call:hover{background:var(--or2)}
+/* hero */
+.hero{position:relative;padding:70px 0 90px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent 0 40px,rgba(255,255,255,.015) 40px 80px)}
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative}
+.hero .eb{font:600 20px 'Teko',sans-serif;letter-spacing:.2em;color:var(--or2);text-transform:uppercase}
+.hero h1{font:700 clamp(64px,10vw,140px)/.82 'Teko',sans-serif;text-transform:uppercase;margin:10px 0 18px}
+.hero h1 .o{color:var(--or)}
+.hero h1 .s{-webkit-text-stroke:2px var(--ch);color:transparent}
+.hero p{font-size:18px;color:var(--mu);max-width:520px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;font:700 15px 'Sora',sans-serif;border:0;cursor:pointer;transition:all .25s;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.btn.o{background:var(--or);color:#140600}.btn.o:hover{background:var(--or2);transform:translateY(-2px)}
+.btn.g{background:var(--card);color:var(--tx);box-shadow:inset 0 0 0 1px var(--ln)}.btn.g:hover{box-shadow:inset 0 0 0 1px var(--or)}
+.tirebox{position:relative;aspect-ratio:1;max-width:500px;margin:0 auto;width:100%}
+#tire{width:100%;height:100%;will-change:transform}
+.badge{position:absolute;right:0;bottom:8%;background:var(--or);color:#140600;padding:14px 18px;font:700 28px/0.9 'Teko',sans-serif;text-transform:uppercase;transform:rotate(-6deg);box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.badge small{display:block;font:600 12px 'Sora',sans-serif;text-transform:none}
+/* marquee */
+.marq{border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);background:var(--bg2);overflow:hidden;white-space:nowrap;padding:16px 0}
+.marq div{display:inline-block;animation:mq 30s linear infinite;font:600 30px 'Teko',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--ch)}
+.marq span{margin:0 26px}.marq span.d{color:var(--or)}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.kick{font:600 20px 'Teko',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--or2)}
+h2{font:700 clamp(48px,6.5vw,86px)/.88 'Teko',sans-serif;text-transform:uppercase;margin:6px 0 14px}
+.sub{color:var(--mu);font-size:17px;max-width:620px}
+/* tabs */
+.tabwrap{margin-top:40px;display:grid;grid-template-columns:280px 1fr;gap:24px}
+.tlist{display:grid;gap:8px;align-content:start;min-width:0}.tabwrap>*{min-width:0}
+.tlist button{text-align:left;background:var(--card);border:0;box-shadow:inset 0 0 0 1px var(--ln);color:var(--mu);padding:18px 20px;font:600 26px/1 'Teko',sans-serif;text-transform:uppercase;letter-spacing:.04em;cursor:pointer;transition:all .2s;display:flex;justify-content:space-between;align-items:center}
+.tlist button:hover{color:var(--tx)}
+.tlist button.on{background:var(--or);color:#140600;box-shadow:none}
+.tpanel{background:var(--card);box-shadow:inset 0 0 0 1px var(--ln);padding:36px;min-height:360px;position:relative;overflow:hidden}
+.tpanel::after{content:"";position:absolute;right:-90px;bottom:-90px;width:280px;height:280px;border-radius:50%;border:34px dashed rgba(255,90,31,.08)}
+.tpanel h3{font:700 48px/.9 'Teko',sans-serif;text-transform:uppercase}
+.tpanel p{color:var(--mu);margin:12px 0 22px;max-width:560px}
+.tpanel ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;position:relative;z-index:1}
+.tpanel li{padding:12px 0 12px 28px;border-bottom:1px solid var(--ln);position:relative;font-weight:500}
+.tpanel li::before{content:"";position:absolute;left:0;top:19px;width:14px;height:8px;background:var(--or);clip-path:polygon(0 0,70% 0,100% 50%,70% 100%,0 100%)}
+.fd{animation:fd .4s both}@keyframes fd{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+/* decoder - signature */
+.dec{background:var(--bg2);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.dgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:40px}
+.side{background:radial-gradient(circle at 50% 120%,#202024 0 52%,#111113 53% 72%,transparent 73%);aspect-ratio:2/1;position:relative;display:flex;align-items:flex-start;justify-content:center;padding-top:9%;border-radius:12px;overflow:hidden}
+.side .code{font:700 clamp(40px,6vw,74px)/1 'Teko',sans-serif;letter-spacing:.06em;color:var(--ch);display:flex;gap:2px;text-shadow:0 2px 0 #000}
+.side .code span{padding:0 4px;border-bottom:4px solid transparent;transition:all .25s;cursor:default}
+.side .code span.hl{color:var(--or);border-color:var(--or)}
+.dform{display:flex;gap:10px;margin:22px 0 18px;flex-wrap:wrap}
+.dform input{flex:1;min-width:180px;background:var(--bg);border:0;box-shadow:inset 0 0 0 1px var(--ln);padding:14px 16px;color:var(--tx);font:700 24px 'Teko',sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.dform input:focus{outline:2px solid var(--or)}
+.parts{display:grid;gap:10px}
+.part{display:grid;grid-template-columns:110px 1fr;gap:14px;align-items:center;background:var(--card);box-shadow:inset 0 0 0 1px var(--ln);padding:14px 18px;transition:all .2s;cursor:default}
+.part:hover,.part.hl{box-shadow:inset 0 0 0 1px var(--or)}
+.part b{font:700 30px/1 'Teko',sans-serif;color:var(--or)}
+.part span{color:var(--mu);font-size:14.5px}
+.part span strong{color:var(--tx);display:block;font-size:15px}
+.err{color:var(--or2);font-size:14px;min-height:20px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;box-shadow:inset 0 0 0 1px var(--ln)}
+.steps div{padding:34px;border-right:1px solid var(--ln);transition:background .3s}
+.steps div:last-child{border:0}
+.steps div:hover{background:var(--card)}
+.steps b{font:700 64px/.8 'Teko',sans-serif;color:var(--or)}
+.steps h4{font:600 30px/1 'Teko',sans-serif;text-transform:uppercase;margin:12px 0 8px}
+.steps p{color:var(--mu);font-size:15px}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.why div{background:var(--card);box-shadow:inset 0 0 0 1px var(--ln);padding:26px;transition:transform .3s}
+.why div:hover{transform:translateY(-6px)}
+.why .n{font:700 48px/1 'Teko',sans-serif;color:var(--tx)}
+.why .n span{color:var(--or)}
+.why p{color:var(--mu);font-size:14.5px}
+/* contact */
+.contact{background:var(--bg2);border-top:1px solid var(--ln)}
+.cgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;margin-top:40px}
+form{background:var(--card);box-shadow:inset 0 0 0 1px var(--ln);padding:30px;display:grid;gap:14px}
+form button{justify-self:start}
+label{font-size:13px;font-weight:600;color:var(--mu)}
+input,select,textarea{width:100%;margin-top:6px;background:var(--bg);border:0;box-shadow:inset 0 0 0 1px var(--ln);padding:13px 14px;color:var(--tx);font:400 15px 'Sora',sans-serif}
+form input:focus,select:focus,textarea:focus{outline:2px solid var(--or)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.info{display:grid;gap:10px;align-content:start}
+.info .card{background:var(--card);box-shadow:inset 0 0 0 1px var(--ln);padding:16px 20px}
+.info .card b{display:block;font:600 16px 'Teko',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--or2)}
+.map{overflow:hidden;box-shadow:inset 0 0 0 1px var(--ln);height:230px}
+.map iframe{width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(180deg) grayscale(.5)}
+footer{border-top:1px solid var(--ln);padding:36px 0 100px;color:var(--mu);font-size:14px}
+.frow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fcall{display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:70;background:var(--or);color:#140600;text-align:center;padding:16px;font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.6)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.vis{opacity:1;transform:none}
+@media (max-width:980px){
+ nav{display:none}
+ .hgrid,.dgrid,.cgrid{grid-template-columns:1fr}
+ .tabwrap{grid-template-columns:1fr}
+ .tlist{grid-template-columns:1fr 1fr}
+ .why{grid-template-columns:1fr 1fr}
+ .steps{grid-template-columns:1fr}.steps div{border-right:0;border-bottom:1px solid var(--ln)}
+ .tirebox{max-width:340px}
+}
+@media (max-width:560px){
+ .tpanel ul,.two,.why{grid-template-columns:1fr}
+ .tpanel{padding:26px}.tlist button{font-size:21px;padding:14px}
+ .fcall{display:block}
+ .hd .call{padding:9px 12px;font-size:13px}
+ .brand small{display:none}
+ section{padding:72px 0}
+ .topbar .wrap{justify-content:center}
+ .topbar .addr{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for All Stop Tire Shop. Not the official website.</div>
+<div class="topbar"><div class="wrap"><span class="live"><i></i>Tires &amp; tow service, 24 hours a day &middot; please call ahead</span><span class="addr">9337 Spring Cypress Rd, Suite 10B &middot; Spring, TX 77379</span></div></div>
+<header>
+ <div class="wrap hd">
+  <a href="#top" class="brand">
+   <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#ff5a1f" stroke-width="5" stroke-dasharray="5 3"/><circle cx="20" cy="20" r="8" fill="#c9ccd3"/><circle cx="20" cy="20" r="3" fill="#0a0a0b"/></svg>
+   <span><b>All Stop <span>Tire</span></b><small>On top of everything</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#decoder">Tire size decoder</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+  <a class="call" href="tel:+13462285836">Call 346-228-5836</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hgrid">
+  <div>
+   <span class="eb">Spring &middot; Cypress &middot; The Woodlands area</span>
+   <h1>Where the <span class="o">rubber</span><br><span class="s">meets</span> the road.</h1>
+   <p>New and used tires, flat repairs, rims, alignments, commercial tires and tow service. Day and night, 24 hours a day. Just call ahead for availability.</p>
+   <div class="ctas"><a class="btn o" href="tel:+13462285836">Call 346-228-5836</a><a class="btn g" href="#contact">Book a tire replacement</a></div>
+  </div>
+  <div class="tirebox">
+   <svg id="tire" viewBox="0 0 400 400" aria-hidden="true">
+    <defs><radialGradient id="rim" cx="50%" cy="45%"><stop offset="0" stop-color="#e3e5ea"/><stop offset=".7" stop-color="#9a9ea8"/><stop offset="1" stop-color="#5e626b"/></radialGradient></defs>
+    <circle cx="200" cy="200" r="190" fill="#141416"/>
+    <g id="tread"></g>
+    <circle cx="200" cy="200" r="150" fill="#1c1c20" stroke="#2a2a2f" stroke-width="3"/>
+    <circle cx="200" cy="200" r="104" fill="url(#rim)"/>
+    <g id="spokes" fill="#2b2d33"></g>
+    <circle cx="200" cy="200" r="30" fill="#3a3d44"/><circle cx="200" cy="200" r="12" fill="#ff5a1f"/>
+    <path id="arc" d="M200,200 m-128,0 a128,128 0 1,1 256,0 a128,128 0 1,1 -256,0" fill="none"/>
+    <text font-family="Teko,Impact,sans-serif" font-size="22" letter-spacing="6" fill="#6f727b"><textPath href="#arc">ALL STOP TIRE SHOP &#8226; SPRING TX &#8226; ON TOP OF EVERYTHING &#8226;</textPath></text>
+   </svg>
+   <div class="badge">Open 24 hrs<small>Call ahead for availability</small></div>
+  </div>
+ </div>
+</section>
+
+<div class="marq" aria-label="Tire brands"><div id="mq"></div></div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="reveal"><span class="kick">Services</span><h2>Pick your stop.</h2><p class="sub">Everything from a quick flat fix to a full set of new tires on new rims.</p></div>
+  <div class="tabwrap reveal">
+   <div class="tlist" role="tablist" id="tlist"></div>
+   <div class="tpanel" id="tpanel" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section class="dec" id="decoder">
+ <div class="wrap">
+  <div class="reveal"><span class="kick">Tire size decoder</span><h2>What's on your sidewall?</h2><p class="sub">Type the size printed on your tire. We'll break it down so you know exactly what to ask for when you call.</p></div>
+  <div class="dgrid">
+   <div class="reveal">
+    <div class="side"><div class="code" id="code"></div></div>
+    <div class="dform"><input id="size" value="225/65R17" aria-label="Tire size" maxlength="14"><button class="btn o" id="go">Decode</button></div>
+    <div class="err" id="err"></div>
+   </div>
+   <div class="parts reveal" id="parts"></div>
+  </div>
+ </div>
+</section>
+
+<section id="how">
+ <div class="wrap">
+  <div class="reveal"><span class="kick">How it works</span><h2>Three steps. Back on the road.</h2></div>
+  <div class="steps reveal">
+   <div><b>01</b><h4>Call ahead</h4><p>Tell us your tire size and what's going on. We'll confirm we're ready for you, day or night.</p></div>
+   <div><b>02</b><h4>Roll in or get towed</h4><p>Drive over to Spring Cypress Rd, or let our tow service bring the vehicle to us.</p></div>
+   <div><b>03</b><h4>Done right</h4><p>Mounted, balanced and checked. A new tire replacement takes about an hour.</p></div>
+  </div>
+ </div>
+</section>
+
+<section style="background:var(--bg2);border-top:1px solid var(--ln)">
+ <div class="wrap">
+  <div class="reveal"><span class="kick">Why All Stop</span><h2>On top of everything.</h2></div>
+  <div class="why">
+   <div class="reveal"><div class="n">24<span>/</span>7</div><p>Tires and tow service around the clock. Call ahead so we're ready.</p></div>
+   <div class="reveal"><div class="n">New<span>+</span>Used</div><p>Options for every budget, from used tires to a new premium set.</p></div>
+   <div class="reveal"><div class="n">Free</div><p>Tire check, so you know where you stand before you spend.</p></div>
+   <div class="reveal"><div class="n">2019</div><p>Serving Spring and the Cypress area since we opened.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="reveal"><span class="kick">Contact</span><h2>Need tires now?</h2><p class="sub">Call for the fastest answer, or send a request and we'll get back to you.</p></div>
+  <div class="cgrid">
+   <form class="reveal" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks! (Preview only: form not connected)';">
+    <div class="two"><label>Name<input required placeholder="Your name"></label><label>Phone<input type="tel" placeholder="(346) 000-0000"></label></div>
+    <div class="two"><label>Service<select id="svc"><option>New tire replacement</option><option>Used tires</option><option>Flat repair</option><option>Rotation / balancing</option><option>Wheel alignment</option><option>Rims &amp; tires</option><option>Commercial tires</option><option>Tow service</option><option>Stripped lug nut / stud</option></select></label><label>Tire size<input id="szf" placeholder="e.g. 225/65R17"></label></div>
+    <label>Anything else?<textarea rows="4" placeholder="Vehicle, number of tires, when you need it"></textarea></label>
+    <button class="btn o" type="submit">Send request</button>
+   </form>
+   <div class="info reveal">
+    <div class="card"><b>Phone</b><a href="tel:+13462285836">346-228-5836</a></div>
+    <div class="card"><b>Email</b><a href="mailto:allstoptireshop@gmail.com">allstoptireshop@gmail.com</a></div>
+    <div class="card"><b>Address</b>9337 Spring Cypress Rd, Suite 10B, Spring, TX 77379</div>
+    <div class="card"><b>Hours</b>24 hours a day. Please call ahead for availability.</div>
+    <div class="map"><iframe title="Map to All Stop Tire Shop" loading="lazy" src="https://maps.google.com/maps?q=9337%20Spring%20Cypress%20Rd%2C%20Spring%2C%20TX%2077379&output=embed"></iframe></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap frow"><div><b class="t" style="font-size:24px;color:var(--tx)">ALL STOP TIRE SHOP</b><br>On top of everything &middot; Spring, TX &middot; Instagram @allstoptire</div><div>Concept redesign preview. Not the official website.</div></div></footer>
+<a class="fcall" href="tel:+13462285836">Call All Stop Tire &middot; 346-228-5836</a>
+<script>
+// tire build
+(function(){const tr=document.getElementById('tread'),sp=document.getElementById('spokes');
+for(let i=0;i<48;i++){const r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('x',193);r.setAttribute('y',12);r.setAttribute('width',14);r.setAttribute('height',30);r.setAttribute('rx',2);r.setAttribute('fill',i%2?'#232327':'#1b1b1e');r.setAttribute('transform',`rotate(${i*7.5} 200 200)`);tr.appendChild(r);}
+for(let i=0;i<5;i++){const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d','M190 175 L182 104 Q200 98 218 104 L210 175 Z');p.setAttribute('transform',`rotate(${i*72} 200 200)`);sp.appendChild(p);}})();
+const tire=document.getElementById('tire');const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!rm){let base=0;function spin(){base+=.15;tire.style.transform=`rotate(${base+scrollY*.35}deg)`;requestAnimationFrame(spin);}spin();}
+// marquee
+const brands=['Bridgestone','Firestone','Cooper','Kumho','Mastercraft','Kenda','Vercelli','Blizzak','Potenza','Turanza','Dueler','Ecopia','DriveGuard','Destination'];
+const one=brands.map(b=>`<span>${b}</span><span class="d">&#9679;</span>`).join('');document.getElementById('mq').innerHTML=one+one;
+// tabs
+const tabs={
+ "New Tires":{d:"Passenger, light-truck and commercial tires from the brands drivers trust, mounted and balanced.",l:["New tire replacement","Mounting","Balancing","Bridgestone & Firestone lines","Cooper, Kumho & Mastercraft","Kenda & Vercelli"]},
+ "Used Tires":{d:"Good used tires when you need a budget-friendly fix that gets you back on the road.",l:["Used tires for sale","Call for sizes in stock","Mounting & balancing","Free tire check"]},
+ "Repairs":{d:"Flats, rotations and the small things that keep your tires lasting longer.",l:["Flat repair","Tire rotation","Wheel alignment","Tire check / inspection","Stripped lug nut removal","Stud replacement"]},
+ "Rims":{d:"Wheels and rims sold on their own or as a tire-and-rim package.",l:["Rims and tires","Wheels & rims","Mount & balance on new rims","Ask about sizes in stock"]},
+ "Commercial":{d:"Tires for work trucks and commercial vehicles, so your business keeps moving.",l:["Commercial tires for sale","Light-truck tires","Preventive maintenance","Call ahead for availability"]},
+ "Tow Service":{d:"Stuck with a flat or a vehicle that won't move? Our tow service brings it in.",l:["Tow service","Available 24 hours a day","Bring it straight to the shop","Call 346-228-5836"]}
+};
+const tl=document.getElementById('tlist'),tp=document.getElementById('tpanel');
+Object.keys(tabs).forEach((k,i)=>{const b=document.createElement('button');b.innerHTML=`${k}<span>&rarr;</span>`;b.setAttribute('role','tab');b.onclick=()=>show(k,b);tl.appendChild(b);if(!i)show(k,b);});
+function show(k,b){tl.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');const t=tabs[k];tp.innerHTML=`<div class="fd"><h3>${k}</h3><p>${t.d}</p><ul>${t.l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;}
+// decoder
+function decode(){const v=document.getElementById('size').value.toUpperCase().replace(/\s/g,'');const m=v.match(/^(P|LT)?(\d{3})\/(\d{2})(Z?R|D|B)(\d{2})$/);const err=document.getElementById('err');
+ if(!m){err.textContent='Try the format 225/65R17 (or P225/65R17, LT265/70R17).';return;}err.textContent='';
+ const [_,type,w,a,c,r]=m;const code=document.getElementById('code');
+ const segs=[type?['t',type]:null,['w',w],['s','/'],['a',a],['c',c],['r',r]].filter(Boolean);
+ code.innerHTML=segs.map(s=>`<span data-p="${s[0]}">${s[1]}</span>`).join('');
+ const sw=(w/25.4*a/100);const dia=(sw*2+ +r).toFixed(1);
+ const parts=[type?['t',type,type==='LT'?'Light truck':'Passenger','Tire built for '+(type==='LT'?'trucks hauling or towing heavier loads.':'cars, SUVs and minivans.')]:null,
+  ['w',w,'Width: '+w+' mm','About '+(w/25.4).toFixed(1)+' inches across the tread.'],
+  ['a',a,'Aspect ratio: '+a,'Sidewall height is '+a+'% of the width (about '+sw.toFixed(1)+' in).'],
+  ['c',c,c==='D'?'Diagonal (bias-ply)':c==='B'?'Belted bias':'Radial construction',c.includes('R')?'The most common build for today\'s cars and trucks.':'An older construction, mostly on trailers and specialty tires.'],
+  ['r',r,'Rim: '+r+' inches','Fits a '+r+'-inch wheel. Overall height is roughly '+dia+' in.']].filter(Boolean);
+ document.getElementById('parts').innerHTML=parts.map(p=>`<div class="part" data-p="${p[0]}"><b>${p[1]}</b><span><strong>${p[2]}</strong>${p[3]}</span></div>`).join('');
+ document.querySelectorAll('.part').forEach(el=>{el.onmouseenter=()=>hl(el.dataset.p);el.onmouseleave=()=>hl(null);});
+ document.getElementById('szf').value=v;}
+function hl(p){document.querySelectorAll('#code span').forEach(s=>s.classList.toggle('hl',s.dataset.p===p));document.querySelectorAll('.part').forEach(s=>s.classList.toggle('hl',s.dataset.p===p));}
+document.getElementById('go').onclick=decode;document.getElementById('size').addEventListener('keydown',e=>{if(e.key==='Enter')decode();});decode();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

@@ -12,3 +12,8 @@
 | Vernon's Kuntry Katfish | Conroe, TX | 2026-12-21 | https://phannysangeetham.github.io/website-previews/kuntry-katfish/ | Yes (info@kuntrykatfish.com) |
 | Penick Tire & Auto Supply | Hearne, TX | 2026-12-21 | https://phannysangeetham.github.io/website-previews/penick-tire-auto/ | Yes (pautosupply@att.net) |
 | Whistle Stop Cafe | Conroe, TX | 2026-12-21 | https://phannysangeetham.github.io/website-previews/whistle-stop-cafe/ | No (phone only) |
+| La Casita Mexican Restaurant | Navasota, TX | 2026-12-22 | https://phannysangeetham.github.io/website-previews/la-casita-navasota/ | Yes (info@lacasitanavasota.com) |
+| NKQ Plumbing, LLC | Navasota, TX | 2026-12-22 | https://phannysangeetham.github.io/website-previews/nkq-plumbing/ | Yes (nkqplumbing@gmail.com) |
+| 290 Grass LLC | Cypress, TX | 2026-12-22 | https://phannysangeetham.github.io/website-previews/290-grass/ | Yes (info@290grass.com) |
+| All Stop Tire Shop | Spring, TX (The Woodlands/Cypress area) | 2026-12-22 | https://phannysangeetham.github.io/website-previews/all-stop-tire/ | Yes (allstoptireshop@gmail.com) |
+| Southwest Car Care Center | Katy, TX | 2026-12-22 | https://phannysangeetham.github.io/website-previews/southwest-car-care/ | Form only |

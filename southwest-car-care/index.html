@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Southwest Car Care Center | Family Auto Repair Since 1990 | Katy, TX</title>
+<meta name="description" content="Family owned auto repair on South Mason Rd in Katy since 1990. Brakes, A/C, alignments, diagnostics, emissions repair, factory scheduled maintenance and more. Old fashioned service in the 21st century.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Libre+Franklin:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120d0c;--bg2:#1a1311;--card:#221917;--ln:#3a2b27;--ox:#9e2a22;--ox2:#c63a2e;--cr:#f1e6d2;--te:#2e8c84;--te2:#49b3a9;--amb:#f0a830;--mu:#b9a796}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cr);font-family:'Libre Franklin',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.bs{font-family:'Big Shoulders Display',Impact,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.concept{background:var(--te);color:#fff;text-align:center;font-size:13px;font-weight:700;padding:8px 16px}
+header{position:sticky;top:0;z-index:50;background:rgba(18,13,12,.93);backdrop-filter:blur(12px);border-bottom:3px solid var(--ox)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:76px;gap:18px}
+.brand{display:flex;align-items:center;gap:12px}
+.shield{width:48px;height:52px;background:var(--ox);clip-path:polygon(50% 0,100% 18%,100% 70%,50% 100%,0 70%,0 18%);display:grid;place-items:center;font:900 15px 'Big Shoulders Display',sans-serif;color:var(--cr);letter-spacing:.02em}
+.brand b{font:900 24px/0.95 'Big Shoulders Display',sans-serif;text-transform:uppercase;letter-spacing:.02em}
+.brand small{display:block;font-size:11px;letter-spacing:.2em;color:var(--mu);text-transform:uppercase;margin-top:3px}
+nav{display:flex;gap:24px;font-size:14px;font-weight:600;color:var(--mu)}
+nav a:hover{color:var(--amb)}
+.call{background:var(--ox);color:var(--cr);font-weight:700;padding:11px 18px;border-radius:4px;white-space:nowrap;transition:all .2s;border:1px solid var(--ox2)}
+.call:hover{background:var(--ox2)}
+/* hero */
+.hero{padding:70px 0 80px;position:relative;overflow:hidden;background:radial-gradient(800px 500px at 85% 40%,rgba(46,140,132,.16),transparent 70%),radial-gradient(700px 500px at 10% 100%,rgba(158,42,34,.22),transparent 70%)}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.stamp{display:inline-block;border:2px solid var(--amb);color:var(--amb);padding:6px 14px;font:800 15px 'Big Shoulders Display',sans-serif;letter-spacing:.24em;text-transform:uppercase;transform:rotate(-2deg)}
+.hero h1{font:900 clamp(56px,8.4vw,116px)/.86 'Big Shoulders Display',sans-serif;text-transform:uppercase;margin:22px 0 18px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--te2)}
+.hero p{font-size:18px;color:var(--mu);max-width:540px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:15px 24px;border-radius:4px;font:700 15px 'Libre Franklin',sans-serif;border:0;cursor:pointer;transition:all .25s}
+.btn.r{background:var(--ox);color:var(--cr)}.btn.r:hover{background:var(--ox2);transform:translateY(-2px)}
+.btn.t{background:transparent;color:var(--cr);border:1px solid var(--ln)}.btn.t:hover{border-color:var(--te2)}
+.gauge{position:relative;max-width:460px;margin:0 auto;width:100%}
+.gauge svg{width:100%;height:auto;display:block}
+#needle{transform-origin:200px 200px;transition:transform 2.2s cubic-bezier(.2,.9,.2,1)}
+.glbl{position:absolute;left:0;right:0;top:56%;text-align:center}
+.glbl b{font:900 64px/1 'Big Shoulders Display',sans-serif;color:var(--cr)}
+.glbl span{display:block;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mu)}
+.hours{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.hours div{background:var(--card);border:1px solid var(--ln);padding:10px 16px;border-radius:4px;font-size:14px}
+.hours b{display:block;font:800 13px 'Big Shoulders Display',sans-serif;letter-spacing:.18em;color:var(--amb);text-transform:uppercase}
+section{padding:96px 0}
+.kick{font:800 15px 'Big Shoulders Display',sans-serif;letter-spacing:.26em;text-transform:uppercase;color:var(--amb)}
+h2{font:900 clamp(44px,6vw,80px)/.9 'Big Shoulders Display',sans-serif;text-transform:uppercase;margin:8px 0 14px}
+.sub{color:var(--mu);font-size:17px;max-width:620px}
+/* dashboard - signature */
+.dash{background:var(--bg2);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.dgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;margin-top:40px;align-items:stretch}.dgrid>*{min-width:0}.lt{min-width:0;overflow:hidden;word-break:break-word}
+.cluster{background:radial-gradient(ellipse at 50% 0%,#2a201d,#0d0908 70%);border:1px solid var(--ln);border-radius:120px 120px 20px 20px;padding:44px 30px 30px;box-shadow:inset 0 0 60px rgba(0,0,0,.8)}
+.lights{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.lt{aspect-ratio:1;background:#0c0807;border:1px solid #2a201d;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;cursor:pointer;transition:all .25s;color:#4a3a34;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;padding:6px;text-align:center}
+.lt svg{width:44%;height:auto;fill:currentColor}
+.lt:hover{color:#8a7468}
+.lt.on{color:var(--c);box-shadow:0 0 0 1px var(--c),0 0 26px -4px var(--c);background:#140d0b}
+.lt.on svg{filter:drop-shadow(0 0 8px var(--c))}
+.readout{background:var(--card);border:1px solid var(--ln);border-radius:20px;padding:32px;display:flex;flex-direction:column}
+.readout .lvl{display:inline-block;align-self:flex-start;font:800 13px 'Big Shoulders Display',sans-serif;letter-spacing:.2em;text-transform:uppercase;padding:5px 10px;border-radius:3px;color:#120d0c}
+.readout h3{font:900 40px/.95 'Big Shoulders Display',sans-serif;text-transform:uppercase;margin:14px 0 10px}
+.readout p{color:var(--mu)}
+.readout .svc{margin:18px 0 24px;padding:14px 16px;border-left:3px solid var(--te2);background:rgba(46,140,132,.08)}
+.readout .svc b{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--te2)}
+.readout .btn{margin-top:auto;align-self:flex-start}
+.fd{animation:fd .4s both}@keyframes fd{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+/* services grid */
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:44px;border-top:1px solid var(--ln);border-left:1px solid var(--ln)}
+.sgrid div{border-right:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:22px 24px;display:flex;gap:14px;align-items:center;font-weight:600;transition:background .25s}
+.sgrid div:hover{background:var(--card)}
+.sgrid div i{font-style:normal;font:900 18px 'Big Shoulders Display',sans-serif;color:var(--ox2);min-width:28px}
+/* timeline */
+.gen{position:relative;margin-top:50px}
+.gen::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;margin-left:-1.5px;background:linear-gradient(var(--ox),var(--te))}
+.g{display:grid;grid-template-columns:1fr 80px 1fr;align-items:center;margin-bottom:50px}
+.g .dot{width:64px;height:64px;border-radius:50%;background:var(--bg);border:3px solid var(--amb);display:grid;place-items:center;margin:0 auto;font:900 22px 'Big Shoulders Display',sans-serif;color:var(--amb);position:relative;z-index:1}
+.g .c{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:26px}
+.g .c small{font:800 14px 'Big Shoulders Display',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--te2)}
+.g .c h4{font:900 30px/1 'Big Shoulders Display',sans-serif;text-transform:uppercase;margin:6px 0 8px}
+.g .c p{color:var(--mu);font-size:15px}
+.g:nth-child(odd) .c{grid-column:1}.g:nth-child(odd) .dot{grid-column:2}
+.g:nth-child(even) .c{grid-column:3;grid-row:1}.g:nth-child(even) .dot{grid-column:2;grid-row:1}
+/* coupons */
+.cps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.cp{background:var(--cr);color:#1a1210;border-radius:10px;padding:26px 22px;position:relative;transition:transform .3s;border:2px dashed #b9a796;background-clip:padding-box}
+.cp:hover{transform:rotate(-1.5deg) translateY(-6px)}
+.cp::before,.cp::after{content:"";position:absolute;top:50%;width:22px;height:22px;border-radius:50%;background:var(--bg);margin-top:-11px}
+.cp::before{left:-12px}.cp::after{right:-12px}
+.cp b{display:block;font:900 30px/.95 'Big Shoulders Display',sans-serif;text-transform:uppercase;color:var(--ox)}
+.cp p{font-size:14px;margin-top:10px}
+.cp small{display:block;margin-top:12px;font-size:12px;color:#6b5a52}
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:44px}
+.why div{border-top:3px solid var(--ox);padding-top:18px}
+.why h4{font:800 24px/1 'Big Shoulders Display',sans-serif;text-transform:uppercase;margin-bottom:8px}
+.why p{color:var(--mu);font-size:15px}
+/* contact */
+.contact{background:var(--bg2);border-top:1px solid var(--ln)}
+.cgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;margin-top:40px}
+form{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:30px;display:grid;gap:14px}
+form button{justify-self:start}
+label{font-size:13px;font-weight:600;color:var(--mu)}
+input,select,textarea{width:100%;margin-top:6px;background:var(--bg);border:1px solid var(--ln);border-radius:4px;padding:13px 14px;color:var(--cr);font:400 15px 'Libre Franklin',sans-serif}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--te2);border-color:transparent}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.info{display:grid;gap:10px;align-content:start}
+.info .card{background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:16px 20px}
+.info .card b{display:block;font:800 13px 'Big Shoulders Display',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--amb)}
+.map{border-radius:8px;overflow:hidden;border:1px solid var(--ln);height:230px}
+.map iframe{width:100%;height:100%;border:0;filter:sepia(.25) grayscale(.3)}
+footer{border-top:3px solid var(--ox);padding:36px 0 100px;color:var(--mu);font-size:14px}
+.frow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.fcall{display:none;position:fixed;left:16px;right:16px;bottom:16px;z-index:70;background:var(--ox);color:var(--cr);text-align:center;padding:16px;border-radius:6px;font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.6)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.vis{opacity:1;transform:none}
+@media (max-width:980px){
+ nav{display:none}
+ .hgrid,.dgrid,.cgrid{grid-template-columns:1fr}
+ .sgrid{grid-template-columns:1fr 1fr}
+ .cps,.why{grid-template-columns:1fr 1fr}
+ .gen::before{left:32px}
+ .g{grid-template-columns:64px 1fr;gap:18px}
+ .g .dot,.g:nth-child(odd) .dot,.g:nth-child(even) .dot{grid-column:1;grid-row:1}
+ .g .c,.g:nth-child(odd) .c,.g:nth-child(even) .c{grid-column:2;grid-row:1}
+}
+@media (max-width:560px){
+ .sgrid,.cps,.why,.two{grid-template-columns:1fr}
+ .lights{grid-template-columns:repeat(4,1fr);gap:8px}
+ .lt{border-radius:10px}.ltl{display:none}.lt svg{width:56%}
+ .cluster{padding:34px 16px 18px;border-radius:70px 70px 16px 16px}
+ .fcall{display:block}
+ .hd .call{padding:9px 12px;font-size:13px}
+ .brand small{display:none}
+ .brand b{font-size:20px}
+ section{padding:72px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for Southwest Car Care Center. Not the official website.</div>
+<header>
+ <div class="wrap hd">
+  <a href="#top" class="brand"><span class="shield">SW</span><span><b>Southwest<br>Car Care Center</b><small>Katy, TX &middot; Since 1990</small></span></a>
+  <nav><a href="#dash">Warning lights</a><a href="#services">Services</a><a href="#family">Our family</a><a href="#coupons">Coupons</a><a href="#contact">Contact</a></nav>
+  <a class="call" href="tel:+12815799092">Call 281-579-9092</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap hgrid">
+  <div>
+   <span class="stamp">Family owned &middot; 3 generations</span>
+   <h1>Old fashioned service <em>in the 21st century.</em></h1>
+   <p>Honest auto repair for domestic and Asian vehicles, from the same South Mason Road shop the Meinen family opened in 1990.</p>
+   <div class="ctas"><a class="btn r" href="#contact">Book an appointment</a><a class="btn t" href="tel:+12815799092">Call 281-579-9092</a></div>
+   <div class="hours"><div><b>Mon &ndash; Thu</b>7 AM &ndash; 6 PM</div><div><b>Friday</b>7 AM &ndash; 5 PM</div><div><b>Weekends</b>Closed</div></div>
+  </div>
+  <div class="gauge reveal" aria-hidden="true">
+   <svg viewBox="0 0 400 300">
+    <path d="M60 230 A150 150 0 1 1 340 230" fill="none" stroke="#2a201d" stroke-width="26" stroke-linecap="round"/>
+    <path d="M60 230 A150 150 0 1 1 340 230" fill="none" stroke="url(#gg)" stroke-width="6" stroke-linecap="round"/>
+    <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#2e8c84"/><stop offset=".6" stop-color="#f0a830"/><stop offset="1" stop-color="#c63a2e"/></linearGradient></defs>
+    <g id="ticks"></g>
+    <g id="needle"><polygon points="196,200 204,200 201,70 199,70" fill="#c63a2e"/></g>
+    <circle cx="200" cy="200" r="16" fill="#221917" stroke="#f0a830" stroke-width="3"/>
+   </svg>
+   <div class="glbl"><b id="yrs">0</b><span>years on Mason Road</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="dash" id="dash">
+ <div class="wrap">
+  <div class="reveal"><span class="kick">Dashboard decoder</span><h2>Got a light on?</h2><p class="sub">Tap the light you're seeing. We'll tell you what it usually means and which of our services handles it.</p></div>
+  <div class="dgrid">
+   <div class="cluster reveal"><div class="lights" id="lights"></div></div>
+   <div class="readout reveal" id="readout" aria-live="polite"></div>
+  </div>
+ </div>
+</section>
+
+<section id="services">
+ <div class="wrap">
+  <div class="reveal"><span class="kick">Services</span><h2>All domestic &amp; Asian vehicles.</h2><p class="sub">Quality parts, knowledgeable staff, friendly service.</p></div>
+  <div class="sgrid reveal">
+   <div><i>01</i>Oil Changes</div><div><i>02</i>Brake Repairs</div><div><i>03</i>Suspension Repairs</div>
+   <div><i>04</i>Wheel Alignments</div><div><i>05</i>Fluid Exchange</div><div><i>06</i>Electrical Repairs</div>
+   <div><i>07</i>Diagnostics</div><div><i>08</i>Factory Scheduled Maintenance</div><div><i>09</i>Engine Performance</div>
+   <div><i>10</i>Tune-Ups</div><div><i>11</i>Heating &amp; A/C Repair</div><div><i>12</i>Timing Belts</div>
+   <div><i>13</i>Failed Emission Test Repair</div><div><i>14</i>Used Vehicle Inspection</div><div><i>15</i>Domestic &amp; Asian Vehicles</div>
+  </div>
+ </div>
+</section>
+
+<section id="family" style="background:var(--bg2);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)">
+ <div class="wrap">
+  <div class="reveal" style="text-align:center"><span class="kick">Our family</span><h2>Providing quality automotive service for 3 generations.</h2></div>
+  <div class="gen">
+   <div class="g reveal"><div class="c"><small>Generation one</small><h4>Grandpa Louie</h4><p>Worked for Ford in Iowa, then ran his own Standard Oil station. That's where the old fashioned service comes from.</p></div><div class="dot">1</div></div>
+   <div class="g reveal"><div class="c"><small>1981 &ndash; 1990</small><h4>Richard comes to Texas</h4><p>Richard Meinen moved to Texas in 1981 and managed Firestone for nine years.</p></div><div class="dot">2</div></div>
+   <div class="g reveal"><div class="c"><small>1990</small><h4>Southwest Car Care opens</h4><p>Richard opened the shop on South Mason Road in Katy, family owned and operated from day one.</p></div><div class="dot">3</div></div>
+   <div class="g reveal"><div class="c"><small>2009 &ndash; today</small><h4>James &amp; Matt take the keys</h4><p>Richard retired in 2009. His sons James and Matt Meinen run the shop today, with mechanics Cesar and Ben.</p></div><div class="dot">4</div></div>
+  </div>
+ </div>
+</section>
+
+<section id="coupons">
+ <div class="wrap">
+  <div class="reveal"><span class="kick">Coupons</span><h2>Clip &amp; save.</h2><p class="sub">Mention the coupon when you book. Call to confirm current offers.</p></div>
+  <div class="cps">
+   <div class="cp reveal"><b>Free A/C performance check</b><p>With A/C repair.</p><small>$39.95 value</small></div>
+   <div class="cp reveal"><b>Free tire rotation</b><p>With any synthetic oil change.</p><small>$31.90 value</small></div>
+   <div class="cp reveal"><b>Free alignment</b><p>With purchase of 4 shocks and/or struts.</p><small>Ask for details</small></div>
+   <div class="cp reveal"><b>$105 alignment</b><p>Two or four wheel alignment.</p><small>Ask for details</small></div>
+  </div>
+ </div>
+</section>
+
+<section style="background:var(--bg2);border-top:1px solid var(--ln)">
+ <div class="wrap">
+  <div class="reveal"><span class="kick">Why us</span><h2>The shop Katy trusts.</h2></div>
+  <div class="why">
+   <div class="reveal"><h4>Since 1990</h4><p>In the very same location on South Mason Road for more than three decades.</p></div>
+   <div class="reveal"><h4>Family run</h4><p>Run today by brothers James and Matt Meinen.</p></div>
+   <div class="reveal"><h4>Domestic &amp; Asian</h4><p>All domestic and Asian vehicles, from routine oil changes to diagnostics.</p></div>
+   <div class="reveal"><h4>Factory maintenance</h4><p>Factory scheduled maintenance without the dealership visit.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="reveal"><span class="kick">Appointments</span><h2>Book your visit.</h2><p class="sub">Pick a day and tell us what you need. We'll call to confirm.</p></div>
+  <div class="cgrid">
+   <form class="reveal" onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks! (Preview only: form not connected)';">
+    <div class="two"><label>Name<input required placeholder="Your name"></label><label>Phone<input type="tel" placeholder="(281) 000-0000"></label></div>
+    <div class="two"><label>Preferred date<input type="date"></label><label>Service needed<select id="svcsel"><option>Oil change</option><option>Brake repair</option><option>Heating / A/C repair</option><option>Wheel alignment</option><option>Diagnostics</option><option>Electrical repair</option><option>Failed emission test repair</option><option>Factory scheduled maintenance</option><option>Used vehicle inspection</option><option>Something else</option></select></label></div>
+    <label>Vehicle &amp; comments<textarea rows="4" placeholder="Year, make, model and what's going on"></textarea></label>
+    <button class="btn r" type="submit">Request appointment</button>
+   </form>
+   <div class="info reveal">
+    <div class="card"><b>Address</b>803 South Mason Rd., Suite 514, Katy, TX 77450</div>
+    <div class="card"><b>Phone</b><a href="tel:+12815799092">281-579-9092</a></div>
+    <div class="card"><b>Hours</b>Mon &ndash; Thu 7 AM &ndash; 6 PM &middot; Fri 7 AM &ndash; 5 PM &middot; Weekends closed</div>
+    <div class="map"><iframe title="Map to Southwest Car Care Center" loading="lazy" src="https://maps.google.com/maps?q=803%20S%20Mason%20Rd%2C%20Katy%2C%20TX%2077450&output=embed"></iframe></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap frow"><div><b class="bs" style="font-size:22px;color:var(--cr);text-transform:uppercase">Southwest Car Care Center</b><br>Old fashioned service in the 21st century &middot; Katy, TX &middot; Since 1990</div><div>Concept redesign preview. Not the official website.</div></div></footer>
+<a class="fcall" href="tel:+12815799092">Call Southwest Car Care &middot; 281-579-9092</a>
+<script>
+// gauge
+(function(){const t=document.getElementById('ticks');for(let i=0;i<=20;i++){const a=(-120+i*12)*Math.PI/180;const r1=i%5?128:120,r2=138;const l=document.createElementNS('http://www.w3.org/2000/svg','line');l.setAttribute('x1',200+r1*Math.sin(a));l.setAttribute('y1',200-r1*Math.cos(a));l.setAttribute('x2',200+r2*Math.sin(a));l.setAttribute('y2',200-r2*Math.cos(a));l.setAttribute('stroke',i%5?'#5a4640':'#f1e6d2');l.setAttribute('stroke-width',i%5?2:4);t.appendChild(l);}
+const yrs=new Date().getFullYear()-1990;const n=document.getElementById('needle'),y=document.getElementById('yrs');n.style.transform='rotate(-120deg)';
+const run=()=>{const ang=-120+Math.min(yrs/40,1)*240;n.style.transform=`rotate(${ang}deg)`;if(matchMedia('(prefers-reduced-motion: reduce)').matches){y.textContent=yrs;return;}let c=0;const iv=setInterval(()=>{c++;y.textContent=c;if(c>=yrs)clearInterval(iv);},55);};
+const g=new IntersectionObserver(e=>{if(e[0].isIntersecting){run();g.disconnect();}});g.observe(document.querySelector('.gauge'));})();
+// dashboard lights
+const L=[
+ {k:"Check engine",c:"#f0a830",lvl:"Get it checked soon",p:"The engine computer found a problem. It can be minor, like a loose gas cap, or a misfire that can damage the catalytic converter. A flashing light means stop driving and call.",s:"Diagnostics &middot; Engine Performance &middot; Failed Emission Test Repair",o:"Diagnostics",d:'<path d="M20 34h8v-6h6l4-6h14v6h6v-4h6v20h-6v-4h-6l-6 8H34l-6-6h-8z"/>'},
+ {k:"Brakes",c:"#e04a3a",lvl:"Don't wait",p:"Low brake fluid, a worn pad sensor or a parking brake that's still on. If the pedal feels soft or the light stays on, have it looked at right away.",s:"Brake Repairs &middot; Fluid Exchange",o:"Brake repair",d:'<circle cx="40" cy="40" r="14" fill="none" stroke="currentColor" stroke-width="5"/><path d="M14 22a28 28 0 0 0 0 36M66 22a28 28 0 0 1 0 36" fill="none" stroke="currentColor" stroke-width="5"/><rect x="37" y="30" width="6" height="12"/><rect x="37" y="46" width="6" height="5"/>'},
+ {k:"Battery",c:"#e04a3a",lvl:"Charging problem",p:"The charging system isn't keeping up. That usually points to the battery, alternator, a belt or wiring. You may have limited driving time left.",s:"Electrical Repairs &middot; Diagnostics",o:"Electrical repair",d:'<rect x="16" y="26" width="48" height="32" rx="3"/><rect x="22" y="20" width="8" height="6"/><rect x="50" y="20" width="8" height="6"/><rect x="22" y="38" width="10" height="4" fill="#0c0807"/><rect x="48" y="38" width="10" height="4" fill="#0c0807"/><rect x="51" y="35" width="4" height="10" fill="#0c0807"/>'},
+ {k:"Oil pressure",c:"#e04a3a",lvl:"Pull over safely",p:"Oil pressure is low. Driving like this can quickly damage the engine. Pull over, shut it off and give us a call.",s:"Oil Changes &middot; Diagnostics",o:"Oil change",d:'<path d="M12 44l14-8h22l18-8 4 4-16 16H26l-8-4zM62 46c0 4 3 6 3 8a3 3 0 0 1-6 0c0-2 3-4 3-8z"/>'},
+ {k:"Temperature",c:"#e04a3a",lvl:"Overheating",p:"The engine is running hot. Low coolant, a leak, a failed fan or a worn belt are common causes. Let it cool before opening anything.",s:"Fluid Exchange &middot; Timing Belts &middot; Diagnostics",o:"Diagnostics",d:'<rect x="37" y="14" width="6" height="34"/><circle cx="40" cy="52" r="8"/><rect x="45" y="20" width="10" height="4"/><rect x="45" y="30" width="10" height="4"/><path d="M14 64c6-4 10 4 16 0s10 4 16 0 10 4 16 0" fill="none" stroke="currentColor" stroke-width="4"/>'},
+ {k:"A/C &amp; heat",c:"#49b3a9",lvl:"Comfort check",p:"No warning light needed in a Katy summer. If the air blows warm or the heat won't come on, it's time for an A/C performance check.",s:"Heating / A/C Repair",o:"Heating / A/C repair",d:'<path d="M40 12v56M16 26l48 28M64 26L16 54" stroke="currentColor" stroke-width="5"/><circle cx="40" cy="40" r="7"/>'},
+ {k:"Maintenance",c:"#f0a830",lvl:"Service due",p:"Your car is reminding you it's time for scheduled service. We handle factory scheduled maintenance so your warranty records stay in order.",s:"Factory Scheduled Maintenance &middot; Tune-Ups &middot; Oil Changes",o:"Factory scheduled maintenance",d:'<path d="M52 14a14 14 0 0 0-14 18L16 54l10 10 22-22a14 14 0 0 0 18-14l-8 4-6-6z"/>'},
+ {k:"Steering",c:"#f0a830",lvl:"Get it checked",p:"Pulling to one side, a crooked wheel or a shaky ride usually means alignment or suspension parts need attention.",s:"Wheel Alignments &middot; Suspension Repairs",o:"Wheel alignment",d:'<circle cx="40" cy="40" r="24" fill="none" stroke="currentColor" stroke-width="6"/><circle cx="40" cy="40" r="6"/><rect x="18" y="37" width="44" height="6"/><rect x="37" y="40" width="6" height="22"/>'}
+];
+const lg=document.getElementById('lights'),ro=document.getElementById('readout');
+L.forEach((x,i)=>{const b=document.createElement('button');b.className='lt';b.style.setProperty('--c',x.c);b.innerHTML=`<svg viewBox="0 0 80 80" aria-hidden="true">${x.d}</svg><span class="ltl">${x.k}</span>`;b.setAttribute('aria-label',x.k.replace('&amp;','and'));b.onclick=()=>pick(i);lg.appendChild(b);});
+function pick(i){const x=L[i];lg.querySelectorAll('.lt').forEach((b,j)=>b.classList.toggle('on',j===i));
+ ro.innerHTML=`<div class="fd" style="display:flex;flex-direction:column;height:100%"><span class="lvl" style="background:${x.c}">${x.lvl}</span><h3>${x.k}</h3><p>${x.p}</p><div class="svc"><b>How we fix it</b>${x.s}</div><a class="btn r" href="#contact" onclick="document.getElementById('svcsel').value='${x.o}'">Book this service</a></div>`;}
+pick(0);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
