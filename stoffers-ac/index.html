@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Stoffer's Air Conditioning &amp; Heating | Family HVAC in Alvin, TX Since 1976 (Concept)</title>
+<meta name="description" content="Concept redesign for Stoffer's Air Conditioning & Heating, family owned and operated in Alvin, Texas since 1976. Residential and commercial A/C and heating repair, maintenance and installation. Call (281) 331-7749.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500;600&family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --night:#100e24; --night2:#19163a; --night3:#232051;
+  --frost:#5fd4e6; --ember:#ff8a5c; --text:#d6d4ea; --muted:#a29fc4; --white:#f4f3fb;
+  --accent:#5fd4e6; --accent-rgb:95,212,230;
+  --line:rgba(214,212,234,.12); --line-strong:rgba(214,212,234,.22);
+  --r:22px; --r-sm:14px;
+  --sans:"Urbanist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono:"Red Hat Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --shadow:0 20px 50px -24px rgba(0,0,0,.7);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--night);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(900px 600px at 85% -5%, rgba(var(--accent-rgb),.16), transparent 60%),
+    radial-gradient(700px 500px at -10% 40%, rgba(35,32,81,.9), transparent 70%),
+    radial-gradient(800px 600px at 110% 90%, rgba(var(--accent-rgb),.07), transparent 60%),
+    linear-gradient(180deg,#100e24 0%,#131030 50%,#100e24 100%);
+  transition:background .6s ease}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--sans);color:var(--white);margin:0;line-height:1.08;letter-spacing:-.02em}
+p{margin:0}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.mono{font-family:var(--mono)}
+.label{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.label .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-right:8px;vertical-align:1px;box-shadow:0 0 10px var(--accent);transition:background .5s,box-shadow .5s}
+.skip{position:absolute;left:-999px;top:8px;background:var(--frost);color:var(--night);padding:10px 14px;border-radius:10px;z-index:100;font-weight:700}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--frost);outline-offset:3px;border-radius:8px}
+
+/* concept banner */
+.concept{background:linear-gradient(90deg,#232051,#19163a);border-bottom:1px solid var(--line);color:var(--text);font-size:.82rem;text-align:center;padding:8px 16px;font-family:var(--mono);letter-spacing:.02em}
+.concept strong{color:var(--white);font-weight:600}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(16,14,36,.78);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;gap:22px;min-height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.brand-mark{width:42px;height:42px;flex:none;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#232051,#19163a);border:1px solid var(--line-strong);box-shadow:inset 0 0 18px rgba(var(--accent-rgb),.25)}
+.brand-name{display:flex;flex-direction:column;line-height:1.1;min-width:0}
+.brand-name b{color:var(--white);font-size:1.12rem;font-weight:800;letter-spacing:-.01em;white-space:nowrap}
+.brand-name span{font-family:var(--mono);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:600;font-size:.93rem;padding:8px 12px;border-radius:10px;color:var(--text);transition:background .2s,color .2s}
+.nav a:hover{background:rgba(255,255,255,.06);color:var(--white)}
+.hdr-phones{display:flex;gap:8px}
+.phone-pill{display:flex;flex-direction:column;text-decoration:none;padding:7px 14px;border-radius:12px;border:1px solid var(--line-strong);background:rgba(255,255,255,.03);line-height:1.15;transition:border-color .25s,background .25s,transform .25s}
+.phone-pill small{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.phone-pill span{font-family:var(--mono);font-weight:600;color:var(--white);font-size:.92rem;white-space:nowrap}
+.phone-pill:hover{border-color:rgba(var(--accent-rgb),.6);background:rgba(var(--accent-rgb),.08);transform:translateY(-1px)}
+.phone-pill.main{background:rgba(var(--accent-rgb),.12);border-color:rgba(var(--accent-rgb),.5)}
+
+/* bento tiles */
+.tile{position:relative;isolation:isolate;overflow:hidden;border-radius:var(--r);padding:28px;
+  background:linear-gradient(160deg,rgba(35,32,81,.72),rgba(25,22,58,.72) 60%,rgba(20,18,46,.8));
+  border:1px solid var(--line);box-shadow:var(--shadow), inset 0 1px 0 rgba(255,255,255,.06);
+  transition:border-color .35s ease, box-shadow .35s ease, transform .35s ease}
+.tile::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .35s ease;
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%), rgba(var(--accent-rgb),.16), transparent 60%)}
+.tile::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s ease;
+  box-shadow:inset 0 0 0 1px rgba(var(--accent-rgb),.35), inset 0 0 40px rgba(var(--accent-rgb),.12)}
+.tile:hover{border-color:rgba(var(--accent-rgb),.3);transform:translateY(-2px)}
+.tile:hover::before,.tile:hover::after{opacity:1}
+.tile h3{font-size:1.35rem;font-weight:700}
+.tile p{color:var(--text)}
+.tile .label{display:block;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:1rem;padding:13px 20px;border-radius:14px;border:1px solid transparent;cursor:pointer;font-family:var(--sans);transition:transform .2s, box-shadow .3s, background .3s, border-color .3s}
+.btn-primary{background:var(--accent);color:#100e24;box-shadow:0 10px 30px -10px rgba(var(--accent-rgb),.7)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 34px -8px rgba(var(--accent-rgb),.85)}
+.btn-ghost{background:rgba(255,255,255,.04);color:var(--white);border-color:var(--line-strong)}
+.btn-ghost:hover{border-color:rgba(var(--accent-rgb),.6);background:rgba(var(--accent-rgb),.08)}
+.btn svg{flex:none}
+
+section{scroll-margin-top:90px}
+.sec{padding:96px 0 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:30px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(2rem,4vw,3rem);font-weight:800;max-width:16ch}
+.sec-head p{max-width:46ch;color:var(--muted)}
+
+/* hero bento */
+.hero{padding:28px 0 0}
+.hero-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;
+  grid-template-areas:
+   "head head head head head head head dial dial dial dial dial"
+   "lic lic lic est est est est dial dial dial dial dial"
+   "ph ph ph ph ph ph fin fin fin fin fin fin"}
+.t-head{grid-area:head;padding:40px 40px 36px;display:flex;flex-direction:column;justify-content:space-between;min-height:360px}
+.t-head h1{font-size:clamp(2.5rem,5.6vw,4.6rem);font-weight:800;letter-spacing:-.035em;line-height:.98;margin:12px 0 18px}
+.t-head h1 em{font-style:normal;background:linear-gradient(90deg,var(--frost),var(--ember));-webkit-background-clip:text;background-clip:text;color:transparent}
+.t-head .lead{font-size:1.12rem;max-width:44ch;color:var(--text)}
+.t-head .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.t-dial{grid-area:dial;display:flex;flex-direction:column;align-items:center;padding:26px 26px 28px;text-align:center}
+.t-dial .label{align-self:flex-start}
+.t-lic{grid-area:lic}
+.t-est{grid-area:est}
+.t-ph{grid-area:ph}
+.t-fin{grid-area:fin}
+.big-mono{font-family:var(--mono);font-weight:600;color:var(--white);font-size:1.15rem;letter-spacing:.02em;word-break:break-word}
+.t-lic .big-mono{font-size:1.05rem}
+.t-lic p,.t-est p,.t-fin p{font-size:.95rem;margin-top:8px}
+.t-est h3,.t-fin h3{font-size:1.5rem}
+.t-fin .fine{font-family:var(--mono);font-size:.74rem;color:var(--muted);margin-top:10px}
+.t-fin{background:linear-gradient(150deg,rgba(255,138,92,.14),rgba(35,32,81,.7) 55%,rgba(25,22,58,.8))}
+.t-est{background:linear-gradient(150deg,rgba(95,212,230,.12),rgba(35,32,81,.7) 55%,rgba(25,22,58,.8))}
+.phones-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ph-card{display:block;text-decoration:none;padding:16px 18px;border-radius:var(--r-sm);border:1px solid var(--line);background:rgba(16,14,36,.45);transition:border-color .25s,background .25s}
+.ph-card:hover{border-color:rgba(var(--accent-rgb),.55);background:rgba(var(--accent-rgb),.07)}
+.ph-card small{display:block;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ph-card span{display:block;font-family:var(--mono);font-weight:600;font-size:1.3rem;color:var(--white);margin-top:4px;white-space:nowrap}
+.t-ph .note{font-size:.88rem;color:var(--muted);margin-top:14px}
+.badge-ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.05);border:1px solid var(--line);margin-bottom:16px}
+
+/* thermostat */
+.dial-wrap{position:relative;width:min(300px,100%);aspect-ratio:1;margin:6px auto 10px;touch-action:none}
+.dial{width:100%;height:100%;cursor:grab;user-select:none;-webkit-user-select:none;border-radius:50%}
+.dial:active{cursor:grabbing}
+.dial:focus-visible{outline:2px solid var(--frost);outline-offset:6px;border-radius:50%}
+.dial-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
+.dial-temp{font-family:var(--mono);font-weight:600;font-size:3.6rem;line-height:1;color:var(--white);letter-spacing:-.03em}
+.dial-temp sup{font-size:1.1rem;color:var(--accent);margin-left:2px;vertical-align:top;position:relative;top:.5em;transition:color .4s}
+.dial-mode{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-top:8px;transition:color .4s}
+.dial-sub{font-family:var(--mono);font-size:.66rem;color:var(--muted);margin-top:4px;letter-spacing:.08em}
+.dial-ctrls{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.dial-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-strong);background:rgba(255,255,255,.04);color:var(--white);font-size:1.4rem;font-family:var(--mono);cursor:pointer;display:grid;place-items:center;transition:border-color .2s,background .2s}
+.dial-btn:hover{border-color:rgba(var(--accent-rgb),.6);background:rgba(var(--accent-rgb),.1)}
+.dial-hint{font-family:var(--mono);font-size:.68rem;color:var(--muted);letter-spacing:.06em}
+.readout{width:100%;text-align:left;border-radius:var(--r-sm);border:1px solid rgba(var(--accent-rgb),.35);background:rgba(var(--accent-rgb),.07);padding:16px 18px;transition:border-color .4s, background .4s}
+.readout q{display:block;quotes:none;font-weight:700;color:var(--white);font-size:1.12rem;line-height:1.25}
+.readout .arrow{display:block;font-family:var(--mono);font-size:.82rem;color:var(--accent);margin-top:6px;transition:color .4s}
+.readout .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.readout .btn{padding:10px 14px;font-size:.9rem;border-radius:11px}
+
+/* services bento */
+.svc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(200px,auto);gap:16px}
+.svc{display:flex;flex-direction:column;scroll-margin-top:110px}
+.svc .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:auto;background:rgba(255,255,255,.04);border:1px solid var(--line)}
+.svc h3{margin-top:26px}
+.svc p{margin-top:8px;font-size:.97rem}
+.svc .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.tag{font-family:var(--mono);font-size:.7rem;letter-spacing:.06em;padding:5px 10px;border-radius:999px;border:1px solid var(--line-strong);color:var(--text);background:rgba(16,14,36,.4)}
+.svc.cool .ico{color:var(--frost);box-shadow:inset 0 0 18px rgba(95,212,230,.18)}
+.svc.warm .ico{color:var(--ember);box-shadow:inset 0 0 18px rgba(255,138,92,.18)}
+.svc-acrepair{grid-column:span 2;grid-row:span 2;padding:36px;background:
+  radial-gradient(500px 300px at 100% 0%, rgba(95,212,230,.16), transparent 65%),
+  linear-gradient(160deg,rgba(35,32,81,.8),rgba(25,22,58,.8))}
+.svc-acrepair h3{font-size:2.1rem}
+.svc-acrepair p{font-size:1.05rem;max-width:42ch}
+.svc-heat{grid-column:span 2;background:
+  radial-gradient(420px 260px at 100% 100%, rgba(255,138,92,.16), transparent 65%),
+  linear-gradient(160deg,rgba(35,32,81,.8),rgba(25,22,58,.8))}
+.svc-commercial{grid-column:span 2}
+.svc-dealer{grid-column:1/-1;min-height:0;display:flex;flex-direction:row;align-items:center;gap:22px;flex-wrap:wrap}
+.svc-dealer .txt{flex:1 1 240px}
+.svc-dealer h3{margin-top:0}
+.svc.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,100%{box-shadow:var(--shadow)}30%{box-shadow:0 0 0 2px var(--accent),0 0 60px -6px rgba(var(--accent-rgb),.7)}}
+.acr-visual{position:absolute;right:-30px;bottom:-30px;width:260px;opacity:.5;z-index:-1;pointer-events:none}
+
+/* story */
+.story-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.st-year{grid-column:span 5;display:flex;flex-direction:column;justify-content:space-between;min-height:300px;padding:34px}
+.st-year .yr{font-family:var(--mono);font-weight:600;font-size:clamp(4.5rem,10vw,8rem);line-height:.9;letter-spacing:-.05em;background:linear-gradient(180deg,#f4f3fb,rgba(214,212,234,.35));-webkit-background-clip:text;background-clip:text;color:transparent}
+.st-year p{font-size:1.05rem;margin-top:14px;max-width:36ch}
+.st-quote{margin:0;grid-column:span 7;display:flex;flex-direction:column;justify-content:center;padding:40px}
+.st-quote blockquote{margin:0;font-size:clamp(1.7rem,3.2vw,2.6rem);font-weight:700;color:var(--white);line-height:1.12;letter-spacing:-.02em}
+.st-quote blockquote::before{content:"\201C";display:block;font-family:var(--mono);font-size:3.4rem;line-height:.6;color:var(--accent);margin-bottom:14px;transition:color .4s}
+.st-quote figcaption{margin-top:18px;font-family:var(--mono);font-size:.8rem;color:var(--muted);letter-spacing:.06em}
+.st-fam{grid-column:span 4}
+.st-ref{grid-column:span 4}
+.st-pay{grid-column:span 4}
+.st-fam ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.st-fam li{display:flex;align-items:center;gap:10px;font-weight:600;color:var(--white)}
+.st-fam li::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--accent);transform:rotate(45deg);flex:none;transition:background .4s}
+.st-fam p,.st-ref p,.st-pay p{font-size:.97rem;margin-top:10px}
+.pay-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+
+/* area */
+.area-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.ar-main{grid-column:span 8;padding:34px}
+.ar-main h3{font-size:1.8rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding:0;list-style:none}
+.chip{font-weight:600;padding:9px 16px;border-radius:999px;border:1px solid var(--line-strong);background:rgba(16,14,36,.45);color:var(--white);font-size:.96rem;transition:border-color .25s,background .25s,transform .25s}
+.chip:hover{border-color:rgba(var(--accent-rgb),.6);background:rgba(var(--accent-rgb),.1);transform:translateY(-1px)}
+.chip.home{background:rgba(var(--accent-rgb),.16);border-color:rgba(var(--accent-rgb),.6)}
+.chip.home::before{content:"\25CF";color:var(--accent);margin-right:7px;font-size:.7em;vertical-align:2px}
+.ar-side{grid-column:span 4;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.ar-side .radar{width:100%;max-width:240px;margin:0 auto}
+.ar-side p{font-size:.95rem}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
+.step{display:flex;flex-direction:column;min-height:240px}
+.step .num{font-family:var(--mono);font-weight:600;font-size:.8rem;color:var(--accent);letter-spacing:.14em;border:1px solid rgba(var(--accent-rgb),.4);border-radius:999px;padding:5px 12px;align-self:flex-start;transition:color .4s,border-color .4s}
+.step h3{margin-top:auto;padding-top:34px}
+.step p{margin-top:8px;font-size:.96rem}
+.step:nth-child(2){transform:translateY(24px)}
+.step:nth-child(4){transform:translateY(24px)}
+.step:nth-child(2):hover,.step:nth-child(4):hover{transform:translateY(22px)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px}
+.ct-form{grid-column:span 7;grid-row:span 2;padding:34px}
+.ct-form h3{font-size:1.7rem}
+.ct-form > p{margin-top:8px;color:var(--muted)}
+form{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field.full{grid-column:1/-1}
+.field label{font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.field input,.field select,.field textarea{width:100%;font:inherit;font-size:1rem;color:var(--white);background:rgba(16,14,36,.6);border:1px solid var(--line-strong);border-radius:12px;padding:12px 14px;transition:border-color .2s,box-shadow .2s}
+.field select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 52%,calc(100% - 14px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.field select option{background:#19163a;color:var(--white)}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(var(--accent-rgb),.2)}
+.form-foot{grid-column:1/-1;display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:4px}
+.form-foot small{color:var(--muted);font-size:.85rem}
+.form-msg{grid-column:1/-1;display:none;padding:14px 16px;border-radius:12px;border:1px solid rgba(var(--accent-rgb),.5);background:rgba(var(--accent-rgb),.1);color:var(--white);font-weight:600}
+.form-msg.show{display:block}
+.form-msg a{color:var(--accent)}
+.ct-call{grid-column:span 5}
+.ct-call .ph-card{margin-top:10px}
+.ct-call .phones-two{grid-template-columns:1fr}
+.ct-info{grid-column:span 5}
+.ct-info dl{margin:6px 0 0;display:grid;gap:14px}
+.ct-info dt{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ct-info dd{margin:2px 0 0;color:var(--white);font-weight:600}
+.ct-info dd span{font-weight:400;color:var(--text);font-size:.95rem}
+.ct-map{grid-column:1/-1;padding:0;min-height:360px}
+.ct-map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.9) hue-rotate(200deg) saturate(.6) brightness(.9) contrast(.9)}
+.ct-map .map-tag{position:absolute;left:18px;top:18px;z-index:2;background:rgba(16,14,36,.88);border:1px solid var(--line-strong);border-radius:12px;padding:10px 14px;backdrop-filter:blur(8px)}
+.ct-map .map-tag b{display:block;color:var(--white)}
+.ct-map .map-tag span{font-family:var(--mono);font-size:.78rem;color:var(--muted)}
+
+/* footer */
+footer{margin-top:96px;border-top:1px solid var(--line);padding:40px 0 48px;background:rgba(10,9,26,.5)}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+.foot h4{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:10px}
+.foot p,.foot li{font-size:.94rem}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.foot a{text-decoration:none}
+.foot a:hover{color:var(--white);text-decoration:underline}
+.legal{margin-top:30px;padding-top:22px;border-top:1px solid var(--line);font-family:var(--mono);font-size:.76rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between}
+.legal strong{color:var(--text);font-weight:600}
+
+/* mobile call */
+.mcall{display:none}
+
+/* reveal */
+html.js .reveal{opacity:0;transform:translateY(22px) scale(.985);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1), border-color .35s, box-shadow .35s;transition-delay:calc(var(--i,0) * 80ms)}
+html.js .reveal.in{opacity:1;transform:none}
+html.js .step.reveal.in:nth-child(2),html.js .step.reveal.in:nth-child(4){transform:translateY(24px)}
+
+@media (max-width:1080px){
+  .nav{display:none}
+  .hdr-phones{margin-left:auto}
+  .hero-grid{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-areas:
+    "head head head head head head"
+    "dial dial dial lic lic lic"
+    "dial dial dial est est est"
+    "ph ph ph ph ph ph"
+    "fin fin fin fin fin fin"}
+  .svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .step:nth-child(n){transform:none}
+  html.js .step.reveal.in:nth-child(n){transform:none}
+  .step:nth-child(2):hover,.step:nth-child(4):hover{transform:translateY(-2px)}
+  .st-year,.st-quote{grid-column:span 12}
+  .st-fam,.st-ref,.st-pay{grid-column:span 12}
+  .ct-form,.ct-call,.ct-info{grid-column:span 12}
+  .ar-main,.ar-side{grid-column:span 12}
+  .ar-side .radar{display:none}
+}
+@media (min-width:761px) and (max-width:1080px){
+  .st-fam,.st-ref,.st-pay{grid-column:span 4}
+  .ct-call,.ct-info{grid-column:span 6}
+}
+@media (max-width:760px){
+  body{font-size:16px;padding-bottom:84px}
+  .wrap{width:min(1200px,100% - 28px)}
+  .hdr{min-height:64px;gap:10px}
+  .brand-name span{display:none}
+  .brand-name b{font-size:1rem}
+  .brand-mark{width:38px;height:38px}
+  .hdr-phones{gap:6px}
+  .phone-pill{padding:6px 9px}
+  .phone-pill small{font-size:.56rem}
+  .phone-pill span{font-size:.76rem}
+  .tile{padding:22px}
+  .hero-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"head" "dial" "ph" "est" "fin" "lic"}
+  .t-head{padding:28px 22px;min-height:0}
+  .t-head h1{font-size:clamp(2.3rem,11vw,3rem)}
+  .phones-two{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:minmax(0,1fr)}
+  .svc-acrepair,.svc-heat,.svc-commercial,.svc-dealer{grid-column:auto;grid-row:auto}
+  .svc-acrepair{padding:26px}
+  .svc-acrepair h3{font-size:1.7rem}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .step{min-height:0}
+  .st-fam,.st-ref,.st-pay,.ct-call,.ct-info{grid-column:span 12}
+  .st-year,.st-quote,.ar-main,.ct-form{padding:26px 22px}
+  form{grid-template-columns:minmax(0,1fr)}
+  .foot{grid-template-columns:1fr}
+  .sec{padding-top:72px}
+  .ct-map{min-height:300px}
+  .mcall{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:60;align-items:center;justify-content:center;gap:10px;padding:15px 18px;border-radius:16px;background:var(--accent);color:#100e24;text-decoration:none;font-weight:800;font-size:1.05rem;box-shadow:0 14px 34px -8px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.15) inset;transition:background .4s}
+  .mcall .mono{font-weight:600}
+}
+@media (max-width:420px){
+  .brand-name b{font-size:.92rem}
+  .phone-pill small{display:none}
+  .phone-pill span{font-size:.72rem}
+  .hdr .brand-name{display:none}
+  .hdr-phones{gap:6px}
+  .phone-pill{padding:7px 9px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .reveal{opacity:1!important;transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept redesign prepared for <strong>Stoffer's Air Conditioning &amp; Heating</strong>. Not the official website.</div>
+
+<header class="site-header">
+  <div class="wrap hdr">
+    <a class="brand" href="#top" aria-label="Stoffer's Air Conditioning and Heating, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11" stroke="#5fd4e6" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" fill="#ff8a5c"/></svg>
+      </span>
+      <span class="brand-name"><b>Stoffer's A/C &amp; Heating</b><span>Alvin, Texas · Since 1976</span></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#story">Our Story</a>
+      <a href="#area">Service Area</a>
+      <a href="#how">How It Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hdr-phones">
+      <a class="phone-pill main" href="tel:+12813317749" aria-label="Call the Alvin main line, (281) 331-7749"><small>Alvin · Main</small><span>(281) 331-7749</span></a>
+      <a class="phone-pill" href="tel:+12814856105" aria-label="Call the Pearland line, (281) 485-6105"><small>Pearland</small><span>(281) 485-6105</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO BENTO -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="tile t-head reveal" style="--i:0">
+      <div>
+        <span class="label"><span class="dot"></span>Family owned &amp; operated · Alvin, TX</span>
+        <h1 id="hero-title">Alvin's family <em>HVAC</em> since 1976</h1>
+        <p class="lead">Since 1976, we have offered the most reliable and fair service in the air conditioning industry. Residential and commercial cooling and heating, from repair to new installs.</p>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-primary" href="tel:+12813317749"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Call (281) 331-7749</a>
+        <a class="btn btn-ghost" href="#contact">Request a free install estimate</a>
+      </div>
+    </div>
+
+    <div class="tile t-dial reveal" style="--i:1" id="thermostat">
+      <span class="label"><span class="dot"></span>What's it like inside?</span>
+      <div class="dial-wrap">
+        <svg class="dial" id="dial" viewBox="0 0 240 240" tabindex="0" role="slider" aria-label="Indoor temperature" aria-valuemin="60" aria-valuemax="85" aria-valuenow="76" aria-valuetext="76 degrees Fahrenheit" aria-describedby="dial-help">
+          <defs>
+            <linearGradient id="arcGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#5fd4e6"/><stop offset=".5" stop-color="#b9a9e6"/><stop offset="1" stop-color="#ff8a5c"/>
+            </linearGradient>
+            <radialGradient id="faceGrad" cx=".5" cy=".38" r=".7">
+              <stop offset="0" stop-color="#2b2762"/><stop offset=".7" stop-color="#19163a"/><stop offset="1" stop-color="#100e24"/>
+            </radialGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <circle cx="120" cy="120" r="116" fill="none" stroke="rgba(214,212,234,.1)"/>
+          <circle cx="120" cy="120" r="78" fill="url(#faceGrad)" stroke="rgba(214,212,234,.14)"/>
+          <g id="ticks"></g>
+          <path id="track" d="" fill="none" stroke="rgba(214,212,234,.12)" stroke-width="10" stroke-linecap="round"/>
+          <path id="prog" d="" fill="none" stroke="url(#arcGrad)" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="64 100" filter="url(#glow)"/>
+          <g id="knob">
+            <circle id="knobHalo" r="17" fill="rgba(95,212,230,.22)"/>
+            <circle id="knobDot" r="10" fill="#f4f3fb" stroke="#5fd4e6" stroke-width="3"/>
+          </g>
+          <text x="58" y="208" fill="#5fd4e6" font-size="10" font-family="Red Hat Mono, monospace" text-anchor="middle">60°</text>
+          <text x="182" y="208" fill="#ff8a5c" font-size="10" font-family="Red Hat Mono, monospace" text-anchor="middle">85°</text>
+        </svg>
+        <div class="dial-center" aria-hidden="true">
+          <div class="dial-temp"><span id="tempNum">76</span><sup>°F</sup></div>
+          <div class="dial-mode" id="dialMode">Holding steady</div>
+          <div class="dial-sub">INDOOR</div>
+        </div>
+      </div>
+      <div class="dial-ctrls">
+        <button class="dial-btn" type="button" id="tDown" aria-label="Lower temperature one degree">−</button>
+        <span class="dial-hint" id="dial-help">Drag, or use arrow keys</span>
+        <button class="dial-btn" type="button" id="tUp" aria-label="Raise temperature one degree">+</button>
+      </div>
+      <div class="readout" aria-live="polite">
+        <q id="roQ">Stay ahead of the Texas heat</q>
+        <span class="arrow" id="roA">→ A/C maintenance</span>
+        <div class="row">
+          <a class="btn btn-primary" id="roLink" href="#svc-ac-maint">See the service</a>
+          <a class="btn btn-ghost" href="tel:+12813317749">Call us</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="tile t-lic reveal" style="--i:2">
+      <div class="badge-ico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5l-8-3Z" stroke="#5fd4e6" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke="#ff8a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <span class="label">Texas License</span>
+      <div class="big-mono">TACLB108058E</div>
+      <p>Regulated by the Texas Department of Licensing and Regulation.</p>
+    </div>
+
+    <div class="tile t-est reveal" style="--i:3">
+      <span class="label">New installs</span>
+      <h3>Free estimates on new installs</h3>
+      <p>Thinking about a new system? Call to set up an estimate. American Standard dealer.</p>
+    </div>
+
+    <div class="tile t-ph reveal" style="--i:4">
+      <span class="label"><span class="dot"></span>Two ways to reach us</span>
+      <div class="phones-two">
+        <a class="ph-card" href="tel:+12813317749"><small>Alvin · Main line</small><span>(281) 331-7749</span></a>
+        <a class="ph-card" href="tel:+12814856105"><small>Pearland line</small><span>(281) 485-6105</span></a>
+      </div>
+      <p class="note">Call for scheduling. After hours (after 4 pm), immediate and emergency calls: the fastest way to reach us is by phone.</p>
+    </div>
+
+    <div class="tile t-fin reveal" style="--i:5">
+      <span class="label">Financing</span>
+      <h3>Special financing for 60 months with approved credit*</h3>
+      <p>Spread the cost of a new system over time.</p>
+      <p class="fine">*Call for details.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec" id="services" aria-labelledby="svc-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label"><span class="dot"></span>Services</span><h2 id="svc-title" style="margin-top:12px">Cooling, heating, and everything between</h2></div>
+      <p>Residential and commercial air conditioning and heating: repair, maintenance and installation, plus ductless mini-splits.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="tile svc cool svc-acrepair reveal" id="svc-ac-repair" style="--i:0">
+        <svg class="acr-visual" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#5fd4e6" stroke-width="2" opacity=".6"><circle cx="100" cy="100" r="90"/><circle cx="100" cy="100" r="66"/><circle cx="100" cy="100" r="42"/></g><g stroke="#5fd4e6" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M100 40v120M48 70l104 60M152 70 48 130"/></g></svg>
+        <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L3 17.8V21h3.2l6.3-6.3a4 4 0 0 0 5.2-5.4l-2.5 2.5-2.6-.6-.6-2.6 2.7-2.3Z"/></svg></div>
+        <span class="label" style="margin-top:26px;margin-bottom:0">Residential &amp; commercial</span>
+        <h3 style="margin-top:10px">Air conditioning repair</h3>
+        <p>House won't cool down? Warm air from the vents, a system that won't start, or a unit that just isn't keeping up — call and we'll get you on the schedule.</p>
+        <div class="tags"><span class="tag">Diagnosis</span><span class="tag">Repair</span><span class="tag">Call for a quote</span></div>
+      </article>
+      <article class="tile svc cool reveal" id="svc-ac-maint" style="--i:1">
+        <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 13l4-4M12 3v2M4 13H2M22 13h-2"/></svg></div>
+        <h3>A/C maintenance</h3>
+        <p>Regular tune-ups to help your system stay ready for the Texas heat.</p>
+      </article>
+      <article class="tile svc cool reveal" id="svc-ac-install" style="--i:2">
+        <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="4"/><path d="M12 8v8M8 12h8"/></svg></div>
+        <h3>A/C installation</h3>
+        <p>New American Standard systems. Free estimates on new installs.</p>
+      </article>
+      <article class="tile svc warm svc-heat reveal" id="svc-heat" style="--i:3">
+        <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 22c4 0 7-2.8 7-6.8 0-3.2-2-5.7-4-7.7.2 2-.6 3.5-2 4C13 8 11 5 8 2c.3 3.5-3 6.2-3 11.2C5 19.2 8 22 12 22Z"/></svg></div>
+        <h3>Heating repair, maintenance &amp; installation</h3>
+        <p>Chilly mornings happen, even on the Gulf Coast. We repair, tune up and install heating systems for homes and businesses.</p>
+        <div class="tags"><span class="tag">Repair</span><span class="tag">Tune-up</span><span class="tag">Install</span></div>
+      </article>
+      <article class="tile svc cool reveal" id="svc-mini" style="--i:4">
+        <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="5" width="20" height="8" rx="2"/><path d="M5 10h14M7 16v3M12 16v4M17 16v3"/></svg></div>
+        <h3>Ductless mini-splits</h3>
+        <p>Room-by-room comfort for additions, garages and spaces without ductwork.</p>
+      </article>
+      <article class="tile svc warm reveal" id="svc-pay" style="--i:5">
+        <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg></div>
+        <h3>Payment made simple</h3>
+        <p>All major credit cards, checks and cash accepted.</p>
+      </article>
+      <article class="tile svc cool svc-commercial reveal" id="svc-commercial" style="--i:6">
+        <div class="ico" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 21h18M5 21V5l7-3v19M12 8h7v13"/><path d="M8 9v.01M8 13v.01M8 17v.01M15.5 12v.01M15.5 16v.01" stroke-linecap="round" stroke-width="2.4"/></svg></div>
+        <h3>Commercial A/C &amp; heating</h3>
+        <p>Repair, maintenance and installation for businesses across our service area.</p>
+      </article>
+      <article class="tile svc svc-dealer reveal" style="--i:7">
+        <div class="txt">
+          <span class="label" style="margin-bottom:8px">Equipment</span>
+          <h3>American Standard dealer</h3>
+          <p>Ask about American Standard equipment when you call for your free install estimate.</p>
+        </div>
+        <a class="btn btn-ghost" href="tel:+12813317749">Call for an estimate</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="sec" id="story" aria-labelledby="story-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label"><span class="dot"></span>Our story</span><h2 id="story-title" style="margin-top:12px">Locally owned in Alvin since 1976</h2></div>
+      <p>Founded by Bob Stoffer, Stoffer's has grown through referrals and quality installs, and it's still a family business today.</p>
+    </div>
+    <div class="story-grid">
+      <div class="tile st-year reveal" style="--i:0">
+        <span class="label">Founded by Bob Stoffer</span>
+        <div>
+          <div class="yr">1976</div>
+          <p>Locally owned and operated in Alvin, Texas since 1976.</p>
+        </div>
+      </div>
+      <figure class="tile st-quote reveal" style="--i:1">
+        <blockquote>Our goal is to be the best at what we do.</blockquote>
+        <figcaption>THE STOFFER FAMILY</figcaption>
+      </figure>
+      <div class="tile st-fam reveal" style="--i:2">
+        <span class="label">The family</span>
+        <h3>Family owned &amp; operated</h3>
+        <ul>
+          <li>Bob &amp; Jeremy Stoffer</li>
+          <li>Jeremy &amp; Sheila Stoffer</li>
+        </ul>
+      </div>
+      <div class="tile st-ref reveal" style="--i:3">
+        <span class="label">How we've grown</span>
+        <h3>Referrals &amp; quality installs</h3>
+        <p>Our business has grown through neighbors recommending us to neighbors, and through installs done right.</p>
+      </div>
+      <div class="tile st-pay reveal" style="--i:4">
+        <span class="label">Careers</span>
+        <h3>Join the team</h3>
+        <p>Interested in working with a family-run HVAC company in Alvin? Call to ask about current openings.</p>
+        <div class="pay-list"><a class="tag" href="tel:+12813317749" style="text-decoration:none">Call (281) 331-7749</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREA -->
+<section class="sec" id="area" aria-labelledby="area-title">
+  <div class="wrap area-grid">
+    <div class="tile ar-main reveal" style="--i:0">
+      <span class="label"><span class="dot"></span>Service area</span>
+      <h3 id="area-title">From our home base on North Gordon St to thirteen nearby towns</h3>
+      <ul class="chips" aria-label="Towns served">
+        <li class="chip home">Alvin</li><li class="chip">Arcola</li><li class="chip">Clear Lake</li><li class="chip">Danbury</li><li class="chip">Dickinson</li><li class="chip">Friendswood</li><li class="chip">League City</li><li class="chip">Liverpool</li><li class="chip">Manvel</li><li class="chip">Pearland</li><li class="chip">Santa Fe</li><li class="chip">Rosharon</li><li class="chip">Webster</li>
+      </ul>
+    </div>
+    <div class="tile ar-side reveal" style="--i:1">
+      <svg class="radar" viewBox="0 0 200 200" aria-hidden="true">
+        <g fill="none" stroke="rgba(214,212,234,.16)"><circle cx="100" cy="100" r="30"/><circle cx="100" cy="100" r="58"/><circle cx="100" cy="100" r="86"/></g>
+        <g fill="#5fd4e6" opacity=".8"><circle cx="70" cy="58" r="3"/><circle cx="140" cy="70" r="3"/><circle cx="150" cy="118" r="3"/><circle cx="58" cy="132" r="3"/><circle cx="120" cy="150" r="3"/><circle cx="40" cy="96" r="3"/><circle cx="160" cy="92" r="3"/><circle cx="100" cy="40" r="3"/></g>
+        <circle cx="100" cy="100" r="9" fill="#ff8a5c"/><circle cx="100" cy="100" r="18" fill="none" stroke="#ff8a5c" opacity=".4"/>
+      </svg>
+      <div>
+        <span class="label">Not sure if we cover you?</span>
+        <p>If your town isn't listed, give us a call and ask. Pearland-area customers can use our Pearland line, <a href="tel:+12814856105" class="mono">(281) 485-6105</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW -->
+<section class="sec" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label"><span class="dot"></span>How it works</span><h2 id="how-title" style="margin-top:12px">Four simple steps</h2></div>
+      <p>No apps, no runaround. Pick up the phone and talk to a local, family-run company.</p>
+    </div>
+    <ol class="steps" style="list-style:none;padding:0;margin:0">
+      <li class="tile step reveal" style="--i:0"><span class="num">01</span><h3>Call us</h3><p>Ring the Alvin main line or the Pearland line. For after-hours, immediate and emergency calls, phone is fastest.</p></li>
+      <li class="tile step reveal" style="--i:1"><span class="num">02</span><h3>We schedule a visit</h3><p>Tell us what's going on and we'll set up a time that works for you.</p></li>
+      <li class="tile step reveal" style="--i:2"><span class="num">03</span><h3>Repair, tune-up or estimate</h3><p>We take care of the repair or maintenance. Planning a new system? Estimates on new installs are free.</p></li>
+      <li class="tile step reveal" style="--i:3"><span class="num">04</span><h3>Pay your way</h3><p>All major credit cards, checks and cash. Special financing available with approved credit* — call for details.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label"><span class="dot"></span>Contact</span><h2 id="contact-title" style="margin-top:12px">Let's get your home comfortable</h2></div>
+      <p>Call for scheduling, or send a note below and we'll follow up.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="tile ct-form reveal" style="--i:0">
+        <h3>Request service or a free install estimate</h3>
+        <p>Tell us a little about what you need.</p>
+        <form id="quoteForm" novalidate>
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+          <div class="field"><label for="f-town">Town</label>
+            <select id="f-town" name="town">
+              <option>Alvin</option><option>Arcola</option><option>Clear Lake</option><option>Danbury</option><option>Dickinson</option><option>Friendswood</option><option>League City</option><option>Liverpool</option><option>Manvel</option><option>Pearland</option><option>Santa Fe</option><option>Rosharon</option><option>Webster</option><option>Other</option>
+            </select></div>
+          <div class="field"><label for="f-svc">Service</label>
+            <select id="f-svc" name="service">
+              <option value="ac-repair">A/C repair</option><option value="ac-maint">A/C maintenance</option><option value="ac-install">New A/C install (free estimate)</option><option value="heat">Heating repair / tune-up / install</option><option value="mini">Ductless mini-split</option><option value="commercial">Commercial service</option>
+            </select></div>
+          <div class="field full"><label for="f-msg">What's going on?</label><textarea id="f-msg" name="message"></textarea></div>
+          <div class="form-foot"><button class="btn btn-primary" type="submit">Send request</button><small>For emergencies, please call instead.</small></div>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite">This is a concept preview, so the form isn't connected yet. Please call <a href="tel:+12813317749">(281) 331-7749</a>.</div>
+        </form>
+      </div>
+      <div class="tile ct-call reveal" style="--i:1">
+        <span class="label"><span class="dot"></span>Call for scheduling</span>
+        <div class="phones-two">
+          <a class="ph-card" href="tel:+12813317749"><small>Alvin · Main line</small><span>(281) 331-7749</span></a>
+          <a class="ph-card" href="tel:+12814856105"><small>Pearland line</small><span>(281) 485-6105</span></a>
+        </div>
+        <p style="margin-top:14px;font-size:.92rem;color:var(--muted)">For after-hours (after 4 pm), immediate and emergency calls, the fastest way to reach us is by phone.</p>
+      </div>
+      <div class="tile ct-info reveal" style="--i:2">
+        <dl>
+          <div><dt>Address</dt><dd>603 North Gordon St<br><span>Alvin, TX 77511</span></dd></div>
+          <div><dt>Payment</dt><dd><span>All major credit cards, checks and cash</span></dd></div>
+          <div><dt>License</dt><dd>TACLB108058E <span>· TDLR</span></dd></div>
+        </dl>
+      </div>
+      <div class="tile ct-map reveal" style="--i:3">
+        <iframe title="Map showing 603 North Gordon St, Alvin, TX 77511" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=603%20North%20Gordon%20St%2C%20Alvin%2C%20TX%2077511&amp;output=embed"></iframe>
+        <div class="map-tag"><b>Stoffer's A/C &amp; Heating</b><span>603 N Gordon St · Alvin, TX</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span class="brand-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M4.5 6.5l15 11M19.5 6.5l-15 11" stroke="#5fd4e6" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="3.2" fill="#ff8a5c"/></svg></span>
+          <span class="brand-name"><b>Stoffer's Air Conditioning &amp; Heating</b></span>
+        </a>
+        <p style="margin-top:14px;max-width:40ch">Family owned and operated. Locally owned and operated in Alvin, Texas since 1976.</p>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <ul>
+          <li><a href="tel:+12813317749">Alvin: (281) 331-7749</a></li>
+          <li><a href="tel:+12814856105">Pearland: (281) 485-6105</a></li>
+          <li>603 North Gordon St, Alvin, TX 77511</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#story">Our story &amp; careers</a></li>
+          <li><a href="#area">Service area</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span><strong>Texas License TACLB108058E</strong> · Regulated by the Texas Department of Licensing and Regulation</span>
+      <span>Concept redesign by Phanny Sangeetham. Not the official website.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="mcall" href="tel:+12813317749" aria-label="Call Stoffer's Alvin main line, (281) 331-7749">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+  Call <span class="mono">(281) 331-7749</span>
+</a>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  // reveal
+  var els=document.querySelectorAll('.reveal');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!('IntersectionObserver' in window)||reduce){els.forEach(function(e){e.classList.add('in')});}
+  else{
+    var io=new IntersectionObserver(function(ents){ents.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(e){io.observe(e)});
+  }
+  // tile inner glow follows pointer
+  document.querySelectorAll('.tile').forEach(function(t){
+    t.addEventListener('pointermove',function(e){var r=t.getBoundingClientRect();t.style.setProperty('--mx',(e.clientX-r.left)+'px');t.style.setProperty('--my',(e.clientY-r.top)+'px');});
+  });
+
+  // thermostat
+  var MIN=60,MAX=85,START=-135,SWEEP=270,C=120,R=96;
+  var dial=document.getElementById('dial'),prog=document.getElementById('prog'),track=document.getElementById('track'),knob=document.getElementById('knob'),
+      knobDot=document.getElementById('knobDot'),knobHalo=document.getElementById('knobHalo'),num=document.getElementById('tempNum'),mode=document.getElementById('dialMode'),
+      roQ=document.getElementById('roQ'),roA=document.getElementById('roA'),roLink=document.getElementById('roLink'),root=document.documentElement;
+  function pt(a,r){var rad=a*Math.PI/180;return [C+r*Math.sin(rad),C-r*Math.cos(rad)];}
+  var s=pt(START,R),e=pt(START+SWEEP,R);
+  var d='M'+s[0].toFixed(2)+' '+s[1].toFixed(2)+' A'+R+' '+R+' 0 1 1 '+e[0].toFixed(2)+' '+e[1].toFixed(2);
+  track.setAttribute('d',d);prog.setAttribute('d',d);
+  var ticks=document.getElementById('ticks'),ns='http://www.w3.org/2000/svg',html='';
+  for(var i=0;i<=MAX-MIN;i++){var a=START+SWEEP*i/(MAX-MIN),big=i%5===0,p1=pt(a,big?104:106),p2=pt(a,112);
+    html+='<line x1="'+p1[0].toFixed(2)+'" y1="'+p1[1].toFixed(2)+'" x2="'+p2[0].toFixed(2)+'" y2="'+p2[1].toFixed(2)+'" stroke="rgba(214,212,234,'+(big?.55:.22)+')" stroke-width="'+(big?2:1.2)+'" stroke-linecap="round"/>';}
+  ticks.innerHTML=html;
+  function hex(h){return [parseInt(h.slice(1,3),16),parseInt(h.slice(3,5),16),parseInt(h.slice(5,7),16)];}
+  var cold=hex('#5fd4e6'),midc=hex('#b9a9e6'),warm=hex('#ff8a5c');
+  function lerp(a,b,t){return a.map(function(c,i){return Math.round(c+(b[i]-c)*t)});}
+  function mix(t){return t<.5?lerp(cold,midc,t*2):lerp(midc,warm,(t-.5)*2);}
+  var temp=76;
+  function set(v,flash){
+    temp=Math.max(MIN,Math.min(MAX,Math.round(v)));
+    var t=(temp-MIN)/(MAX-MIN),a=START+SWEEP*t,p=pt(a,R),c=mix(t),rgb=c.join(','),col='rgb('+rgb+')';
+    knob.setAttribute('transform','translate('+p[0].toFixed(2)+' '+p[1].toFixed(2)+')');
+    prog.setAttribute('stroke-dasharray',(Math.max(t*100,.01)).toFixed(2)+' 100');
+    knobDot.setAttribute('stroke',col);knobHalo.setAttribute('fill','rgba('+rgb+',.25)');
+    root.style.setProperty('--accent',col);root.style.setProperty('--accent-rgb',rgb);
+    num.textContent=temp;
+    dial.setAttribute('aria-valuenow',temp);dial.setAttribute('aria-valuetext',temp+' degrees Fahrenheit');
+    var q,arr,href,m;
+    if(temp>=78){q="House won't cool down?";arr='→ A/C repair';href='#svc-ac-repair';m='Too warm';}
+    else if(temp>=68){q='Stay ahead of the Texas heat';arr='→ A/C maintenance';href='#svc-ac-maint';m='Comfortable';}
+    else{q='Chilly mornings?';arr='→ Heating repair & tune-up';href='#svc-heat';m='Too chilly';}
+    roQ.textContent=q;roA.textContent=arr;roLink.setAttribute('href',href);mode.textContent=m;
+  }
+  function fromEvent(ev){
+    var r=dial.getBoundingClientRect(),x=ev.clientX-(r.left+r.width/2),y=ev.clientY-(r.top+r.height/2);
+    var a=Math.atan2(x,-y)*180/Math.PI;
+    if(a<START||a>START+SWEEP){a=(a<0)?START:START+SWEEP; if(Math.abs(a)>135){} }
+    if(a<START)a=START; if(a>START+SWEEP)a=START+SWEEP;
+    set(MIN+(a-START)/SWEEP*(MAX-MIN));
+  }
+  var dragging=false;
+  dial.addEventListener('pointerdown',function(ev){dragging=true;try{dial.setPointerCapture(ev.pointerId);}catch(_){}fromEvent(ev);ev.preventDefault();dial.focus({preventScroll:true});});
+  dial.addEventListener('pointermove',function(ev){if(dragging)fromEvent(ev);});
+  ['pointerup','pointercancel','lostpointercapture'].forEach(function(n){dial.addEventListener(n,function(){dragging=false;});});
+  dial.addEventListener('keydown',function(ev){
+    var k=ev.key,v=temp;
+    if(k==='ArrowUp'||k==='ArrowRight'||k==='+'||k==='=')v++;
+    else if(k==='ArrowDown'||k==='ArrowLeft'||k==='-')v--;
+    else if(k==='PageUp')v+=5; else if(k==='PageDown')v-=5;
+    else if(k==='Home')v=MIN; else if(k==='End')v=MAX; else return;
+    ev.preventDefault();set(v);
+  });
+  document.getElementById('tUp').addEventListener('click',function(){set(temp+1)});
+  document.getElementById('tDown').addEventListener('click',function(){set(temp-1)});
+  roLink.addEventListener('click',function(){
+    var tgt=document.querySelector(roLink.getAttribute('href'));
+    if(tgt){tgt.classList.remove('flash');void tgt.offsetWidth;tgt.classList.add('flash');}
+  });
+  set(temp);
+
+  // form
+  var form=document.getElementById('quoteForm'),msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(ev){ev.preventDefault();msg.classList.add('show');msg.focus&&msg.setAttribute('tabindex','-1');msg.focus();});
+})();
+</script>
+</body>
+</html>

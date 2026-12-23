@@ -17,3 +17,8 @@
 | 290 Grass LLC | Cypress, TX | 2026-12-22 | https://phannysangeetham.github.io/website-previews/290-grass/ | Yes (info@290grass.com) |
 | All Stop Tire Shop | Spring, TX (The Woodlands/Cypress area) | 2026-12-22 | https://phannysangeetham.github.io/website-previews/all-stop-tire/ | Yes (allstoptireshop@gmail.com) |
 | Southwest Car Care Center | Katy, TX | 2026-12-22 | https://phannysangeetham.github.io/website-previews/southwest-car-care/ | Form only |
+| Auto Technologies | Richmond, TX (Sugar Land area) | 2026-12-23 | https://phannysangeetham.github.io/website-previews/auto-technologies-richmond/ | Yes (autotech1608@gmail.com) |
+| The Power of Flowers | League City, TX | 2026-12-23 | https://phannysangeetham.github.io/website-previews/power-of-flowers/ | Yes (orders@powerofflowerstx.com) |
+| Lanco Plumbing, Inc. | Dickinson, TX (League City area) | 2026-12-23 | https://phannysangeetham.github.io/website-previews/lanco-plumbing/ | Form only |
+| Stoffer's Air Conditioning & Heating | Alvin, TX (Pearland area) | 2026-12-23 | https://phannysangeetham.github.io/website-previews/stoffers-ac/ | Form only |
+| Texas Best Recycling | Alvin, TX (Pearland area) | 2026-12-23 | https://phannysangeetham.github.io/website-previews/texas-best-recycling/ | Yes (info@texasbestrecycling.com) |

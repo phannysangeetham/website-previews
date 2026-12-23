@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Auto Technologies | Family-Owned Auto Repair in Richmond, TX (Concept)</title>
+<meta name="description" content="Auto Technologies: family-owned auto repair at 1608 Crabb River Rd, Richmond, TX since 2005. ASE certified technicians, same-day service on most repairs. Call 281-545-8000.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --g0:#0f1216; --g1:#171b21; --g2:#222831; --g3:#2c333d;
+  --line:rgba(201,209,220,.12); --line2:rgba(201,209,220,.22);
+  --blue:#2f6bff; --blue2:#1d47b8; --steel:#c9d1dc; --dim:#8c96a4; --amber:#f2b233; --ok:#3ad07a;
+  --head:"Chakra Petch", "Bahnschrift", "DIN Alternate", "Arial Narrow", system-ui, sans-serif;
+  --body:"Inter Tight", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --mono:ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+  --r:6px; --side:300px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--g0);color:var(--steel);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--head);color:#eef2f7;line-height:1.1;margin:0;letter-spacing:.01em}
+p{margin:0 0 1em}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:3px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-999px;top:0;background:var(--blue);color:#fff;padding:10px 14px;z-index:100}
+.skip:focus{left:10px;top:10px}
+
+/* concept banner */
+.concept{background:var(--amber);color:#1a1406;font-family:var(--head);font-weight:600;font-size:13.5px;letter-spacing:.03em;text-align:center;padding:8px 16px;position:relative;z-index:60}
+
+/* layout */
+.shell{display:grid;grid-template-columns:var(--side) minmax(0,1fr);align-items:start}
+
+/* SIDEBAR — repair order */
+.ro{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--g1);border-right:1px solid var(--line2);display:flex;flex-direction:column;
+  background-image:repeating-linear-gradient(0deg,transparent 0 31px,rgba(201,209,220,.035) 31px 32px);}
+.ro-head{padding:22px 22px 16px;border-bottom:1px dashed var(--line2)}
+.ro-tag{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase;margin-bottom:12px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo-mark{width:42px;height:42px;flex:none;border-radius:8px;background:linear-gradient(145deg,var(--blue),var(--blue2));display:grid;place-items:center;box-shadow:0 6px 18px -6px rgba(47,107,255,.7),inset 0 1px 0 rgba(255,255,255,.25)}
+.logo-text{font-family:var(--head);line-height:1}
+.logo-text b{display:block;font-size:21px;font-weight:700;color:#fff;letter-spacing:.04em;text-transform:uppercase}
+.logo-text span{display:block;font-size:11.5px;letter-spacing:.32em;color:var(--blue);font-weight:600;text-transform:uppercase;margin-top:4px}
+.ro-toggle{display:none}
+.ro-body{display:flex;flex-direction:column;flex:1}
+.ro-label{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;padding:16px 22px 8px}
+.ro-nav ol{list-style:none;margin:0;padding:0 12px}
+.ro-nav a{display:grid;grid-template-columns:30px 1fr auto;align-items:center;gap:6px;padding:8px 10px;border-radius:5px;text-decoration:none;font-family:var(--head);font-size:15px;font-weight:500;color:var(--steel);border-left:2px solid transparent;transition:background .2s,color .2s,border-color .2s}
+.ro-nav a .n{font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.ro-nav a .chk{width:12px;height:12px;border:1px solid var(--line2);border-radius:2px;transition:.2s}
+.ro-nav a:hover{background:rgba(47,107,255,.08);color:#fff}
+.ro-nav a.active{background:rgba(47,107,255,.12);color:#fff;border-left-color:var(--blue)}
+.ro-nav a.active .n{color:var(--blue)}
+.ro-nav a.active .chk{background:var(--blue);border-color:var(--blue);box-shadow:inset 0 0 0 2px var(--g1)}
+.ro-hours{margin:14px 22px 0;border:1px solid var(--line2);border-radius:var(--r);background:rgba(15,18,22,.6)}
+.ro-hours .row{display:flex;justify-content:space-between;padding:7px 12px;font-size:13px;border-top:1px solid var(--line)}
+.ro-hours .row:first-of-type{border-top:0}
+.ro-hours .row span:first-child{font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase;padding-top:2px}
+.status{display:flex;align-items:center;gap:9px;padding:10px 12px;border-bottom:1px solid var(--line2);font-family:var(--head);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase}
+.status .dot{width:9px;height:9px;border-radius:50%;background:var(--dim);flex:none}
+.status.open .dot{background:var(--ok);box-shadow:0 0 0 0 rgba(58,208,122,.6);animation:pulse 2s infinite}
+.status.closed .dot{background:var(--amber)}
+.status.closed{color:var(--amber)}
+.status small{display:block;font-family:var(--body);font-weight:400;text-transform:none;letter-spacing:0;font-size:12px;color:var(--dim)}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(58,208,122,0)}100%{box-shadow:0 0 0 0 rgba(58,208,122,0)}}
+.ro-foot{margin-top:auto;padding:18px 22px 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:var(--head);font-weight:600;font-size:15px;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;padding:13px 20px;border-radius:var(--r);border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s,border-color .2s;line-height:1.1}
+.btn-blue{background:var(--blue);color:#fff;box-shadow:0 10px 24px -10px rgba(47,107,255,.8)}
+.btn-blue:hover{background:#4a7fff;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:var(--line2)}
+.btn-ghost:hover{border-color:var(--blue);background:rgba(47,107,255,.08);transform:translateY(-2px)}
+.btn svg{width:17px;height:17px;flex:none}
+.ro-foot .btn{width:100%}
+.ro-foot .addr{font-size:12.5px;color:var(--dim);margin-top:12px;line-height:1.5}
+
+/* MAIN */
+main{min-width:0}
+.sec{padding:96px clamp(24px,5vw,80px);border-bottom:1px solid var(--line);position:relative}
+.sec-head{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:end;margin-bottom:44px;max-width:980px}
+.sec-no{font-family:var(--mono);font-size:12px;color:var(--blue);letter-spacing:.14em;border:1px solid rgba(47,107,255,.45);padding:4px 8px;border-radius:3px;align-self:center}
+.sec-kicker{font-family:var(--mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
+.sec-head h2{grid-column:1/-1;font-size:clamp(32px,4.2vw,50px);font-weight:600;margin-top:10px}
+.sec-head p{grid-column:1/-1;max-width:640px;color:var(--dim);font-size:17px;margin:12px 0 0}
+.rule{height:1px;background:linear-gradient(90deg,var(--line2),transparent)}
+
+/* HERO */
+.hero{padding-top:72px;overflow:hidden;background:
+  radial-gradient(900px 500px at 85% 10%,rgba(47,107,255,.16),transparent 60%),
+  linear-gradient(180deg,var(--g0),var(--g1));}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at 70% 30%,#000 10%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 70% 30%,#000 10%,transparent 70%);opacity:.5;pointer-events:none}
+.hero-inner{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:48px;align-items:center}
+.sheet-top{display:flex;flex-wrap:wrap;gap:8px 24px;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase;padding-bottom:14px;border-bottom:1px solid var(--line2);margin-bottom:34px}
+.sheet-top b{color:var(--steel);font-weight:500}
+.hero h1{font-size:clamp(44px,6.4vw,88px);font-weight:700;text-transform:uppercase;letter-spacing:-.005em;line-height:.95}
+.hero h1 em{font-style:normal;color:var(--blue);display:block}
+.hero h1 .thin{display:block;font-weight:400;color:var(--steel);font-size:.5em;letter-spacing:.06em;margin-top:.4em}
+.hero-lede{font-size:18.5px;max-width:560px;margin:26px 0 30px;color:#aeb8c5}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:40px;border:1px solid var(--line2);border-radius:var(--r);overflow:hidden}
+.field{padding:12px 16px;border-right:1px solid var(--line2);border-bottom:1px solid var(--line2);background:rgba(15,18,22,.45)}
+.field:nth-child(2n){border-right:0}
+.field:nth-last-child(-n+2){border-bottom:0}
+.field label,.flabel{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;margin-bottom:3px}
+.field div{font-family:var(--head);font-weight:500;color:#fff;font-size:15.5px}
+.gauge-card{position:relative;border:1px solid var(--line2);border-radius:10px;background:linear-gradient(160deg,var(--g2),var(--g1));padding:22px;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.gauge-card .flabel{display:flex;justify-content:space-between}
+.gauge{width:100%;max-width:340px;margin:8px auto 0}
+.gauge .needle{transform-origin:150px 150px;transform:rotate(-120deg);animation:sweep 2.4s cubic-bezier(.3,1.4,.5,1) .3s forwards}
+@keyframes sweep{to{transform:rotate(38deg)}}
+.gauge-read{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line2);margin-top:6px}
+.gauge-read div{padding:10px 6px 0;text-align:center;font-family:var(--head);color:#fff;font-size:15px;border-right:1px solid var(--line)}
+.gauge-read div:last-child{border-right:0}
+.gauge-read small{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase}
+
+/* perks strip */
+.perks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:64px;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);position:relative}
+.perk{padding:20px 16px;border-right:1px solid var(--line);display:flex;gap:12px;align-items:flex-start}
+.perk:last-child{border-right:0}
+.perk svg{width:24px;height:24px;color:var(--blue);flex:none;margin-top:2px}
+.perk b{display:block;font-family:var(--head);color:#fff;font-weight:600;font-size:15px;line-height:1.2}
+.perk span{font-size:13px;color:var(--dim);line-height:1.4;display:block;margin-top:4px}
+
+/* SYMPTOM FINDER */
+.finder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.symptoms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.sym{position:relative;text-align:left;background:var(--g1);border:1px solid var(--line2);border-radius:var(--r);color:var(--steel);padding:14px 14px 14px 14px;font:inherit;font-size:14.5px;line-height:1.35;cursor:pointer;transition:border-color .2s,background .2s,transform .2s;display:flex;gap:11px;align-items:flex-start;min-height:76px}
+.sym .code{font-family:var(--mono);font-size:10.5px;color:var(--dim);display:block;letter-spacing:.1em;margin-bottom:3px}
+.sym svg{width:22px;height:22px;flex:none;color:var(--blue);margin-top:2px}
+.sym:hover{border-color:rgba(47,107,255,.6);background:#1b2029;transform:translateY(-2px)}
+.sym[aria-pressed="true"]{border-color:var(--blue);background:linear-gradient(160deg,rgba(47,107,255,.18),rgba(29,71,184,.08));color:#fff}
+.sym[aria-pressed="true"] .code{color:var(--amber)}
+.readout{position:sticky;top:24px;border:1px solid var(--line2);border-radius:10px;background:#0b0e12;overflow:hidden;box-shadow:inset 0 0 60px rgba(47,107,255,.06),0 30px 60px -30px rgba(0,0,0,.8);min-height:400px;display:flex;flex-direction:column}
+.readout-bar{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--line2);background:var(--g1);font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase}
+.readout-bar .leds{display:flex;gap:6px}
+.readout-bar .leds i{width:8px;height:8px;border-radius:50%;background:var(--g3)}
+.readout.scanning .leds i:first-child{background:var(--amber)}
+.readout.done .leds i:nth-child(2){background:var(--ok)}
+.screen{position:relative;padding:22px 20px;font-family:var(--mono);font-size:14px;line-height:1.7;color:#a9c2ff;flex:1}
+.screen::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px);pointer-events:none}
+.scanline{position:absolute;left:0;right:0;height:60px;top:-60px;background:linear-gradient(180deg,transparent,rgba(47,107,255,.22),transparent);pointer-events:none;opacity:0}
+.readout.scanning .scanline{animation:scan 1.1s linear 2}
+@keyframes scan{0%{top:-60px;opacity:1}100%{top:100%;opacity:1}}
+.screen .ln{display:block;white-space:pre-wrap;word-break:break-word}
+.screen .k{color:var(--dim)}
+.screen .svc{font-family:var(--head);font-size:26px;color:#fff;line-height:1.15;margin:6px 0 4px;display:block;font-weight:600}
+.screen .warn{color:var(--amber)}
+.screen .okc{color:var(--ok)}
+.cursor{display:inline-block;width:8px;height:16px;background:#a9c2ff;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.readout-actions{display:flex;flex-wrap:wrap;gap:10px;padding:16px 20px 20px;border-top:1px solid var(--line);opacity:.35;pointer-events:none;transition:opacity .35s}
+.readout.done .readout-actions{opacity:1;pointer-events:auto}
+.readout-actions .btn{flex:1 1 200px;font-size:14px;padding:12px 14px}
+
+/* SERVICES spec cards */
+.services{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.spec{background:var(--g1);border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;transition:border-color .25s,transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.spec:hover{border-color:rgba(47,107,255,.55);transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(47,107,255,.5)}
+.spec-top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid var(--line2);background:var(--g2)}
+.spec-top .id{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--dim)}
+.spec-top svg{width:24px;height:24px;color:var(--blue)}
+.spec h3{font-size:20px;font-weight:600;padding:16px 16px 6px}
+.spec p{font-size:14.5px;color:#a7b1be;padding:0 16px;margin:0 0 14px}
+.spec table{width:100%;border-collapse:collapse;margin-top:auto;font-size:13px}
+.spec td{padding:8px 16px;border-top:1px solid var(--line)}
+.spec td:first-child{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase;width:42%}
+.spec td:last-child{color:#e3e8ef}
+
+/* makes ticker */
+.ticker{border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);overflow:hidden;position:relative;background:var(--g1);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;width:max-content;animation:tick 32s linear infinite}
+.ticker:hover .track{animation-play-state:paused}
+.track span{font-family:var(--head);font-weight:600;font-size:clamp(26px,3.4vw,40px);text-transform:uppercase;letter-spacing:.06em;color:#dfe5ee;padding:22px 34px;display:flex;align-items:center;gap:34px;white-space:nowrap}
+.track span::after{content:"";width:8px;height:8px;background:var(--blue);transform:rotate(45deg)}
+.track span.more{color:var(--blue)}
+@keyframes tick{to{transform:translateX(-50%)}}
+.makes-note{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:22px;font-size:14.5px;color:var(--dim)}
+.makes-note b{color:var(--steel);font-weight:600}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:s;border:1px solid var(--line2);border-radius:var(--r);overflow:hidden}
+.step{padding:26px 22px 28px;border-right:1px solid var(--line2);background:var(--g1);position:relative}
+.step:last-child{border-right:0}
+.step .sn{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--blue);display:flex;align-items:center;gap:10px;margin-bottom:22px}
+.step .sn::after{content:"";flex:1;height:1px;background:var(--line2)}
+.step:not(:last-child) .sn::before{content:"";position:absolute;right:-7px;top:31px;width:12px;height:12px;background:var(--g1);border-top:1px solid var(--line2);border-right:1px solid var(--line2);transform:rotate(45deg);z-index:2}
+.step svg{width:30px;height:30px;color:#fff;margin-bottom:14px}
+.step h3{font-size:20px;font-weight:600;margin-bottom:8px}
+.step p{font-size:14.5px;color:#a7b1be;margin:0}
+
+/* story */
+.story{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:start}
+.story-copy p{font-size:17px;color:#b3bdca}
+.story-copy p.big{font-family:var(--head);font-size:clamp(22px,2.4vw,28px);color:#fff;line-height:1.3;font-weight:500}
+.story-copy p.big span{color:var(--blue)}
+.dossier{border:1px solid var(--line2);border-radius:var(--r);background:var(--g1);overflow:hidden}
+.dossier-h{padding:12px 16px;background:var(--g2);border-bottom:1px solid var(--line2);font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;display:flex;justify-content:space-between}
+.dossier dl{margin:0}
+.dossier .r{display:grid;grid-template-columns:150px 1fr;border-bottom:1px solid var(--line)}
+.dossier .r:last-child{border-bottom:0}
+.dossier dt{padding:12px 16px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase;border-right:1px solid var(--line)}
+.dossier dd{margin:0;padding:11px 16px;font-size:14.5px;color:#e3e8ef}
+.stamp{display:inline-block;margin-top:8px;font-family:var(--head);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--blue);border:2px solid var(--blue);padding:6px 12px;border-radius:4px;transform:rotate(-3deg)}
+
+/* area */
+.area{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.towns{list-style:none;margin:0;padding:0;border-top:1px solid var(--line2)}
+.towns li{display:flex;justify-content:space-between;align-items:center;padding:16px 4px;border-bottom:1px solid var(--line2);font-family:var(--head);font-size:24px;font-weight:600;color:#fff}
+.towns li small{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--dim);font-weight:400;text-transform:uppercase}
+.towns li.base small{color:var(--blue)}
+.radar{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto}
+.radar svg{width:100%;height:100%}
+.radar .sweep{transform-origin:200px 200px;animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:28px;align-items:start}
+.form{border:1px solid var(--line2);border-radius:10px;background:var(--g1);overflow:hidden}
+.form-h{display:flex;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line2);background:var(--g2);font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase}
+.form-body{padding:22px 20px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-body .full{grid-column:1/-1}
+.form label{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;margin-bottom:6px}
+.form input,.form select,.form textarea{width:100%;background:var(--g0);border:1px solid var(--line2);border-radius:5px;color:#fff;font:inherit;font-size:15px;padding:12px 13px;transition:border-color .2s,box-shadow .2s}
+.form select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232f6bff' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px}
+.form textarea{min-height:110px;resize:vertical}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(47,107,255,.25)}
+.form select.flash{animation:flash 1.2s ease}
+@keyframes flash{0%,60%{border-color:var(--amber);box-shadow:0 0 0 4px rgba(242,178,51,.3)}}
+.form-msg{display:none;grid-column:1/-1;border:1px solid rgba(242,178,51,.5);background:rgba(242,178,51,.08);color:#f5d68f;padding:12px 14px;border-radius:5px;font-size:14.5px}
+.form-msg.show{display:block}
+.form-msg a{color:#fff;font-weight:600}
+.info{display:grid;gap:16px}
+.info-card{border:1px solid var(--line2);border-radius:10px;background:var(--g1);overflow:hidden}
+.info-card .r{display:grid;grid-template-columns:110px 1fr;border-bottom:1px solid var(--line)}
+.info-card .r:last-child{border-bottom:0}
+.info-card .r>span{padding:12px 16px;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase;border-right:1px solid var(--line)}
+.info-card .r>div{padding:11px 16px;font-size:15px;color:#e8edf3;word-break:break-word}
+.info-card a{text-decoration:none;border-bottom:1px solid rgba(47,107,255,.5)}
+.info-card a:hover{color:#fff;border-color:var(--blue)}
+.map{border:1px solid var(--line2);border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:var(--g2)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.6) invert(.9) hue-rotate(185deg) contrast(.9)}
+
+footer{padding:48px clamp(24px,5vw,80px) 40px;background:var(--g1)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px;padding-bottom:28px;border-bottom:1px solid var(--line2)}
+footer h4{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--dim);text-transform:uppercase;margin-bottom:12px;font-weight:500}
+footer p,footer li{font-size:14.5px;color:#a7b1be}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+.foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:22px;font-size:13px;color:var(--dim)}
+
+.mcall{display:none}
+
+/* reveal */
+html.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+html.js .reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1180px){
+  .hero-inner{grid-template-columns:1fr}
+  .gauge-card{max-width:460px}
+  .perks{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .perk:nth-child(3){border-right:0}
+  .perk:nth-child(n+4){border-top:1px solid var(--line)}
+  .finder{grid-template-columns:1fr}
+  .readout{position:relative;top:0}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .step:nth-child(2){border-right:0}
+  .step:nth-child(n+3){border-top:1px solid var(--line2)}
+  .step:nth-child(2) .sn::before{display:none}
+  .story,.area,.contact{grid-template-columns:1fr}
+}
+@media (max-width:960px){
+  .shell{display:block}
+  .ro{position:sticky;top:0;height:auto;z-index:50;overflow:visible;border-right:0;border-bottom:1px solid var(--line2);background-image:none}
+  .ro-head{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;border-bottom:0}
+  .ro-tag{display:none}
+  .logo-mark{width:36px;height:36px}
+  .logo-text b{font-size:17px}
+  .logo-text span{font-size:10px;letter-spacing:.26em}
+  .ro-toggle{display:inline-flex;align-items:center;gap:8px;background:var(--g2);border:1px solid var(--line2);color:#fff;border-radius:5px;padding:9px 12px;font-family:var(--head);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+  .ro-toggle svg{width:18px;height:18px}
+  .ro-body{display:none;position:absolute;left:0;right:0;top:100%;background:var(--g1);border-bottom:1px solid var(--line2);max-height:calc(100vh - 60px);overflow-y:auto;padding-bottom:6px;box-shadow:0 30px 40px -20px rgba(0,0,0,.8)}
+  .ro.open .ro-body{display:flex}
+}
+@media (max-width:760px){
+  body{padding-bottom:76px}
+  .sec{padding:64px 20px}
+  .hero{padding-top:44px}
+  .sec-head{margin-bottom:32px}
+  .hero-lede{font-size:17px}
+  .fields{grid-template-columns:1fr}
+  .field{border-right:0!important;border-bottom:1px solid var(--line2)!important}
+  .field:last-child{border-bottom:0!important}
+  .perks{grid-template-columns:1fr 1fr}
+  .perk{border-right:1px solid var(--line)!important;border-top:1px solid var(--line)}
+  .perk:nth-child(2n){border-right:0!important}
+  .perk:nth-child(-n+2){border-top:0}
+  .perk:last-child{grid-column:1/-1;border-right:0!important}
+  .symptoms{grid-template-columns:1fr}
+  .sym{min-height:0}
+  .steps{grid-template-columns:1fr}
+  .step{border-right:0!important;border-top:1px solid var(--line2)}
+  .step:first-child{border-top:0}
+  .step .sn::before{display:none}
+  .form-body{grid-template-columns:1fr}
+  .dossier .r,.info-card .r{grid-template-columns:1fr}
+  .dossier dt,.info-card .r>span{border-right:0;padding-bottom:0}
+  .foot-grid{grid-template-columns:1fr}
+  .towns li{font-size:20px}
+  .mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;box-shadow:0 14px 30px -8px rgba(0,0,0,.8),0 10px 24px -10px rgba(47,107,255,.8)}
+  .cta-row .btn{flex:1 1 100%}
+  .concept{font-size:12.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .reveal{opacity:1;transform:none}
+  .gauge .needle{transform:rotate(38deg)}
+  .track{flex-wrap:wrap;width:auto}
+  .track span[aria-hidden="true"]{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept redesign prepared for Auto Technologies. Not the official website.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-brake" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4"/></g></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v20M4.9 6.5l14.2 11M4.9 17.5l14.2-11M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5"/></symbol>
+    <symbol id="i-engine" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 9h3l2-2h5l1 2h3v3h2v-2h1v6h-1v-2h-2v3h-3l-2 2H8l-2-2H4v-2H2v-2h2z"/></symbol>
+    <symbol id="i-tire" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v4.5M12 16.5V21M3 12h4.5M16.5 12H21"/></g></symbol>
+    <symbol id="i-shock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v3M12 19v3M8 5h8M8 19h8M9 8l6 1.5L9 11l6 1.5L9 14l6 1.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M9 3h6l1 2h3v16H5V5h3z"/><path d="M8.5 13l2.5 2.5 4.5-5"/></g></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="M6 7V4h3v3M15 7V4h3v3M6 13.5h4M8 11.5v4M14 13.5h4"/></g></symbol>
+    <symbol id="i-oil" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+    <symbol id="i-belt" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="8" r="3.5"/><circle cx="17" cy="16" r="3.5"/><path d="M4.3 10.3l9.5 8M9.7 5.7l9.9 8.1"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></g></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></symbol>
+    <symbol id="i-van" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 17V7a1 1 0 0 1 1-1h12l5 5v6h-2M2 17h3M9 17h6"/><circle cx="7" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/><path d="M15 6v5h5"/></g></symbol>
+    <symbol id="i-fleet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M7 14h4M7 17h7"/></g></symbol>
+    <symbol id="i-kid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="12" width="8" height="8" rx="1"/><rect x="13" y="12" width="8" height="8" rx="1"/><rect x="8" y="4" width="8" height="8" rx="1"/></g></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0 5 5l-9.4 9.4a2.1 2.1 0 0 1-3-3zM14.7 6.3a4 4 0 0 1 5-3.3l-2.6 2.6.6 2.4 2.4.6 2.6-2.6a4 4 0 0 1-3.3 5"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8V5a2 2 0 0 1 2-2h3M16 3h3a2 2 0 0 1 2 2v3M21 16v3a2 2 0 0 1-2 2h-3M8 21H5a2 2 0 0 1-2-2v-3M7 12h10"/></g></symbol>
+    <symbol id="i-thumb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M7 11v10H3V11zM7 11l4-8a2.5 2.5 0 0 1 2.5 2.5V9h5.6a2 2 0 0 1 2 2.3l-1.4 8A2 2 0 0 1 17.7 21H7"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="8" cy="15" r="5"/><path d="M11.5 11.5L21 2M17 6l3 3M15 8l2 2"/></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h10"/></symbol>
+    <symbol id="i-steer" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M3.5 10.5c3 .8 5.5 1 8.5 1s5.5-.2 8.5-1M12 14.5V21"/></g></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 18a9 9 0 1 1 16 0"/><path d="M12 14l4-5"/></g></symbol>
+  </defs>
+</svg>
+
+<div class="shell">
+  <!-- SIDEBAR: repair order -->
+  <aside class="ro" id="ro" aria-label="Site navigation and shop info">
+    <div class="ro-head">
+      <div style="min-width:0">
+        <div class="ro-tag"><span>Repair Order</span><span>RO&nbsp;#1608</span></div>
+        <a class="logo" href="#overview" aria-label="Auto Technologies home">
+          <span class="logo-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" d="M4 19L10.5 5h3L20 19M7.2 13h9.6"/><circle cx="12" cy="17.5" r="1.4" fill="#fff"/></svg>
+          </span>
+          <span class="logo-text"><b>Auto Tech</b><span>Technologies</span></span>
+        </a>
+      </div>
+      <button class="ro-toggle" id="roToggle" aria-expanded="false" aria-controls="roBody" aria-label="Open menu"><svg aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+    </div>
+    <div class="ro-body" id="roBody">
+      <div class="ro-label">// Work sections</div>
+      <nav class="ro-nav" aria-label="Sections">
+        <ol>
+          <li><a href="#overview"><span class="n">01</span>Overview<span class="chk" aria-hidden="true"></span></a></li>
+          <li><a href="#finder"><span class="n">02</span>Symptom Finder<span class="chk" aria-hidden="true"></span></a></li>
+          <li><a href="#services"><span class="n">03</span>Services<span class="chk" aria-hidden="true"></span></a></li>
+          <li><a href="#makes"><span class="n">04</span>Makes Serviced<span class="chk" aria-hidden="true"></span></a></li>
+          <li><a href="#process"><span class="n">05</span>How It Works<span class="chk" aria-hidden="true"></span></a></li>
+          <li><a href="#story"><span class="n">06</span>Our Story<span class="chk" aria-hidden="true"></span></a></li>
+          <li><a href="#area"><span class="n">07</span>Service Area<span class="chk" aria-hidden="true"></span></a></li>
+          <li><a href="#contact"><span class="n">08</span>Contact &amp; Request<span class="chk" aria-hidden="true"></span></a></li>
+        </ol>
+      </nav>
+      <div class="ro-label">// Shop hours · Central</div>
+      <div class="ro-hours">
+        <div class="status" id="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span><span id="statusText">Hours</span><small id="statusSub">Mon–Fri 7:00am–6:00pm</small></span></div>
+        <div class="row"><span>Mon–Fri</span><span>7:00am – 6:00pm</span></div>
+        <div class="row"><span>Sat–Sun</span><span>Closed</span></div>
+      </div>
+      <div class="ro-foot">
+        <a class="btn btn-blue" href="tel:+12815458000"><svg aria-hidden="true"><use href="#i-phone"/></svg>281-545-8000</a>
+        <div class="addr">1608 Crabb River Rd<br>Richmond, TX 77469</div>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <!-- 01 HERO -->
+    <section class="sec hero" id="overview" aria-labelledby="h-hero">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div>
+          <div class="sheet-top"><span>Sec <b>01</b></span><span>Shop <b>Richmond, TX</b></span><span>Techs <b>ASE Certified</b></span></div>
+          <h1 id="h-hero">Expert Technicians, <em>Competitive Prices.</em><span class="thin">Family-owned auto repair</span></h1>
+          <p class="hero-lede">Auto Technologies is a family-owned repair shop on Crabb River Road. We employ only ASE certified technicians, use OEM or equivalent parts, and only do the work your vehicle actually needs.</p>
+          <div class="cta-row">
+            <a class="btn btn-blue" href="tel:+12815458000"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 281-545-8000</a>
+            <a class="btn btn-ghost" href="#finder">Find my symptom<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="fields">
+            <div class="field"><label>Est.</label><div>Since 2005 · Family owned by Jay &amp; Jason Farris</div></div>
+            <div class="field"><label>Certification</label><div>Master ASE certified</div></div>
+            <div class="field"><label>Turnaround</label><div>Same-day service on most repairs</div></div>
+            <div class="field"><label>Parts</label><div>OEM or equivalent</div></div>
+          </div>
+        </div>
+        <div class="gauge-card" aria-hidden="true">
+          <div class="flabel"><span>Diagnostic bay</span><span style="color:var(--ok)">● Ready</span></div>
+          <svg class="gauge" viewBox="0 0 300 230">
+            <defs><linearGradient id="arc" x1="0" x2="1"><stop offset="0" stop-color="#1d47b8"/><stop offset=".75" stop-color="#2f6bff"/><stop offset="1" stop-color="#f2b233"/></linearGradient></defs>
+            <path d="M40 210 A125 125 0 1 1 260 210" fill="none" stroke="#222831" stroke-width="16" stroke-linecap="round" transform="translate(0,-40)"/>
+            <path d="M40 210 A125 125 0 1 1 260 210" fill="none" stroke="url(#arc)" stroke-width="4" stroke-linecap="round" transform="translate(0,-40)"/>
+            <g stroke="#c9d1dc" stroke-opacity=".5" stroke-width="2">
+              <line x1="150" y1="40" x2="150" y2="54"/><line x1="61.6" y1="76.6" x2="71.5" y2="86.5"/><line x1="238.4" y1="76.6" x2="228.5" y2="86.5"/><line x1="25" y1="150" x2="39" y2="150"/><line x1="275" y1="150" x2="261" y2="150"/>
+            </g>
+            <g class="needle"><line x1="150" y1="150" x2="150" y2="52" stroke="#f2b233" stroke-width="3" stroke-linecap="round"/></g>
+            <circle cx="150" cy="150" r="11" fill="#171b21" stroke="#2f6bff" stroke-width="3"/>
+            <text x="150" y="200" text-anchor="middle" fill="#eef2f7" font-family="Chakra Petch, Arial Narrow, sans-serif" font-size="26" font-weight="700" letter-spacing="2">AUTO TECH</text>
+            <text x="150" y="220" text-anchor="middle" fill="#8c96a4" font-family="monospace" font-size="10" letter-spacing="3">CRABB RIVER RD · RICHMOND</text>
+          </svg>
+          <div class="gauge-read">
+            <div><small>Opened</small>Feb 2005</div>
+            <div><small>Shuttle</small>Local</div>
+            <div><small>Work</small>Necessary</div>
+          </div>
+        </div>
+      </div>
+      <div class="perks reveal" role="list" aria-label="Shop perks">
+        <div class="perk" role="listitem"><svg aria-hidden="true"><use href="#i-clock"/></svg><div><b>Same-day service</b><span>On most repairs</span></div></div>
+        <div class="perk" role="listitem"><svg aria-hidden="true"><use href="#i-star"/></svg><div><b>Military &amp; senior</b><span>Discounts available</span></div></div>
+        <div class="perk" role="listitem"><svg aria-hidden="true"><use href="#i-van"/></svg><div><b>Local shuttle</b><span>Get where you need to go</span></div></div>
+        <div class="perk" role="listitem"><svg aria-hidden="true"><use href="#i-fleet"/></svg><div><b>Fleet accounts</b><span>Ask about an account</span></div></div>
+        <div class="perk" role="listitem"><svg aria-hidden="true"><use href="#i-kid"/></svg><div><b>Kid-friendly lobby</b><span>Toys while you wait</span></div></div>
+      </div>
+    </section>
+
+    <!-- 02 SYMPTOM FINDER -->
+    <section class="sec" id="finder" aria-labelledby="h-finder">
+      <div class="sec-head reveal"><span class="sec-no">SEC 02</span><span class="sec-kicker">Signature tool</span><h2 id="h-finder">Symptom Finder</h2><p>Tell us what your vehicle is doing. Pick a symptom and the readout points you to the Auto Technologies service that covers it. A technician confirms everything in person before any work.</p></div>
+      <div class="finder">
+        <div class="symptoms reveal" role="group" aria-label="Common symptoms">
+          <button class="sym" type="button" data-k="brakes" aria-pressed="false"><svg aria-hidden="true"><use href="#i-brake"/></svg><span><span class="code">SYM-01</span>Squealing or grinding when braking</span></button>
+          <button class="sym" type="button" data-k="ac" aria-pressed="false"><svg aria-hidden="true"><use href="#i-snow"/></svg><span><span class="code">SYM-02</span>A/C blowing warm air</span></button>
+          <button class="sym" type="button" data-k="cel" aria-pressed="false"><svg aria-hidden="true"><use href="#i-engine"/></svg><span><span class="code">SYM-03</span>Check engine light is on</span></button>
+          <button class="sym" type="button" data-k="pull" aria-pressed="false"><svg aria-hidden="true"><use href="#i-tire"/></svg><span><span class="code">SYM-04</span>Car pulls to one side / uneven tire wear</span></button>
+          <button class="sym" type="button" data-k="clunk" aria-pressed="false"><svg aria-hidden="true"><use href="#i-shock"/></svg><span><span class="code">SYM-05</span>Shaking or clunking over bumps</span></button>
+          <button class="sym" type="button" data-k="insp" aria-pressed="false"><svg aria-hidden="true"><use href="#i-check"/></svg><span><span class="code">SYM-06</span>Due for Texas state inspection</span></button>
+          <button class="sym" type="button" data-k="batt" aria-pressed="false"><svg aria-hidden="true"><use href="#i-battery"/></svg><span><span class="code">SYM-07</span>Battery slow to crank</span></button>
+          <button class="sym" type="button" data-k="oil" aria-pressed="false"><svg aria-hidden="true"><use href="#i-oil"/></svg><span><span class="code">SYM-08</span>Overdue for an oil change</span></button>
+        </div>
+        <div class="readout reveal" id="readout" aria-live="polite">
+          <div class="readout-bar"><span>AT-SCAN // Readout</span><span class="leds" aria-hidden="true"><i></i><i></i></span></div>
+          <div class="screen" id="screen">
+            <div class="scanline" aria-hidden="true"></div>
+            <div id="screenText"><span class="ln k">&gt; AUTO TECHNOLOGIES DIAGNOSTIC READOUT</span><span class="ln k">&gt; Awaiting input…</span><span class="ln">&gt; Select a symptom to begin <span class="cursor" aria-hidden="true"></span></span></div>
+          </div>
+          <div class="readout-actions">
+            <a class="btn btn-blue" href="tel:+12815458000" tabindex="-1" id="roCall"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 281-545-8000</a>
+            <button class="btn btn-ghost" type="button" id="roReq" tabindex="-1">Request this service<svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 SERVICES -->
+    <section class="sec" id="services" aria-labelledby="h-svc">
+      <div class="sec-head reveal"><span class="sec-no">SEC 03</span><span class="sec-kicker">Service spec sheet</span><h2 id="h-svc">Services</h2><p>Full-service repair and maintenance from ASE certified technicians. Every job uses OEM or equivalent parts. Call for a quote.</p></div>
+      <div class="services">
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-01</span><svg aria-hidden="true"><use href="#i-snow"/></svg></div><h3>Air Conditioning</h3><p>A/C diagnosis, repair and recharge to keep the cabin cool through a Texas summer.</p><table><tr><td>Includes</td><td>A/C recharge</td></tr><tr><td>Quote</td><td>Call for a quote</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-02</span><svg aria-hidden="true"><use href="#i-tire"/></svg></div><h3>Tires &amp; Alignments</h3><p>Tire service and wheel alignments on a state-of-the-art alignment machine.</p><table><tr><td>Equipment</td><td>State-of-the-art alignment machine</td></tr><tr><td>Quote</td><td>Call for a quote</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-03</span><svg aria-hidden="true"><use href="#i-brake"/></svg></div><h3>Brake Repair</h3><p>Pads, rotors and fluid. Rotors are resurfaced when they're within factory spec, so you don't replace what doesn't need it.</p><table><tr><td>Rotors</td><td>Resurfaced when within factory spec</td></tr><tr><td>Brake fluid</td><td>Every 40–50k miles</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-04</span><svg aria-hidden="true"><use href="#i-scan"/></svg></div><h3>Engine Diagnostics</h3><p>Check engine light on? We find the cause and explain it before recommending a repair.</p><table><tr><td>Approach</td><td>Diagnose, then explain</td></tr><tr><td>Quote</td><td>Call for a quote</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-05</span><svg aria-hidden="true"><use href="#i-belt"/></svg></div><h3>Belts &amp; Hoses</h3><p>Inspection and replacement of worn belts and hoses before they leave you stranded.</p><table><tr><td>Parts</td><td>OEM or equivalent</td></tr><tr><td>Quote</td><td>Call for a quote</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-06</span><svg aria-hidden="true"><use href="#i-oil"/></svg></div><h3>Oil Service &amp; Maintenance</h3><p>Oil changes and routine maintenance, including synthetic oil.</p><table><tr><td>Oil types</td><td>Conventional &amp; synthetic</td></tr><tr><td>Quote</td><td>Call for a quote</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-07</span><svg aria-hidden="true"><use href="#i-steer"/></svg></div><h3>Steering &amp; Suspension</h3><p>Clunks, shakes and loose steering diagnosed and repaired for a smooth, controlled ride.</p><table><tr><td>Parts</td><td>OEM or equivalent</td></tr><tr><td>Quote</td><td>Call for a quote</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-08</span><svg aria-hidden="true"><use href="#i-check"/></svg></div><h3>State Inspection</h3><p>Texas state vehicle inspections right here in Richmond.</p><table><tr><td>Type</td><td>Texas state inspection</td></tr><tr><td>Schedule</td><td>Call ahead</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-09</span><svg aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Extended Warranty Repair</h3><p>Repairs covered under extended warranty plans. Call and we'll talk through your coverage.</p><table><tr><td>Coverage</td><td>Extended warranty work</td></tr><tr><td>Next step</td><td>Call the shop</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-10</span><svg aria-hidden="true"><use href="#i-cal"/></svg></div><h3>Factory Scheduled Maintenance</h3><p>Maintenance done to your manufacturer's schedule.</p><table><tr><td>Schedule</td><td>Per manufacturer</td></tr><tr><td>Parts</td><td>OEM or equivalent</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-11</span><svg aria-hidden="true"><use href="#i-gauge"/></svg></div><h3>Performance Upgrades</h3><p>Ask about performance upgrades for your vehicle.</p><table><tr><td>Consult</td><td>Talk with a tech</td></tr><tr><td>Quote</td><td>Call for a quote</td></tr></table></article>
+        <article class="spec reveal"><div class="spec-top"><span class="id">SVC-12</span><svg aria-hidden="true"><use href="#i-battery"/></svg></div><h3>Battery Replacement</h3><p>Slow starts or a dead battery? We test it and replace it if needed.</p><table><tr><td>Service</td><td>Test &amp; replace</td></tr><tr><td>Quote</td><td>Call for a quote</td></tr></table></article>
+      </div>
+    </section>
+
+    <!-- 04 MAKES -->
+    <section class="sec" id="makes" aria-labelledby="h-makes" style="padding-left:0;padding-right:0">
+      <div class="sec-head reveal" style="padding:0 clamp(20px,5vw,80px)"><span class="sec-no">SEC 04</span><span class="sec-kicker">Vehicle coverage</span><h2 id="h-makes">Makes Serviced</h2><p>Domestic, Japanese and European. Here are some of the brands we work on, and more.</p></div>
+      <div class="ticker" aria-label="Makes serviced: BMW, Mercedes-Benz, Toyota, Honda, Ford, Porsche, Subaru and more">
+        <div class="track">
+          <span>BMW</span><span>Mercedes-Benz</span><span>Toyota</span><span>Honda</span><span>Ford</span><span>Porsche</span><span>Subaru</span><span class="more">And more</span>
+          <span aria-hidden="true">BMW</span><span aria-hidden="true">Mercedes-Benz</span><span aria-hidden="true">Toyota</span><span aria-hidden="true">Honda</span><span aria-hidden="true">Ford</span><span aria-hidden="true">Porsche</span><span aria-hidden="true">Subaru</span><span class="more" aria-hidden="true">And more</span>
+        </div>
+      </div>
+      <div class="makes-note" style="padding:0 clamp(20px,5vw,80px)"><span><b>Don't see your make?</b> Call 281-545-8000 and ask.</span></div>
+    </section>
+
+    <!-- 05 PROCESS -->
+    <section class="sec" id="process" aria-labelledby="h-proc">
+      <div class="sec-head reveal"><span class="sec-no">SEC 05</span><span class="sec-kicker">Work order flow</span><h2 id="h-proc">How It Works</h2><p>A straightforward process with no surprises. We only do the work that's necessary.</p></div>
+      <ol class="steps reveal" style="list-style:none;margin:0;padding:0">
+        <li class="step"><div class="sn">STEP 01</div><svg aria-hidden="true"><use href="#i-phone"/></svg><h3>Call or request</h3><p>Call 281-545-8000 or send a request through the form below.</p></li>
+        <li class="step"><div class="sn">STEP 02</div><svg aria-hidden="true"><use href="#i-scan"/></svg><h3>Diagnose &amp; explain</h3><p>An ASE certified technician inspects your vehicle and explains what they find in plain language.</p></li>
+        <li class="step"><div class="sn">STEP 03</div><svg aria-hidden="true"><use href="#i-thumb"/></svg><h3>Approve only what's necessary</h3><p>You decide. We only do necessary work, using OEM or equivalent parts.</p></li>
+        <li class="step"><div class="sn">STEP 04</div><svg aria-hidden="true"><use href="#i-key"/></svg><h3>Drive away</h3><p>Same-day service on most repairs, so you're back on the road quickly.</p></li>
+      </ol>
+    </section>
+
+    <!-- 06 STORY -->
+    <section class="sec" id="story" aria-labelledby="h-story">
+      <div class="sec-head reveal"><span class="sec-no">SEC 06</span><span class="sec-kicker">Shop file</span><h2 id="h-story">Our Story</h2></div>
+      <div class="story">
+        <div class="story-copy reveal">
+          <p class="big">Opened February 1, 2005 and still run by family: <span>Jay Farris</span> and his son <span>Jason</span>.</p>
+          <p>Jay brings over 35 years in the automotive industry to every repair order. Together with Jason, he built Auto Technologies around a simple idea: expert technicians, competitive prices, and honest advice about what your vehicle really needs.</p>
+          <p>We employ only ASE certified technicians, use OEM or equivalent parts, and only do necessary work. Add same-day service on most repairs, a local shuttle and a lobby with toys for the kids, and you get a shop that's easy to come back to.</p>
+          <span class="stamp">Family owned · Since 2005</span>
+        </div>
+        <div class="dossier reveal">
+          <div class="dossier-h"><span>Shop profile</span><span>File 06</span></div>
+          <dl>
+            <div class="r"><dt>Opened</dt><dd>February 1, 2005</dd></div>
+            <div class="r"><dt>Owner</dt><dd>Jay Farris, over 35 years in the automotive industry</dd></div>
+            <div class="r"><dt>Also runs shop</dt><dd>Jason Farris</dd></div>
+            <div class="r"><dt>Technicians</dt><dd>ASE certified only · Master ASE certified</dd></div>
+            <div class="r"><dt>Parts</dt><dd>OEM or equivalent</dd></div>
+            <div class="r"><dt>Policy</dt><dd>Only necessary work</dd></div>
+            <div class="r"><dt>Discounts</dt><dd>Military &amp; senior</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 AREA -->
+    <section class="sec" id="area" aria-labelledby="h-area">
+      <div class="sec-head reveal"><span class="sec-no">SEC 07</span><span class="sec-kicker">Coverage</span><h2 id="h-area">Service Area</h2><p>Serving Richmond, Sugar Land, Rosenberg and nearby areas from our shop on Crabb River Road.</p></div>
+      <div class="area">
+        <ul class="towns reveal">
+          <li class="base">Richmond <small>Shop location</small></li>
+          <li>Sugar Land <small>Served</small></li>
+          <li>Rosenberg <small>Served</small></li>
+          <li>Nearby areas <small>Call to ask</small></li>
+        </ul>
+        <div class="radar reveal" aria-hidden="true">
+          <svg viewBox="0 0 400 400">
+            <defs><radialGradient id="rg"><stop offset="0" stop-color="#2f6bff" stop-opacity=".18"/><stop offset="1" stop-color="#2f6bff" stop-opacity="0"/></radialGradient>
+            <linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f6bff" stop-opacity="0"/><stop offset="1" stop-color="#2f6bff" stop-opacity=".45"/></linearGradient></defs>
+            <circle cx="200" cy="200" r="190" fill="url(#rg)"/>
+            <g fill="none" stroke="#c9d1dc" stroke-opacity=".14"><circle cx="200" cy="200" r="190"/><circle cx="200" cy="200" r="130"/><circle cx="200" cy="200" r="70"/><path d="M10 200h380M200 10v380"/></g>
+            <g class="sweep"><path d="M200 200 L390 200 A190 190 0 0 0 334 66 Z" fill="url(#sw)"/></g>
+            <circle cx="200" cy="200" r="8" fill="#2f6bff"/><circle cx="200" cy="200" r="16" fill="none" stroke="#2f6bff" stroke-opacity=".6"/>
+            <text x="214" y="226" fill="#eef2f7" font-family="Chakra Petch, sans-serif" font-size="15" font-weight="600">RICHMOND</text>
+            <circle cx="292" cy="112" r="5" fill="#c9d1dc"/><text x="302" y="106" fill="#c9d1dc" font-family="Chakra Petch, sans-serif" font-size="13">SUGAR LAND</text>
+            <circle cx="122" cy="252" r="5" fill="#c9d1dc"/><text x="40" y="278" fill="#c9d1dc" font-family="Chakra Petch, sans-serif" font-size="13">ROSENBERG</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 CONTACT -->
+    <section class="sec" id="contact" aria-labelledby="h-contact">
+      <div class="sec-head reveal"><span class="sec-no">SEC 08</span><span class="sec-kicker">Open a repair order</span><h2 id="h-contact">Contact &amp; Request</h2><p>Call for the fastest answer, or send a service request and we'll get back to you.</p></div>
+      <div class="contact">
+        <form class="form reveal" id="reqForm" novalidate>
+          <div class="form-h"><span>Service request</span><span>Form RO-08</span></div>
+          <div class="form-body">
+            <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+            <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+            <div><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+            <div><label for="f-veh">Vehicle (year / make / model)</label><input id="f-veh" name="vehicle"></div>
+            <div class="full"><label for="f-svc">Service needed</label>
+              <select id="f-svc" name="service">
+                <option value="">Select a service…</option>
+                <option>Air Conditioning</option>
+                <option>Tires &amp; Alignments</option>
+                <option>Brake Repair</option>
+                <option>Engine Diagnostics</option>
+                <option>Belts &amp; Hoses</option>
+                <option>Oil Service &amp; Maintenance</option>
+                <option>Steering &amp; Suspension</option>
+                <option>State Inspection</option>
+                <option>Extended Warranty Repair</option>
+                <option>Factory Scheduled Maintenance</option>
+                <option>Performance Upgrades</option>
+                <option>Battery Replacement</option>
+                <option>Fleet Account</option>
+                <option>Not sure / Other</option>
+              </select>
+            </div>
+            <div class="full"><label for="f-msg">What's going on?</label><textarea id="f-msg" name="message" placeholder="Describe the noise, light or issue…"></textarea></div>
+            <div class="form-msg" id="formMsg" role="status">This is a concept preview, so the form isn't connected yet. Please call <a href="tel:+12815458000">281-545-8000</a>.</div>
+            <div class="full"><button class="btn btn-blue" type="submit" style="width:100%">Submit request<svg aria-hidden="true"><use href="#i-arrow"/></svg></button></div>
+          </div>
+        </form>
+        <div class="info reveal">
+          <div class="info-card">
+            <div class="r"><span>Phone</span><div><a href="tel:+12815458000">281-545-8000</a></div></div>
+            <div class="r"><span>Email</span><div><a href="mailto:autotech1608@gmail.com">autotech1608@gmail.com</a></div></div>
+            <div class="r"><span>Address</span><div>1608 Crabb River Rd<br>Richmond, TX 77469</div></div>
+            <div class="r"><span>Hours</span><div>Mon–Fri 7:00am–6:00pm<br>Sat–Sun closed</div></div>
+            <div class="r"><span>Social</span><div><a href="https://facebook.com/AutoTechnologiesLLC" target="_blank" rel="noopener">facebook.com/AutoTechnologiesLLC</a></div></div>
+          </div>
+          <div class="map"><iframe title="Map to Auto Technologies, 1608 Crabb River Rd, Richmond, TX" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=1608%20Crabb%20River%20Rd%2C%20Richmond%2C%20TX%2077469&amp;output=embed"></iframe></div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="foot-grid">
+        <div>
+          <a class="logo" href="#overview" aria-label="Auto Technologies home"><span class="logo-mark" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24"><path fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round" d="M4 19L10.5 5h3L20 19M7.2 13h9.6"/><circle cx="12" cy="17.5" r="1.4" fill="#fff"/></svg></span><span class="logo-text"><b>Auto Tech</b><span>Technologies</span></span></a>
+          <p style="margin-top:16px;max-width:340px">Expert Technicians, Competitive Prices. Family-owned auto repair in Richmond, TX since 2005.</p>
+        </div>
+        <div><h4>Visit</h4><ul><li>1608 Crabb River Rd</li><li>Richmond, TX 77469</li><li>Mon–Fri 7:00am–6:00pm</li><li>Sat–Sun closed</li></ul></div>
+        <div><h4>Contact</h4><ul><li><a href="tel:+12815458000">281-545-8000</a></li><li><a href="mailto:autotech1608@gmail.com">autotech1608@gmail.com</a></li><li><a href="https://facebook.com/AutoTechnologiesLLC" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span>© <span id="yr">2026</span> Auto Technologies · Richmond, TX</span><span>Concept redesign by Phanny Sangeetham. Not the official website.</span></div>
+    </footer>
+  </main>
+</div>
+
+<a class="btn btn-blue mcall" href="tel:+12815458000" aria-label="Call Auto Technologies at 281-545-8000"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call 281-545-8000</a>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  /* reveal */
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || reduce) { els.forEach(function(e){e.classList.add('in');}); }
+  else {
+    var io = new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target);} }); },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    els.forEach(function(e){ io.observe(e); });
+  }
+
+  /* mobile menu */
+  var ro = document.getElementById('ro'), tg = document.getElementById('roToggle');
+  tg.addEventListener('click', function(){
+    var o = ro.classList.toggle('open');
+    tg.setAttribute('aria-expanded', o); tg.setAttribute('aria-label', o ? 'Close menu' : 'Open menu');
+  });
+  ro.querySelectorAll('.ro-nav a').forEach(function(a){ a.addEventListener('click', function(){ ro.classList.remove('open'); tg.setAttribute('aria-expanded','false'); tg.setAttribute('aria-label','Open menu'); }); });
+
+  /* active nav */
+  var links = {}; document.querySelectorAll('.ro-nav a').forEach(function(a){ links[a.getAttribute('href').slice(1)] = a; });
+  if ('IntersectionObserver' in window) {
+    var so = new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ Object.keys(links).forEach(function(k){ links[k].classList.toggle('active', k===x.target.id); }); } }); },{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(links).forEach(function(k){ var s=document.getElementById(k); if(s) so.observe(s); });
+  }
+
+  /* open / closed in America/Chicago */
+  function status(){
+    var st = document.getElementById('status'), t = document.getElementById('statusText'), sub = document.getElementById('statusSub');
+    try {
+      var parts = new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+      var p = {}; parts.forEach(function(x){ p[x.type]=x.value; });
+      var day = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday);
+      var mins = (parseInt(p.hour,10)%24)*60 + parseInt(p.minute,10);
+      var weekday = day>=1 && day<=5, open = weekday && mins>=420 && mins<1080;
+      st.className = 'status ' + (open ? 'open' : 'closed');
+      if (open) { t.textContent = 'Open now'; sub.textContent = mins>=1020 ? 'Closing soon · until 6:00pm' : 'Until 6:00pm today'; }
+      else {
+        t.textContent = 'Closed now';
+        if (weekday && mins<420) sub.textContent = 'Opens today at 7:00am';
+        else if (day>=1 && day<=4) sub.textContent = 'Opens tomorrow at 7:00am';
+        else sub.textContent = 'Opens Monday at 7:00am';
+      }
+    } catch(e) {}
+  }
+  status(); setInterval(status, 60000);
+
+  /* Symptom Finder */
+  var DATA = {
+    brakes:{code:'SYM-01',svc:'Brake Repair',sys:'Braking system',note:'Squealing or grinding usually points to worn pads or rotors. We resurface rotors when they are still within factory spec.'},
+    ac:{code:'SYM-02',svc:'Air Conditioning',sys:'Climate / A/C',note:'Warm air can mean low refrigerant or a failing component. We diagnose the system and recharge or repair as needed.'},
+    cel:{code:'SYM-03',svc:'Engine Diagnostics',sys:'Engine management',note:'The light means the computer logged a fault. We read the codes, find the real cause and explain it before any repair.'},
+    pull:{code:'SYM-04',svc:'Tires & Alignments',sys:'Wheels / alignment',note:'Pulling and uneven wear often mean the alignment is off. We check it on our state-of-the-art alignment machine.'},
+    clunk:{code:'SYM-05',svc:'Steering & Suspension',sys:'Chassis',note:'Clunks and shakes over bumps can come from worn suspension or steering parts. We inspect and replace only what is needed.'},
+    insp:{code:'SYM-06',svc:'State Inspection',sys:'Compliance',note:'Bring your vehicle in for its Texas state inspection. Call ahead to plan your visit.'},
+    batt:{code:'SYM-07',svc:'Battery Replacement',sys:'Starting / charging',note:'A slow crank is a common sign of a weak battery. We test it and replace it if it is failing.'},
+    oil:{code:'SYM-08',svc:'Oil Service & Maintenance',sys:'Lubrication',note:'Fresh oil protects your engine. We offer oil service and maintenance, including synthetic oil.'}
+  };
+  var readout = document.getElementById('readout'), out = document.getElementById('screenText');
+  var callBtn = document.getElementById('roCall'), reqBtn = document.getElementById('roReq');
+  var current = null, timer = null;
+
+  function lines(d){
+    return [
+      {c:'ln k', t:'> AT-SCAN  ' + d.code + '  //  ' + d.sys.toUpperCase()},
+      {c:'ln k', t:'> Matching symptom to service…'},
+      {c:'ln okc', t:'> MATCH FOUND'},
+      {c:'svc', t:d.svc},
+      {c:'ln', t:d.note},
+      {c:'ln warn', t:'> Final diagnosis confirmed in person by an ASE certified tech.'}
+    ];
+  }
+  function render(d){
+    clearTimeout(timer);
+    out.innerHTML = '';
+    readout.classList.remove('done','scanning'); void readout.offsetWidth; readout.classList.add('scanning');
+    callBtn.tabIndex = -1; reqBtn.tabIndex = -1;
+    var L = lines(d), li = 0, ci = 0, el = null;
+    var cur = document.createElement('span'); cur.className='cursor'; cur.setAttribute('aria-hidden','true');
+    function finish(){
+      readout.classList.remove('scanning'); readout.classList.add('done');
+      callBtn.tabIndex = 0; reqBtn.tabIndex = 0;
+    }
+    if (reduce) {
+      L.forEach(function(l){ var s=document.createElement('span'); s.className=l.c; s.textContent=l.t; out.appendChild(s); });
+      finish(); return;
+    }
+    function step(){
+      if (li >= L.length) { out.appendChild(cur); finish(); return; }
+      if (!el) { el = document.createElement('span'); el.className = L[li].c; out.appendChild(el); el.appendChild(cur); }
+      var t = L[li].t, n = L[li].c==='ln' ? 3 : 2;
+      ci = Math.min(t.length, ci + n);
+      el.textContent = t.slice(0, ci); el.appendChild(cur);
+      if (ci >= t.length) { li++; ci = 0; el = null; timer = setTimeout(step, 140); }
+      else timer = setTimeout(step, 11);
+    }
+    step();
+  }
+  document.querySelectorAll('.sym').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('.sym').forEach(function(x){ x.setAttribute('aria-pressed', x===b ? 'true':'false'); });
+      current = DATA[b.dataset.k];
+      render(current);
+      if (window.innerWidth <= 1180) readout.scrollIntoView({behavior: reduce?'auto':'smooth', block:'nearest'});
+    });
+  });
+  var sel = document.getElementById('f-svc');
+  reqBtn.addEventListener('click', function(){
+    if (!current) return;
+    sel.value = current.svc;
+    var msg = document.getElementById('f-msg');
+    if (!msg.value) msg.value = 'Symptom: ' + document.querySelector('.sym[aria-pressed="true"] .code').parentNode.textContent.replace(/^SYM-\d+/, '').trim();
+    document.getElementById('contact').scrollIntoView({behavior: reduce?'auto':'smooth'});
+    sel.classList.remove('flash'); void sel.offsetWidth; sel.classList.add('flash');
+    setTimeout(function(){ document.getElementById('f-name').focus({preventScroll:true}); }, reduce ? 0 : 700);
+  });
+
+  /* form */
+  document.getElementById('reqForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var m = document.getElementById('formMsg'); m.classList.add('show');
+  });
+})();
+</script>
+</body>
+</html>

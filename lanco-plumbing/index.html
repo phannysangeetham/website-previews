@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lanco Plumbing, Inc. | Your Trusted Neighborhood Plumber in Dickinson, TX · Since 1973</title>
+<meta name="description" content="Lanco Plumbing, Inc. is a family-owned, licensed and insured plumber in Dickinson, TX, established in 1973. Water & drains, gas, water heaters, remodels and repipes. Call (281) 337-3703.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#071a1e; --bg2:#0c262c; --bg3:#12343b;
+  --aqua:#3fc1b0; --foam:#7fe3d4; --brass:#e0b04f; --brass-d:#b98a2e;
+  --text:#e8f1ef; --muted:#a9c3bf; --line:rgba(127,227,212,.16);
+  --r:18px; --r-sm:12px;
+  --shadow:0 18px 50px -20px rgba(0,0,0,.65), 0 2px 0 rgba(127,227,212,.05) inset;
+  --pipe-x:88px; --pipe-w:22px;
+  --sans:"Lexend", "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  --serif:"Instrument Serif", "Iowan Old Style", Georgia, "Times New Roman", serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.6;font-size:17px;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--sans);font-weight:600;line-height:1.12;margin:0 0 .5em;letter-spacing:-.02em}
+p{margin:0 0 1em}
+.serif{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px;border-radius:6px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip{position:absolute;left:-999px;top:0;background:var(--brass);color:#1b1405;padding:10px 16px;z-index:200;font-weight:600}
+.skip:focus{left:12px;top:12px}
+
+/* concept banner */
+.concept{background:#e0b04f;color:#1d1505;text-align:center;font-size:13.5px;font-weight:500;padding:8px 16px;line-height:1.4;position:relative;z-index:60}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(7,26,30,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hwrap{max-width:1240px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-name{font-weight:700;font-size:19px;letter-spacing:-.01em;line-height:1}
+.brand-name small{display:block;font-weight:400;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--foam);margin-top:5px}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{text-decoration:none;font-size:14.5px;color:var(--muted);font-weight:400;transition:color .2s}
+.nav a:hover{color:var(--foam)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--sans);font-weight:600;font-size:15.5px;text-decoration:none;border-radius:999px;padding:13px 22px;border:0;cursor:pointer;transition:transform .2s, box-shadow .2s, background .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px}
+.btn-brass{background:linear-gradient(180deg,#ebc066,#e0b04f 55%,#c99a3b);color:#1c1405;box-shadow:0 10px 26px -10px rgba(224,176,79,.7), inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-brass:hover{transform:translateY(-2px);box-shadow:0 16px 34px -12px rgba(224,176,79,.85), inset 0 1px 0 rgba(255,255,255,.35)}
+.btn-ghost{background:rgba(63,193,176,.08);color:var(--foam);border:1px solid rgba(127,227,212,.35)}
+.btn-ghost:hover{background:rgba(63,193,176,.16);transform:translateY(-2px)}
+.hcall{margin-left:8px}
+
+/* PIPELINE */
+.pipeline{position:relative;max-width:1320px;margin:0 auto}
+.pipe{position:absolute;left:calc(var(--pipe-x) - var(--pipe-w)/2);top:0;bottom:0;width:var(--pipe-w);border-radius:999px;
+  background:linear-gradient(90deg,#0a2025,#1b4750 30%,#245a64 45%,#163c43 70%,#08191d);
+  box-shadow:inset 0 0 0 1px rgba(127,227,212,.12), 0 0 0 5px rgba(7,26,30,.9), 0 0 0 6px rgba(127,227,212,.08);z-index:1;overflow:hidden}
+.pipe-fill{position:absolute;left:3px;right:3px;top:0;height:0;border-radius:999px;
+  background:linear-gradient(180deg,#7fe3d4,#3fc1b0 25%,#2aa99a 50%,#7fe3d4 75%,#3fc1b0);background-size:100% 240px;
+  animation:flow 2.4s linear infinite;box-shadow:0 0 18px rgba(63,193,176,.6)}
+.pipe-fill::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:16px;border-radius:50%;background:radial-gradient(ellipse at center,#c8fff6 0%,rgba(127,227,212,.0) 70%)}
+.pipe-fill::before{content:"";position:absolute;top:0;bottom:0;left:22%;width:20%;background:rgba(255,255,255,.35);border-radius:999px;filter:blur(1px)}
+@keyframes flow{to{background-position:0 240px}}
+.pipe-collar{position:absolute;left:calc(var(--pipe-x) - 17px);width:34px;height:12px;border-radius:4px;background:linear-gradient(90deg,#2b5f68,#5d8f93 45%,#2b5f68);z-index:2;box-shadow:0 2px 6px rgba(0,0,0,.5)}
+
+.station{position:relative;scroll-margin-top:40px;padding:96px 28px 96px calc(var(--pipe-x) + 78px);}
+.node{position:absolute;left:calc(var(--pipe-x) - 32px);top:98px;width:64px;height:64px;z-index:3;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#1d4a52,#0c262c 70%);border:2px solid rgba(127,227,212,.3);display:grid;place-items:center;
+  box-shadow:0 0 0 8px var(--bg), 0 10px 30px -8px rgba(0,0,0,.8);transition:border-color .5s, box-shadow .5s}
+.node svg{width:36px;height:36px;color:var(--muted);transition:color .5s}
+.node.wet{border-color:var(--aqua);box-shadow:0 0 0 8px var(--bg), 0 0 28px rgba(63,193,176,.55)}
+.node.wet svg{color:var(--foam)}
+.node::after{content:"";position:absolute;left:100%;top:50%;width:46px;height:8px;margin-top:-4px;background:linear-gradient(180deg,#1b4750,#245a64 40%,#0f2d33);border-radius:0 4px 4px 0;z-index:-1}
+.node.wet::after{background:linear-gradient(180deg,#7fe3d4,#3fc1b0)}
+
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--foam);font-weight:500;margin-bottom:18px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--aqua);border-radius:2px}
+.h2{font-size:clamp(34px,4.4vw,56px);max-width:16ch}
+.lede{font-size:19px;color:var(--muted);max-width:60ch}
+
+/* HERO */
+.hero{padding-top:90px;padding-bottom:120px;min-height:calc(100vh - 110px);display:flex;flex-direction:column;justify-content:center}
+.hero .node{top:96px}
+.hero-bg{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.hero-bg::before{content:"";position:absolute;right:-10%;top:-20%;width:70%;height:120%;background:radial-gradient(closest-side,rgba(63,193,176,.18),transparent 70%)}
+.hero-bg::after{content:"";position:absolute;right:6%;bottom:-30%;width:40%;height:70%;background:radial-gradient(closest-side,rgba(224,176,79,.08),transparent 70%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .85fr;gap:56px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:8px 15px;border-radius:999px;font-size:13.5px;border:1px solid var(--line);background:rgba(18,52,59,.6);color:var(--text);font-weight:400}
+.chip .dot{width:9px;height:9px;border-radius:50%;background:#6b8582;flex:none}
+.chip.open .dot{background:#46e0a6;box-shadow:0 0 0 4px rgba(70,224,166,.18);animation:pulse 2s infinite}
+.chip.appt .dot{background:var(--brass);box-shadow:0 0 0 4px rgba(224,176,79,.18)}
+.chip.closed .dot{background:#e07a5f}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(70,224,166,0)}}
+.license{border-color:rgba(224,176,79,.5);background:rgba(224,176,79,.08);color:#f3d798}
+.license svg{width:16px;height:16px;color:var(--brass)}
+.hero h1{font-size:clamp(42px,6vw,82px);font-weight:600;letter-spacing:-.035em;margin-bottom:22px}
+.hero h1 .serif{color:var(--foam);font-size:1.08em}
+.hero .tag{font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);font-weight:500;margin-bottom:16px}
+.hero p.lede{margin-bottom:34px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero-card{background:linear-gradient(160deg,rgba(18,52,59,.9),rgba(12,38,44,.9));border:1px solid var(--line);border-radius:26px;padding:34px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero-card .big{font-family:var(--serif);font-style:italic;font-size:118px;line-height:.9;color:var(--foam);margin:6px 0 6px;letter-spacing:-.01em}
+.hero-card .k{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.hero-card ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.hero-card li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px}
+.hero-card li svg{width:20px;height:20px;color:var(--aqua);flex:none;margin-top:3px}
+.hero-card .gauge-art{position:absolute;right:-30px;top:-30px;width:170px;opacity:.16}
+.hashtag{margin-top:22px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:var(--foam);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+
+/* STORY timeline */
+.story-intro{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:56px}
+.timeline{display:grid;gap:26px;position:relative}
+.tl{position:relative;display:grid;grid-template-columns:200px 1fr;gap:34px;align-items:center;background:linear-gradient(120deg,rgba(18,52,59,.75),rgba(12,38,44,.4));border:1px solid var(--line);border-radius:var(--r);padding:30px 34px;box-shadow:var(--shadow)}
+.tl::before{content:"";position:absolute;right:100%;top:50%;width:78px;height:6px;margin-top:-3px;background:linear-gradient(180deg,#1b4750,#0f2d33);}
+.tl .yr{font-family:var(--serif);font-style:italic;font-size:76px;line-height:.9;color:var(--foam)}
+.tl .yr.sm{font-size:56px}
+.tl h3{font-size:24px;margin-bottom:8px}
+.tl p{color:var(--muted);margin:0}
+.tl .tee{position:absolute;left:-93px;top:50%;width:30px;height:30px;margin-top:-15px;color:var(--aqua);background:var(--bg);border-radius:50%;padding:3px;z-index:4}
+.truck{display:flex;gap:16px;align-items:center}
+.truck svg{width:74px;flex:none;color:var(--brass)}
+
+/* SERVICES lines */
+.lines{display:grid;gap:28px;margin-top:56px}
+.line{position:relative;display:grid;grid-template-columns:300px 1fr;gap:0;background:var(--bg2);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transition:transform .35s, border-color .35s}
+.line:hover{transform:translateX(6px);border-color:rgba(127,227,212,.38)}
+.line-head{padding:32px;background:linear-gradient(160deg,var(--bg3),#0e2c32);position:relative;border-right:1px solid var(--line)}
+.line-head .num{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--brass);display:block;margin-bottom:14px}
+.line-head h3{font-size:27px;margin-bottom:10px}
+.line-head p{color:var(--muted);font-size:15px;margin:0}
+.line-icon{width:54px;height:54px;border-radius:14px;background:rgba(63,193,176,.12);border:1px solid rgba(127,227,212,.25);display:grid;place-items:center;margin-bottom:18px}
+.line-icon svg{width:30px;height:30px;color:var(--foam)}
+.line-body{padding:28px 32px;display:flex;flex-wrap:wrap;align-content:center;gap:10px}
+.svc{display:inline-flex;align-items:center;gap:10px;font-size:15px;padding:10px 16px;border-radius:12px;background:rgba(7,26,30,.65);border:1px solid rgba(127,227,212,.12);transition:border-color .25s, background .25s}
+.svc::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--aqua);box-shadow:0 0 8px var(--aqua)}
+.svc:hover{border-color:rgba(127,227,212,.45);background:rgba(18,52,59,.9)}
+.flow-bar{position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--foam),var(--aqua));transform:scaleY(0);transform-origin:top;transition:transform 1s .2s}
+.line.in .flow-bar{transform:scaleY(1)}
+.both{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:22px 28px;border-radius:var(--r);border:1px dashed rgba(224,176,79,.45);background:rgba(224,176,79,.05)}
+.both strong{font-weight:600;color:#f3d798}
+.both span{color:var(--muted)}
+
+/* HOW */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:52px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;top:44px;left:6%;right:6%;height:4px;border-radius:4px;background:repeating-linear-gradient(90deg,var(--aqua) 0 14px,transparent 14px 24px);opacity:.35}
+.step{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px 26px;box-shadow:var(--shadow)}
+.step .badge{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#2a6b72,#12343b);border:2px solid var(--aqua);margin-bottom:20px;position:relative;z-index:1}
+.step .badge svg{width:26px;height:26px;color:var(--foam)}
+.step .n{position:absolute;top:22px;right:22px;font-family:var(--serif);font-style:italic;font-size:42px;color:rgba(127,227,212,.25);line-height:1}
+.step h3{font-size:19px;margin-bottom:8px}
+.step p{color:var(--muted);font-size:15px;margin:0}
+.rates{margin-top:30px;display:flex;gap:16px;align-items:center;padding:20px 26px;border-radius:var(--r);background:linear-gradient(90deg,rgba(63,193,176,.12),rgba(63,193,176,.02));border:1px solid var(--line)}
+.rates svg{width:30px;height:30px;color:var(--brass);flex:none}
+.rates p{margin:0}
+
+/* TOWN CHECKER */
+.checker{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;margin-top:48px;align-items:stretch}
+.check-panel{background:linear-gradient(160deg,var(--bg3),var(--bg2));border:1px solid rgba(127,227,212,.22);border-radius:26px;padding:36px;box-shadow:var(--shadow)}
+.check-panel label{display:block;font-weight:500;font-size:15px;margin-bottom:10px}
+.combo{position:relative}
+.combo input{width:100%;font-family:var(--sans);font-size:19px;color:var(--text);background:rgba(7,26,30,.85);border:1.5px solid rgba(127,227,212,.3);border-radius:14px;padding:17px 132px 17px 52px;transition:border-color .2s, box-shadow .2s}
+.combo input::placeholder{color:#7a9894}
+.combo input:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(63,193,176,.2)}
+.combo .pin{position:absolute;left:17px;top:50%;transform:translateY(-50%);width:22px;height:22px;color:var(--aqua);pointer-events:none}
+.combo .go{position:absolute;right:7px;top:7px;bottom:7px;padding:0 18px;font-size:14.5px}
+.listbox{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#0e2c32;border:1px solid rgba(127,227,212,.3);border-radius:14px;list-style:none;margin:0;padding:6px;z-index:20;max-height:260px;overflow:auto;box-shadow:0 24px 50px -10px rgba(0,0,0,.8)}
+.listbox[hidden]{display:none}
+.listbox li{padding:11px 14px;border-radius:10px;cursor:pointer;font-size:16px;display:flex;justify-content:space-between}
+.listbox li mark{background:none;color:var(--foam);font-weight:600}
+.listbox li[aria-selected="true"],.listbox li:hover{background:rgba(63,193,176,.16)}
+.listbox li small{color:var(--muted);font-size:12.5px}
+.result{margin-top:22px;min-height:62px;font-size:18px;padding:16px 20px;border-radius:14px;border:1px solid transparent;display:flex;gap:14px;align-items:center}
+.result:empty{display:none}
+.result.yes{background:rgba(63,193,176,.12);border-color:rgba(63,193,176,.45)}
+.result.no{background:rgba(224,176,79,.08);border-color:rgba(224,176,79,.4)}
+.result a{color:var(--brass);font-weight:600;white-space:nowrap}
+.result svg{width:28px;height:28px;flex:none}
+.towns{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.town{font-family:var(--sans);font-size:13.5px;padding:7px 13px;border-radius:999px;background:rgba(7,26,30,.6);border:1px solid rgba(127,227,212,.16);color:var(--muted);cursor:pointer;transition:all .3s}
+.town:hover{border-color:rgba(127,227,212,.5);color:var(--text)}
+.town.lit{background:rgba(63,193,176,.22);border-color:var(--aqua);color:#effffc;box-shadow:0 0 16px rgba(63,193,176,.45)}
+.town.match{background:var(--aqua);color:#04201c;font-weight:600;border-color:var(--foam)}
+.gauge-wrap{background:radial-gradient(circle at 50% 30%,rgba(63,193,176,.12),transparent 60%),var(--bg2);border:1px solid var(--line);border-radius:26px;padding:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.gauge{width:220px;max-width:100%;height:auto;overflow:visible}
+.gauge .water{transition:transform 1.4s cubic-bezier(.3,.8,.3,1)}
+.gauge .wave{animation:wave 3s linear infinite}
+@keyframes wave{to{transform:translateX(-120px)}}
+.drop{transform-box:fill-box;transform-origin:center;opacity:0}
+.drop.fall{animation:fall .9s cubic-bezier(.5,0,.9,.6) forwards}
+@keyframes fall{0%{opacity:0;transform:translateY(-40px) scale(.6)}15%{opacity:1}90%{opacity:1}100%{opacity:0;transform:translateY(150px) scale(1)}}
+.gauge-label{text-align:center}
+.gauge-label .pct{font-family:var(--serif);font-style:italic;font-size:46px;line-height:1;color:var(--foam)}
+.gauge-label small{display:block;color:var(--muted);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:6px}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;margin-top:48px}
+.form{background:var(--bg2);border:1px solid var(--line);border-radius:26px;padding:34px;box-shadow:var(--shadow)}
+.form h3{font-size:24px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:14px;font-weight:500;margin-bottom:7px;color:#d4e6e3}
+.field input,.field select,.field textarea{width:100%;font-family:var(--sans);font-size:16px;color:var(--text);background:rgba(7,26,30,.8);border:1.5px solid rgba(127,227,212,.2);border-radius:12px;padding:13px 14px;transition:border-color .2s, box-shadow .2s}
+.field select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--foam) 50%),linear-gradient(135deg,var(--foam) 50%,transparent 50%);background-position:calc(100% - 20px) 50%, calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+.field select option{background:#0c262c}
+.field textarea{resize:vertical;min-height:110px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(63,193,176,.18)}
+.counter{display:flex;justify-content:space-between;align-items:center;margin-top:7px;font-size:13px;color:var(--muted)}
+.counter .bar{flex:1;height:4px;border-radius:4px;background:rgba(127,227,212,.12);margin-right:12px;overflow:hidden}
+.counter .bar i{display:block;height:100%;width:0;background:var(--aqua);transition:width .15s, background .2s}
+.counter.warn .bar i{background:var(--brass)}
+.counter.warn b{color:var(--brass)}
+.counter b{font-weight:500}
+.form-msg{margin-top:16px;padding:14px 16px;border-radius:12px;background:rgba(224,176,79,.1);border:1px solid rgba(224,176,79,.45);color:#f6dfa9;font-size:15px}
+.form-msg[hidden]{display:none}
+.form-msg a{color:var(--brass);font-weight:600}
+.info{display:grid;gap:18px;align-content:start}
+.info-card{background:linear-gradient(160deg,var(--bg3),var(--bg2));border:1px solid var(--line);border-radius:22px;padding:26px 28px;box-shadow:var(--shadow)}
+.info-row{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.info-row:last-child{border-bottom:0}
+.info-row svg{width:22px;height:22px;color:var(--aqua);flex:none;margin-top:2px}
+.info-row strong{display:block;font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.info-row a{text-decoration:none}
+.info-row .ph{font-size:22px;font-weight:600;color:var(--brass)}
+.hours-t{width:100%;border-collapse:collapse;font-size:15px}
+.hours-t td{padding:3px 0;white-space:nowrap}
+.hours-t td:first-child{padding-right:12px}
+.hours-t td:last-child{text-align:right;color:var(--muted)}
+.hours-t tr.today td{color:var(--foam);font-weight:500}
+.map{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);height:290px;background:repeating-linear-gradient(0deg,transparent 0 38px,rgba(127,227,212,.06) 38px 39px),repeating-linear-gradient(90deg,transparent 0 38px,rgba(127,227,212,.06) 38px 39px),var(--bg3);box-shadow:var(--shadow)}
+.map-fallback{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:15px;padding:20px}
+.map-fallback svg{width:34px;height:34px;color:var(--brass);margin:0 auto 8px}
+.map iframe{position:relative;z-index:1}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.3) invert(.9) hue-rotate(160deg) contrast(.9)}
+
+/* footer */
+.footer{border-top:1px solid var(--line);background:#051316;position:relative;z-index:2}
+.fwrap{max-width:1240px;margin:0 auto;padding:60px 28px 34px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
+.footer h4{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--foam);font-weight:500;margin-bottom:14px}
+.footer p,.footer li{color:var(--muted);font-size:15px}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.footer a{text-decoration:none}
+.footer a:hover{color:var(--foam)}
+.careers{display:inline-flex;align-items:center;gap:8px;margin-top:6px;color:var(--brass)!important;font-weight:500}
+.fbottom{max-width:1240px;margin:0 auto;padding:20px 28px 34px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#7f9b97}
+
+/* mobile call */
+.mcall{display:none}
+
+/* reveal */
+html.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1)}
+html.js .reveal.in{opacity:1;transform:none}
+html.js .reveal.d1{transition-delay:.1s} html.js .reveal.d2{transition-delay:.2s} html.js .reveal.d3{transition-delay:.3s}
+
+@media (max-width:1080px){
+  .nav{display:none}
+  .hero-grid,.story-intro,.checker,.contact-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .steps::before{display:none}
+  .line{grid-template-columns:240px 1fr}
+}
+@media (max-width:760px){
+  :root{--pipe-x:16px;--pipe-w:8px}
+  body{font-size:16px}
+  .hwrap{padding:12px 16px;gap:12px}
+  .brand-mark{width:36px;height:36px}
+  .brand-name{font-size:17px}
+  .hcall{padding:10px 14px;font-size:14px;margin-left:auto}
+  .hcall .lbl{display:none}
+  .station{padding:64px 18px 64px 44px}
+  .hours-t{font-size:14px}
+  .hero{padding-top:56px;min-height:0}
+  .node{width:30px;height:30px;left:calc(var(--pipe-x) - 15px);top:68px;box-shadow:0 0 0 5px var(--bg)}
+  .hero .node{top:60px}
+  .node svg{width:17px;height:17px}
+  .node::after{display:none}
+  .pipe{box-shadow:inset 0 0 0 1px rgba(127,227,212,.12), 0 0 0 3px rgba(7,26,30,.9)}
+  .pipe-fill{left:1px;right:1px}
+  .pipe-fill::before{display:none}
+  .pipe-collar{left:calc(var(--pipe-x) - 8px);width:16px;height:6px}
+  .hero-card{padding:26px}
+  .hero-card .big{font-size:88px}
+  .tl{grid-template-columns:1fr;gap:10px;padding:24px}
+  .tl::before,.tl .tee{display:none}
+  .tl .yr{font-size:60px}
+  .line{grid-template-columns:1fr}
+  .line-head{border-right:0;border-bottom:1px solid var(--line);padding:24px}
+  .line-body{padding:20px 22px}
+  .line:hover{transform:none}
+  .steps{grid-template-columns:1fr}
+  .check-panel,.form{padding:24px 20px}
+  .combo input{font-size:17px;padding:15px 14px 15px 44px}
+  .combo .pin{left:14px}
+  .combo .go{position:static;width:100%;margin-top:10px;padding:13px}
+  .frow{grid-template-columns:1fr;gap:0}
+  .fwrap{grid-template-columns:1fr;padding:48px 18px 24px 18px}
+  .fbottom{padding:18px 18px 100px}
+  .mcall{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:70;justify-content:center;padding:15px 20px;font-size:16.5px;box-shadow:0 14px 34px -8px rgba(0,0,0,.7), 0 10px 26px -10px rgba(224,176,79,.7)}
+  .rates{align-items:flex-start;padding:18px}
+  .both{padding:18px}
+}
+@media (max-width:400px){ .brand-name small{display:none} }
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  html.js .reveal{opacity:1!important;transform:none!important}
+  .flow-bar{transform:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept redesign prepared for Lanco Plumbing, Inc. Not the official website.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-elbow" viewBox="0 0 40 40"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M8 4v14a14 14 0 0 0 14 14h14"/><path fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" d="M16 4v14a6 6 0 0 0 6 6h14"/><path fill="currentColor" d="M5 2h14v4H5zM34 21h4v14h-4z"/></symbol>
+    <symbol id="i-tee" viewBox="0 0 40 40"><path fill="none" stroke="currentColor" stroke-width="3" d="M15 2v36M25 2v12h13M25 38V26h13"/><path fill="currentColor" d="M12 2h16v4H12zM12 34h16v4H12zM34 11h4v18h-4z"/></symbol>
+    <symbol id="i-valve" viewBox="0 0 40 40"><path fill="none" stroke="currentColor" stroke-width="3" d="M4 24h32M4 32h32M14 24v-6h12v6"/><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M20 18V9M12 8h16"/><circle cx="20" cy="28" r="3" fill="currentColor"/></symbol>
+    <symbol id="i-cross" viewBox="0 0 40 40"><path fill="none" stroke="currentColor" stroke-width="3" d="M15 2v13H2M25 2v13h13M15 38V25H2M25 38V25h13"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 40 40"><path fill="none" stroke="currentColor" stroke-width="3" d="M14 2v20M26 2v20"/><path fill="currentColor" d="M10 22h20v6a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4z"/><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" d="M20 35v3"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5S5 10.2 5 14.8a7 7 0 0 0 14 0C19 10.2 12 2.5 12 2.5z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 22s7-6.6 7-12.5a7 7 0 0 0-14 0C5 15.4 12 22 12 22z"/><circle cx="12" cy="9.5" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 2c1 4 5 5.5 5 11a5 5 0 0 1-10 0c0-2.5 1.2-4 2.5-5 0 2 1 3 2 3 0-3-1-6.5.5-9z"/></symbol>
+    <symbol id="i-heater" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 20v2M15 20v2M10 3V1M14 3V1M9.5 14c1-1 2-1 2.5 0s1.5 1 2.5 0"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0 5 5L22 13.6l-.1.1-8.4 8.4a2.1 2.1 0 0 1-3-3l8.4-8.4M14.7 6.3 12.4 4a5.5 5.5 0 0 0-7.6 7.6l2.3 2.3"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M1 5h13v11H1zM14 9h4.5L22 12.5V16h-8z"/><circle cx="5.5" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="17.5" r="2" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M8 9h8M8 13h5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="hwrap">
+    <a class="brand" href="#top" aria-label="Lanco Plumbing, Inc. home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <rect x="1" y="1" width="46" height="46" rx="14" fill="#12343b" stroke="#3fc1b0" stroke-opacity=".5"/>
+        <path d="M14 10v16a8 8 0 0 0 8 8h14" fill="none" stroke="#3fc1b0" stroke-width="5" stroke-linecap="round"/>
+        <path d="M24 13s-4.5 5-4.5 8a4.5 4.5 0 0 0 9 0c0-3-4.5-8-4.5-8z" fill="#7fe3d4"/>
+        <circle cx="36" cy="34" r="3.2" fill="#e0b04f"/>
+      </svg>
+      <span class="brand-name">Lanco Plumbing<small>Dickinson, TX · Est. 1973</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#story">Our Story</a>
+      <a href="#services">Services</a>
+      <a href="#how">How It Works</a>
+      <a href="#area">Service Area</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-brass hcall" href="tel:+12813373703" aria-label="Call Lanco Plumbing at (281) 337-3703"><svg aria-hidden="true"><use href="#i-phone"/></svg><span class="lbl">(281) 337-3703</span><span class="sr-only">Call</span></a>
+  </div>
+</header>
+
+<main id="main" class="pipeline">
+  <div class="pipe" aria-hidden="true"><div class="pipe-fill" id="pipeFill"></div></div>
+  <div id="collars" aria-hidden="true"></div>
+
+  <!-- HERO -->
+  <section class="station hero" id="top" aria-labelledby="hero-h">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="node wet" aria-hidden="true"><svg><use href="#i-valve"/></svg></div>
+    <div class="hero-grid">
+      <div class="reveal">
+        <div class="chips">
+          <span class="chip" id="hoursChip" aria-live="polite"><span class="dot"></span><span id="hoursText">Mon–Fri 8:00 AM–5:00 PM</span></span>
+          <span class="chip license"><svg aria-hidden="true"><use href="#i-shield"/></svg>Master License #7040</span>
+        </div>
+        <p class="tag">Family Owned • Established 1973</p>
+        <h1 id="hero-h">Your Trusted Neighborhood Plumber <span class="serif">· Since 1973</span></h1>
+        <p class="lede">Affordable, fast and professional plumbing services – since 1973! Licensed &amp; insured, family-owned and based right here on Highway 3 in Dickinson, serving homes and businesses around Galveston Bay.</p>
+        <div class="cta-row">
+          <a class="btn btn-brass" href="tel:+12813373703"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (281) 337-3703</a>
+          <a class="btn btn-ghost" href="#area">Do you serve my town? <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+      <aside class="hero-card reveal d2" aria-label="Lanco at a glance">
+        <svg class="gauge-art" viewBox="0 0 40 40" aria-hidden="true" style="color:#7fe3d4"><use href="#i-cross"/></svg>
+        <span class="k">Serving the Bay Area since</span>
+        <div class="big">1973</div>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Licensed plumbers on every truck</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Licensed &amp; Insured | Master License #7040</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Hourly rates on most standard repairs &amp; drain cleaning</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg>Residential and commercial</li>
+        </ul>
+        <div class="hashtag"><span>#thelancolife</span><span style="color:var(--muted)">3624 Highway 3, Dickinson</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="station" id="story" aria-labelledby="story-h">
+    <div class="node" aria-hidden="true"><svg><use href="#i-elbow"/></svg></div>
+    <div class="story-intro">
+      <div class="reveal">
+        <span class="eyebrow">Our Story</span>
+        <h2 class="h2" id="story-h">Two generations on the same line.</h2>
+      </div>
+      <p class="lede reveal d1">Lanco has been a family business from the very first service call. Founded by Mark Lange, it's now run by his kids — and the promise hasn't changed.</p>
+    </div>
+    <div class="timeline">
+      <article class="tl reveal">
+        <svg class="tee" aria-hidden="true"><use href="#i-tee"/></svg>
+        <div class="yr">1973</div>
+        <div><h3>Mark Lange founds Lanco</h3><p>Lanco Plumbing is established in Dickinson by Mark Lange — the start of a neighborhood plumbing company built on doing the job right. Mark is now retired.</p></div>
+      </article>
+      <article class="tl reveal">
+        <svg class="tee" aria-hidden="true"><use href="#i-tee"/></svg>
+        <div class="yr sm">Today</div>
+        <div><h3>Max &amp; Frances Lange, second generation</h3><p>Brother-and-sister team Max and Frances Lange now own and operate Lanco, carrying the family name forward for homeowners and businesses across the area.</p></div>
+      </article>
+      <article class="tl reveal">
+        <svg class="tee" aria-hidden="true"><use href="#i-tee"/></svg>
+        <div class="truck"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-truck"/></svg></div>
+        <div><h3>“Licensed plumbers on every truck”</h3><p>When a Lanco truck pulls up, a licensed plumber steps out. Licensed &amp; Insured, under Master License #7040.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="station" id="services" aria-labelledby="svc-h">
+    <div class="node" aria-hidden="true"><svg><use href="#i-cross"/></svg></div>
+    <span class="eyebrow reveal">Services</span>
+    <h2 class="h2 reveal" id="svc-h">Four lines. One call.</h2>
+    <p class="lede reveal d1">From a dripping faucet to a whole-house repipe, every job runs through one of our four main lines.</p>
+    <div class="lines">
+      <article class="line reveal">
+        <span class="flow-bar" aria-hidden="true"></span>
+        <div class="line-head">
+          <div class="line-icon"><svg aria-hidden="true"><use href="#i-drop"/></svg></div>
+          <span class="num">Line 01</span>
+          <h3>Water &amp; Drains</h3>
+          <p>Everyday fixtures, stubborn clogs and the lines you can't see.</p>
+        </div>
+        <div class="line-body">
+          <span class="svc">General plumbing repairs</span><span class="svc">Sinks &amp; faucets</span><span class="svc">Toilets</span><span class="svc">Garbage disposals</span><span class="svc">Clogged drains &amp; sewer lines</span><span class="svc">Sewer pumps</span><span class="svc">Water &amp; sewer leak repair</span><span class="svc">Fixture replacement</span>
+        </div>
+      </article>
+      <article class="line reveal">
+        <span class="flow-bar" aria-hidden="true"></span>
+        <div class="line-head">
+          <div class="line-icon"><svg aria-hidden="true"><use href="#i-flame"/></svg></div>
+          <span class="num">Line 02</span>
+          <h3>Gas</h3>
+          <p>Tests, inspections and repairs handled by licensed plumbers.</p>
+        </div>
+        <div class="line-body">
+          <span class="svc">Gas pressure tests &amp; inspections</span><span class="svc">Gas repairs</span><span class="svc">Gas leak repair</span><span class="svc">Generator gas lines</span>
+        </div>
+      </article>
+      <article class="line reveal">
+        <span class="flow-bar" aria-hidden="true"></span>
+        <div class="line-head">
+          <div class="line-icon"><svg aria-hidden="true"><use href="#i-heater"/></svg></div>
+          <span class="num">Line 03</span>
+          <h3>Water Heaters</h3>
+          <p>Get the hot water back on — fixed or replaced.</p>
+        </div>
+        <div class="line-body">
+          <span class="svc">Water heater repair</span><span class="svc">Water heater replacement</span>
+        </div>
+      </article>
+      <article class="line reveal">
+        <span class="flow-bar" aria-hidden="true"></span>
+        <div class="line-head">
+          <div class="line-icon"><svg aria-hidden="true"><use href="#i-wrench"/></svg></div>
+          <span class="num">Line 04</span>
+          <h3>Remodels &amp; Repipes</h3>
+          <p>Bigger projects, from bathrooms to the whole house.</p>
+        </div>
+        <div class="line-body">
+          <span class="svc">Remodels</span><span class="svc">Tubs &amp; showers</span><span class="svc">Tub-to-shower conversions</span><span class="svc">Whole-house repipes</span><span class="svc">Looped copper slab repairs</span><span class="svc">Mobile home hookups</span>
+        </div>
+      </article>
+    </div>
+    <div class="both reveal">
+      <div><strong>Residential and commercial.</strong> <span>Homes and businesses alike.</span></div>
+      <a class="btn btn-brass" href="tel:+12813373703"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call for a quote</a>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section class="station" id="how" aria-labelledby="how-h">
+    <div class="node" aria-hidden="true"><svg><use href="#i-tee"/></svg></div>
+    <span class="eyebrow reveal">How It Works</span>
+    <h2 class="h2 reveal" id="how-h">From your call to fixed right.</h2>
+    <ol class="steps" style="list-style:none;padding:0">
+      <li class="step reveal"><span class="n">1</span><div class="badge"><svg aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Call Lanco</h3><p>Ring (281) 337-3703, Monday–Friday 8–5. Saturday by appointment.</p></li>
+      <li class="step reveal d1"><span class="n">2</span><div class="badge"><svg aria-hidden="true"><use href="#i-truck"/></svg></div><h3>A licensed plumber arrives</h3><p>Licensed plumbers on every truck — no guesswork about who's showing up.</p></li>
+      <li class="step reveal d2"><span class="n">3</span><div class="badge"><svg aria-hidden="true"><use href="#i-chat"/></svg></div><h3>Upfront explanation</h3><p>We walk you through the problem first. Hourly rates on most standard repairs.</p></li>
+      <li class="step reveal d3"><span class="n">4</span><div class="badge"><svg aria-hidden="true"><use href="#i-check"/></svg></div><h3>Fixed right</h3><p>Affordable, fast and professional — the way Lanco has worked since 1973.</p></li>
+    </ol>
+    <div class="rates reveal">
+      <svg aria-hidden="true"><use href="#i-clock"/></svg>
+      <p>“We offer hourly rates on most standard plumbing service repairs and drain cleaning.” Call for a quote on your job.</p>
+    </div>
+  </section>
+
+  <!-- AREA / CHECKER -->
+  <section class="station" id="area" aria-labelledby="area-h">
+    <div class="node" aria-hidden="true"><svg><use href="#i-elbow"/></svg></div>
+    <span class="eyebrow reveal">Service Area</span>
+    <h2 class="h2 reveal" id="area-h">Do you serve my town?</h2>
+    <p class="lede reveal d1">Type your town and we'll check the line. Lanco covers 20 communities around Dickinson, Clear Lake and Galveston Bay.</p>
+    <div class="checker">
+      <div class="check-panel reveal">
+        <form id="townForm" autocomplete="off" novalidate>
+          <label for="townInput">Your town or city</label>
+          <div class="combo">
+            <svg class="pin" aria-hidden="true"><use href="#i-pin"/></svg>
+            <input id="townInput" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="townList" placeholder="e.g. League City">
+            <button class="btn btn-brass go" type="submit">Check</button>
+            <ul class="listbox" id="townList" role="listbox" aria-label="Matching towns" hidden></ul>
+          </div>
+        </form>
+        <div class="result" id="townResult" aria-live="polite"></div>
+        <div class="towns" id="townChips" aria-label="All service-area towns"></div>
+      </div>
+      <div class="gauge-wrap reveal d1" aria-hidden="true">
+        <svg class="gauge" viewBox="0 0 220 260">
+          <defs>
+            <clipPath id="tankClip"><rect x="50" y="40" width="120" height="190" rx="22"/></clipPath>
+            <linearGradient id="wg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fe3d4"/><stop offset="1" stop-color="#1f8f82"/></linearGradient>
+          </defs>
+          <rect x="96" y="6" width="28" height="20" rx="4" fill="#245a64"/>
+          <rect x="88" y="24" width="44" height="10" rx="3" fill="#e0b04f"/>
+          <g clip-path="url(#tankClip)">
+            <rect x="50" y="40" width="120" height="190" fill="#0a2126"/>
+            <g class="water" id="gWater" style="transform:translateY(176px)">
+              <path class="wave" d="M40 54 q15 -10 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 V260 H40 Z" fill="url(#wg)" opacity=".95"/>
+            </g>
+          </g>
+          <rect x="50" y="40" width="120" height="190" rx="22" fill="none" stroke="#3fc1b0" stroke-opacity=".55" stroke-width="3"/>
+          <g stroke="#7fe3d4" stroke-opacity=".4" stroke-width="2"><path d="M170 78h-12M170 116h-12M170 154h-12M170 192h-12"/></g>
+          <path class="drop" id="gDrop" d="M110 30s-9 10-9 16a9 9 0 0 0 18 0c0-6-9-16-9-16z" fill="#7fe3d4"/>
+        </svg>
+        <div class="gauge-label"><div class="pct" id="gPct">—</div><small id="gCap">Enter a town to check</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="station" id="contact" aria-labelledby="contact-h">
+    <div class="node" aria-hidden="true"><svg><use href="#i-cap"/></svg></div>
+    <span class="eyebrow reveal">Contact</span>
+    <h2 class="h2 reveal" id="contact-h">Tell us what's leaking.</h2>
+    <p class="lede reveal d1">The fastest way to reach Lanco is by phone. Or send a quick note and we'll be in touch.</p>
+    <div class="contact-grid">
+      <form class="form reveal" id="quoteForm" novalidate>
+        <h3>Request service</h3>
+        <div class="frow">
+          <div class="field"><label for="fName">Name</label><input id="fName" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="fPhone">Phone</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="fCity">City</label><input id="fCity" name="city" type="text" autocomplete="address-level2"></div>
+          <div class="field"><label for="fType">Type of work</label>
+            <select id="fType" name="type">
+              <option>Water &amp; Drains</option><option>Gas</option><option>Water Heaters</option><option>Remodels &amp; Repipes</option><option>Not sure</option>
+            </select></div>
+        </div>
+        <div class="field">
+          <label for="fDesc">Briefly describe the service</label>
+          <textarea id="fDesc" name="desc" maxlength="200" aria-describedby="descCount"></textarea>
+          <div class="counter" id="descCounter"><span class="bar"><i id="descBar"></i></span><span id="descCount"><b>0</b> / 200 characters</span></div>
+        </div>
+        <button class="btn btn-brass" type="submit" style="width:100%">Send request <svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <div class="form-msg" id="formMsg" role="status" hidden>This is a concept preview, so the form isn't connected yet. Please call <a href="tel:+12813373703">(281) 337-3703</a>.</div>
+      </form>
+      <div class="info reveal d1">
+        <div class="info-card">
+          <div class="info-row"><svg aria-hidden="true"><use href="#i-phone"/></svg><div><strong>Phone</strong><a class="ph" href="tel:+12813373703">(281) 337-3703</a></div></div>
+          <div class="info-row"><svg aria-hidden="true"><use href="#i-pin"/></svg><div><strong>Shop</strong>3624 Highway 3<br>Dickinson, TX 77539</div></div>
+          <div class="info-row"><svg aria-hidden="true"><use href="#i-clock"/></svg><div style="flex:1"><strong>Hours</strong>
+            <table class="hours-t"><tbody>
+              <tr data-d="1-5"><td>Mon – Fri</td><td>8:00 AM – 5:00 PM</td></tr>
+              <tr data-d="6"><td>Saturday</td><td>By appointment only</td></tr>
+              <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+            </tbody></table></div></div>
+          <div class="info-row"><svg aria-hidden="true"><use href="#i-shield"/></svg><div><strong>Credentials</strong>Licensed &amp; Insured | Master License #7040</div></div>
+        </div>
+        <div class="map"><div class="map-fallback" aria-hidden="true"><div><svg><use href="#i-pin"/></svg>3624 Highway 3<br>Dickinson, TX 77539</div></div><iframe title="Map showing Lanco Plumbing at 3624 Highway 3, Dickinson, TX 77539" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3624%20Highway%203%2C%20Dickinson%2C%20TX%2077539&amp;output=embed"></iframe></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="fwrap">
+    <div>
+      <a class="brand" href="#top" aria-label="Back to top">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="14" fill="#12343b" stroke="#3fc1b0" stroke-opacity=".5"/><path d="M14 10v16a8 8 0 0 0 8 8h14" fill="none" stroke="#3fc1b0" stroke-width="5" stroke-linecap="round"/><path d="M24 13s-4.5 5-4.5 8a4.5 4.5 0 0 0 9 0c0-3-4.5-8-4.5-8z" fill="#7fe3d4"/><circle cx="36" cy="34" r="3.2" fill="#e0b04f"/></svg>
+        <span class="brand-name">Lanco Plumbing, Inc.<small>Family Owned • Established 1973</small></span>
+      </a>
+      <p style="margin-top:18px;max-width:38ch">Your Trusted Neighborhood Plumber. Licensed &amp; Insured | Master License #7040. <span style="color:var(--foam)">#thelancolife</span></p>
+    </div>
+    <div>
+      <h4>Visit &amp; Call</h4>
+      <ul>
+        <li>3624 Highway 3, Dickinson, TX 77539</li>
+        <li><a href="tel:+12813373703">(281) 337-3703</a></li>
+        <li>Mon–Fri 8:00 AM–5:00 PM</li>
+        <li>Sat by appointment · Sun closed</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#area">Service area</a></li>
+        <li><a href="#contact">Request service</a></li>
+        <li><a class="careers" href="https://thelancolife.com" target="_blank" rel="noopener">Careers at thelancolife.com <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="fbottom">
+    <span>© Lanco Plumbing, Inc. · Concept redesign prepared for Lanco Plumbing, Inc. Not the official website.</span>
+    <span>Concept by Phanny Sangeetham</span>
+  </div>
+</footer>
+
+<a class="btn btn-brass mcall" href="tel:+12813373703" aria-label="Call Lanco Plumbing at (281) 337-3703"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call (281) 337-3703</a>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* reveal */
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else { els.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* pipe fill */
+  var main = document.getElementById('main'), fill = document.getElementById('pipeFill');
+  var nodes = Array.prototype.slice.call(document.querySelectorAll('.node'));
+  var collars = document.getElementById('collars');
+  function placeCollars(){
+    collars.innerHTML = '';
+    var h = main.offsetHeight, n = Math.floor(h/420);
+    for (var i=1;i<=n;i++){ var c=document.createElement('div'); c.className='pipe-collar'; c.style.top=(i*420)+'px'; collars.appendChild(c); }
+  }
+  function onScroll(){
+    var r = main.getBoundingClientRect();
+    var level = window.innerHeight*0.6 - r.top; // water level in main coords
+    var h = main.offsetHeight;
+    var p = Math.max(0, Math.min(h, level));
+    fill.style.height = p + 'px';
+    nodes.forEach(function(nd){
+      var y = nd.getBoundingClientRect().top - r.top + nd.offsetHeight/2;
+      nd.classList.toggle('wet', y <= p);
+    });
+  }
+  placeCollars(); onScroll();
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', function(){ placeCollars(); onScroll(); });
+
+  /* hours */
+  function chicagoNow(){
+    try{
+      var parts = new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+      var o={}; parts.forEach(function(p){o[p.type]=p.value;});
+      var days={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+      return {d:days[o.weekday], m:(parseInt(o.hour,10)%24)*60+parseInt(o.minute,10)};
+    }catch(e){ var n=new Date(); return {d:n.getDay(), m:n.getHours()*60+n.getMinutes()}; }
+  }
+  function updateHours(){
+    var t = chicagoNow(), chip=document.getElementById('hoursChip'), txt=document.getElementById('hoursText');
+    chip.classList.remove('open','closed','appt');
+    if (t.d>=1 && t.d<=5){
+      if (t.m>=480 && t.m<1020){ chip.classList.add('open'); txt.textContent='Open now · until 5:00 PM'; }
+      else { chip.classList.add('closed'); txt.textContent = t.m<480 ? 'Closed · opens 8:00 AM' : (t.d===5 ? 'Closed · Sat by appointment' : 'Closed · opens 8:00 AM'); }
+    } else if (t.d===6){ chip.classList.add('appt'); txt.textContent='Saturday · By appointment'; }
+    else { chip.classList.add('closed'); txt.textContent='Closed today · opens Mon 8:00 AM'; }
+    document.querySelectorAll('.hours-t tr').forEach(function(tr){
+      var k=tr.getAttribute('data-d'); var today = k==='1-5' ? (t.d>=1&&t.d<=5) : (+k===t.d);
+      tr.classList.toggle('today', today);
+    });
+  }
+  updateHours(); setInterval(updateHours, 60000);
+
+  /* town checker */
+  var TOWNS=['Bacliff','Clear Lake','Clear Lake Shores','Dickinson','El Lago','Friendswood','Galveston','Hitchcock','Houston (Clear Lake area)','Kemah','La Marque','League City','Nassau Bay','San Leon','Santa Fe','Seabrook','Taylor Lake Village','Tiki Island','Texas City','Webster'];
+  var input=document.getElementById('townInput'), list=document.getElementById('townList'), result=document.getElementById('townResult');
+  var chipsBox=document.getElementById('townChips'), water=document.getElementById('gWater'), drop=document.getElementById('gDrop');
+  var pct=document.getElementById('gPct'), cap=document.getElementById('gCap');
+  var active=-1, current=[];
+  function norm(s){ return s.toLowerCase().replace(/\(.*?\)/g,'').replace(/[^a-z ]/g,'').replace(/\s+/g,' ').trim(); }
+  TOWNS.forEach(function(t){ var b=document.createElement('button'); b.type='button'; b.className='town'; b.textContent=t; b.addEventListener('click',function(){ input.value=t; check(t); }); chipsBox.appendChild(b); });
+  var chipEls=chipsBox.querySelectorAll('.town');
+  function esc(s){ return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function setLevel(f){ var y=176-(f*150); water.style.transform='translateY('+y+'px)'; }
+  function suggest(){
+    var q=norm(input.value); active=-1;
+    chipEls.forEach(function(c){ c.classList.remove('match'); c.classList.toggle('lit', q.length>0 && norm(c.textContent).indexOf(q)!==-1); });
+    if(!q){ closeList(); return; }
+    current=TOWNS.filter(function(t){ return norm(t).indexOf(q)!==-1; }).sort(function(a,b){ return norm(a).indexOf(q)-norm(b).indexOf(q); });
+    if(!current.length){ closeList(); return; }
+    list.innerHTML=current.map(function(t,i){
+      var n=t, idx=t.toLowerCase().indexOf(input.value.trim().toLowerCase());
+      var label = idx>=0 && input.value.trim() ? esc(n.slice(0,idx))+'<mark>'+esc(n.slice(idx,idx+input.value.trim().length))+'</mark>'+esc(n.slice(idx+input.value.trim().length)) : esc(n);
+      return '<li role="option" id="opt'+i+'" aria-selected="false" data-v="'+esc(t)+'">'+label+'<small>Served</small></li>';
+    }).join('');
+    list.hidden=false; input.setAttribute('aria-expanded','true');
+  }
+  function closeList(){ list.hidden=true; input.setAttribute('aria-expanded','false'); input.removeAttribute('aria-activedescendant'); }
+  function highlight(i){
+    var items=list.querySelectorAll('li'); if(!items.length) return;
+    active=(i+items.length)%items.length;
+    items.forEach(function(li,k){ li.setAttribute('aria-selected', k===active?'true':'false'); });
+    input.setAttribute('aria-activedescendant','opt'+active); items[active].scrollIntoView({block:'nearest'});
+  }
+  function check(val){
+    closeList();
+    var q=norm(val||''); if(!q){ result.innerHTML=''; setLevel(0); pct.textContent='—'; cap.textContent='Enter a town to check'; return; }
+    var hit=null;
+    TOWNS.forEach(function(t){ if(norm(t)===q) hit=t; });
+    if(!hit && (q==='houston' || q==='clear lake area')) hit='Houston (Clear Lake area)';
+    if(!hit){ var starts=TOWNS.filter(function(t){ return norm(t).indexOf(q)===0; }); if(starts.length===1 && q.length>=3) hit=starts[0]; }
+    chipEls.forEach(function(c){ c.classList.remove('lit','match'); if(hit && c.textContent===hit) c.classList.add('match'); });
+    if(hit){
+      input.value=hit;
+      result.className='result yes';
+      result.innerHTML='<svg aria-hidden="true" style="color:#7fe3d4"><use href="#i-drop"/></svg><span>Yes — Lanco serves '+esc(hit)+'. Call <a href="tel:+12813373703">(281) 337-3703</a></span>';
+      drop.classList.remove('fall'); void drop.getBoundingClientRect(); drop.classList.add('fall');
+      setLevel(0); setTimeout(function(){ setLevel(1); }, reduce?0:650);
+      pct.textContent='Yes'; cap.textContent='In our service area';
+    } else {
+      result.className='result no';
+      result.innerHTML='<svg aria-hidden="true" style="color:#e0b04f"><use href="#i-pin"/></svg><span>Not on our list yet — call and ask, we may still be able to help. <a href="tel:+12813373703">(281) 337-3703</a></span>';
+      setLevel(.12); pct.textContent='Ask us'; cap.textContent='Not on our list yet';
+    }
+  }
+  input.addEventListener('input', suggest);
+  input.addEventListener('focus', function(){ if(input.value) suggest(); });
+  input.addEventListener('keydown', function(e){
+    if(e.key==='ArrowDown'){ e.preventDefault(); if(list.hidden) suggest(); highlight(active+1); }
+    else if(e.key==='ArrowUp'){ e.preventDefault(); highlight(active-1); }
+    else if(e.key==='Escape'){ closeList(); }
+    else if(e.key==='Enter' && !list.hidden && active>=0){ e.preventDefault(); var v=list.querySelectorAll('li')[active].getAttribute('data-v'); input.value=v; check(v); }
+  });
+  list.addEventListener('mousedown', function(e){ var li=e.target.closest('li'); if(li){ e.preventDefault(); input.value=li.getAttribute('data-v'); check(input.value); } });
+  input.addEventListener('blur', function(){ setTimeout(closeList,120); });
+  document.getElementById('townForm').addEventListener('submit', function(e){ e.preventDefault(); check(input.value); });
+
+  /* counter */
+  var desc=document.getElementById('fDesc'), cnt=document.querySelector('#descCount b'), bar=document.getElementById('descBar'), counter=document.getElementById('descCounter');
+  function upd(){ var n=desc.value.length; cnt.textContent=n; bar.style.width=(n/200*100)+'%'; counter.classList.toggle('warn', n>=180); }
+  desc.addEventListener('input', upd); upd();
+
+  document.getElementById('quoteForm').addEventListener('submit', function(e){ e.preventDefault(); var m=document.getElementById('formMsg'); m.hidden=false; m.focus && m.setAttribute('tabindex','-1'); m.focus(); });
+})();
+</script>
+</body>
+</html>
