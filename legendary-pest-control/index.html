@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Legendary Pest Control | Waco, TX (Concept Preview)</title>
+<meta name="description" content="Concept redesign for Legendary Pest Control, 2125 Franklin Avenue, Waco. Residential, commercial and industrial pest control. If a pest we've treated for returns, so do we.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0d0b0a; --ink2:#171311; --ink3:#221b17; --crimson:#b3362b; --crimson2:#d9503f; --gold:#cfa449;
+  --parch:#eadcbf; --parch2:#d8c49c; --text:#e7ddcc; --muted:#a8998a; --line:rgba(234,220,191,.14);
+  --slab:"Alfa Slab One",Rockwell,Georgia,serif; --sans:"Rubik","Segoe UI",Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{font-family:var(--slab);font-weight:400;line-height:1.05;margin:0 0 .5em;color:var(--parch);letter-spacing:.01em}
+h2{font-size:clamp(2rem,4.4vw,3.3rem)}
+.eyebrow{font-weight:700;font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--crimson2)}
+.concept{background:var(--crimson);color:#fff;text-align:center;font-weight:600;font-size:.86rem;padding:.5rem 1rem}
+header{position:sticky;top:0;z-index:50;background:rgba(13,11,10,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.shield{width:40px;height:46px}
+.brand b{font-family:var(--slab);font-weight:400;font-size:1.25rem;color:var(--parch);line-height:1;display:block}
+.brand small{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.nav nav{display:flex;gap:1.5rem;font-weight:500}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.nav nav a:hover{color:var(--parch)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--crimson);color:#fff;font-weight:700;text-decoration:none;padding:.75rem 1.25rem;border-radius:6px;border:0;cursor:pointer;font-family:var(--sans);font-size:1rem;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--crimson2)}
+.btn.parch{background:var(--parch);color:#1d1510}
+.btn.parch:hover{background:#fff4dc}
+/* hero */
+.hero{position:relative;padding:5rem 0 4.5rem;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 400px at 20% 20%,rgba(179,54,43,.25),transparent 60%),repeating-linear-gradient(0deg,transparent 0 3px,rgba(255,255,255,.012) 3px 4px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center}
+.hero h1{font-size:clamp(3rem,7.5vw,6.4rem);line-height:.95}
+.hero h1 .red{color:var(--crimson2);display:block}
+.hero .sub{font-size:1.2rem;color:var(--muted);max-width:30em;margin:1.2rem 0 1.8rem}
+.promise{display:flex;gap:1rem;align-items:center;border:1px dashed var(--gold);border-radius:8px;padding:1rem 1.2rem;margin-bottom:1.8rem;max-width:34em}
+.promise b{font-family:var(--slab);font-weight:400;color:var(--gold);font-size:1.25rem;line-height:1.15}
+/* poster signature */
+.poster-wrap{perspective:1200px}
+.poster{background:linear-gradient(170deg,var(--parch),var(--parch2));color:#2a1d14;border-radius:4px;padding:1.6rem 1.4rem 1.4rem;text-align:center;position:relative;box-shadow:0 30px 60px -24px #000;transform:rotate(2deg);transition:transform .5s}
+.poster:hover{transform:rotate(0)}
+.poster::before{content:"";position:absolute;inset:8px;border:2px solid rgba(42,29,20,.5);pointer-events:none}
+.poster .w{font-family:var(--slab);font-size:3.2rem;letter-spacing:.06em;line-height:1;color:#2a1d14}
+.poster .dead{font-weight:700;letter-spacing:.3em;font-size:.8rem;text-transform:uppercase;margin:.3rem 0 1rem}
+.poster .pic{height:150px;display:grid;place-items:center;border:2px solid rgba(42,29,20,.6);background:rgba(42,29,20,.06);margin:0 .4rem}
+.poster .pic svg{width:120px;height:120px}
+.poster .name{font-family:var(--slab);font-size:2rem;margin:.8rem 0 .2rem}
+.poster .reward{font-size:.92rem;font-weight:600}
+.stamp{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) rotate(-18deg) scale(2.2);opacity:0;border:5px solid var(--crimson);color:var(--crimson);font-family:var(--slab);font-size:2rem;padding:.2rem .8rem;letter-spacing:.06em;border-radius:6px;pointer-events:none;mix-blend-mode:multiply;transition:transform .35s cubic-bezier(.3,1.6,.5,1),opacity .2s}
+.poster.got .stamp{opacity:.92;transform:translate(-50%,-50%) rotate(-18deg) scale(1)}
+.picker{display:flex;gap:.45rem;flex-wrap:wrap;justify-content:center;margin-top:1.4rem}
+.picker button{font:inherit;font-size:.85rem;font-weight:600;background:transparent;border:1px solid var(--line);color:var(--text);padding:.4rem .8rem;border-radius:4px;cursor:pointer}
+.picker button[aria-pressed="true"]{background:var(--parch);color:#1d1510;border-color:var(--parch)}
+.picker .go{background:var(--crimson);border-color:var(--crimson);color:#fff}
+/* services */
+section{padding:5.5rem 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.2rem}
+.head p{max-width:30em;color:var(--muted);margin:0}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.svc article{background:var(--ink2);border:1px solid var(--line);border-top:4px solid var(--crimson);padding:1.8rem 1.5rem;border-radius:4px;transition:transform .3s,background .3s}
+.svc article:hover{transform:translateY(-5px);background:var(--ink3)}
+.svc .ic{font-size:1.8rem;margin-bottom:.6rem}
+.svc p{color:var(--muted);margin:0;font-size:.95rem}
+/* guarantee */
+.guar{background:var(--parch);color:#2a1d14}
+.guar h2{color:#1d1510}
+.guar .eyebrow{color:var(--crimson)}
+.code{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid #2a1d14;margin-top:1rem}
+.code div{padding:1.8rem 1.4rem;border-right:2px solid #2a1d14}
+.code div:last-child{border-right:0}
+.code .n{font-family:var(--slab);font-size:2.6rem;color:var(--crimson);line-height:1}
+.code h3{color:#1d1510;font-size:1.2rem;margin:.6rem 0 .3rem}
+.code p{margin:0;font-size:.95rem}
+/* legacy timeline */
+.legacy-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.tl{position:relative;padding-left:2rem;border-left:2px solid var(--line)}
+.tl div{position:relative;margin-bottom:2rem}
+.tl div::before{content:"";position:absolute;left:-2.55rem;top:.3rem;width:16px;height:16px;border-radius:50%;background:var(--ink);border:3px solid var(--gold)}
+.tl b{font-family:var(--slab);font-weight:400;color:var(--gold);font-size:1.2rem;display:block}
+.tl p{margin:.2rem 0 0;color:var(--muted)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.steps div{background:var(--ink2);border:1px solid var(--line);border-radius:4px;padding:1.5rem}
+.steps div::before{counter-increment:s;content:"Step " counter(s);display:block;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--crimson2);font-weight:700;margin-bottom:.6rem}
+.steps h3{font-size:1.15rem}
+.steps p{margin:0;color:var(--muted);font-size:.95rem}
+/* contact */
+.cgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem}
+form{background:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:2rem}
+label{display:block;font-weight:600;font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+input,select,textarea{width:100%;margin-top:.35rem;background:var(--ink);border:1px solid #33291f;border-radius:4px;color:var(--parch);padding:.8rem .9rem;font:inherit;font-size:1rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--crimson2);border-color:transparent}
+textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fn{font-size:.85rem;color:var(--muted);min-height:1.2em;margin-top:.7rem}
+.side{display:grid;gap:1rem;align-content:start}
+.card{background:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:1.4rem}
+.card a{color:var(--parch);font-weight:700;text-decoration:none}
+.card p{margin:.25rem 0;color:var(--muted)}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours td{padding:.3rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;color:var(--parch)}
+.hours tr.today td{color:var(--crimson2);font-weight:700}
+.map{height:250px;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.7) sepia(.3) brightness(.8)}
+footer{border-top:1px solid var(--line);padding:2.5rem 0 6rem;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.mcall{display:none;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:60;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,.6)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:920px){
+  .nav nav{display:none}
+  .hero .wrap,.legacy-grid,.cgrid{grid-template-columns:1fr}
+  .svc,.steps{grid-template-columns:1fr 1fr}
+  .code{grid-template-columns:1fr 1fr}
+  .code div:nth-child(2){border-right:0}
+  .code div:nth-child(-n+2){border-bottom:2px solid #2a1d14}
+  .mcall{display:flex}
+}
+@media (max-width:540px){
+  .svc,.steps,.code,.two{grid-template-columns:1fr}
+  .code div{border-right:0;border-bottom:2px solid #2a1d14}
+  .code div:last-child{border-bottom:0}
+  .brand small{display:none}
+  .nav .btn{padding:.6rem .8rem;font-size:.9rem}
+  section{padding:4rem 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for Legendary Pest Control. Not the official website.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <svg class="shield" viewBox="0 0 40 46" aria-hidden="true"><path d="M20 1 L38 7 V22 C38 34 30 41 20 45 C10 41 2 34 2 22 V7 Z" fill="#b3362b" stroke="#cfa449" stroke-width="2"/><text x="20" y="29" text-anchor="middle" font-family="Alfa Slab One,Georgia" font-size="18" fill="#eadcbf">L</text></svg>
+      <span><b>Legendary</b><small>Pest Control · Waco</small></span>
+    </a>
+    <nav aria-label="Main"><a href="#services">Services</a><a href="#guarantee">Guarantee</a><a href="#legacy">Our legacy</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="tel:+12543996637">📞 (254) 399-6637</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Pest control in Waco, Texas</div>
+      <h1>For the ones who <span class="red">want 'em gone.</span></h1>
+      <p class="sub">A legendary job at a working man's price, with a guarantee that we do what we say we will. Local, family owned, friendly service for homes, businesses and industrial sites.</p>
+      <div class="promise"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#cfa449" stroke-width="2" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8 12l3 3 5-6"/></svg><b>If a pest we've treated for returns, so do we.</b></div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap"><a class="btn" href="tel:+12543996637">Call (254) 399-6637</a><a class="btn parch" href="#contact">Get a free estimate</a></div>
+    </div>
+    <div class="poster-wrap reveal">
+      <div class="poster" id="poster">
+        <div class="w">WANTED</div>
+        <div class="dead">Out of your house</div>
+        <div class="pic" id="pic"></div>
+        <div class="name" id="pname">Roaches</div>
+        <div class="reward">Reward: a pest-free home. Seeing something else? Ask us.</div>
+        <div class="stamp">GONE</div>
+      </div>
+      <div class="picker" id="picker" aria-label="Choose a pest"></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">Services</div><h2>Every kind of property</h2></div><p>From your kitchen to a warehouse floor, the same promise applies: we do what we say we will.</p></div>
+    <div class="svc">
+      <article class="reveal"><div class="ic">🏠</div><h3>Residential</h3><p>Pest control for Waco homes, with quarterly service and guaranteed elimination.</p></article>
+      <article class="reveal"><div class="ic">🏪</div><h3>Commercial</h3><p>Keep pests away from your customers, staff and inventory.</p></article>
+      <article class="reveal"><div class="ic">🏭</div><h3>Industrial</h3><p>Pest control for industrial sites across McLennan County.</p></article>
+      <article class="reveal"><div class="ic">🧴</div><h3>Virus disinfection</h3><p>Disinfection service for homes and businesses. Ask about scheduling.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="guar" id="guarantee">
+  <div class="wrap">
+    <div class="reveal"><div class="eyebrow">The Legendary code</div><h2>Four promises, no fine print</h2></div>
+    <div class="code reveal">
+      <div><span class="n">I</span><h3>A good job at a good price</h3><p>Working man's pricing for a legendary job.</p></div>
+      <div><span class="n">II</span><h3>Guaranteed elimination</h3><p>Quarterly pest control with guaranteed elimination.</p></div>
+      <div><span class="n">III</span><h3>They come back, we come back</h3><p>If a pest we've treated for returns, so do we.</p></div>
+      <div><span class="n">IV</span><h3>Local &amp; family owned</h3><p>Friendly service from people who live here.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="legacy">
+  <div class="wrap legacy-grid">
+    <div class="reveal">
+      <div class="eyebrow">Our legacy</div>
+      <h2>Trained by a McLennan County legend</h2>
+      <p style="color:var(--muted)">Owner Troy Schaffer is no stranger to the industry. He learned the trade under Robert "Bob" Luttrell, who served McLennan County for more than 30 years, alongside Carolyn Luttrell. Legendary Pest Control carries that same old-school, show-up-and-do-it-right standard.</p>
+      <a class="btn" href="tel:+12543996637" style="margin-top:.8rem">Talk to Troy's team</a>
+    </div>
+    <div class="tl reveal">
+      <div><b>30+ years</b><p>Bob Luttrell serves McLennan County homes and businesses.</p></div>
+      <div><b>The apprentice</b><p>Troy Schaffer trains under Bob and Carolyn Luttrell.</p></div>
+      <div><b>Spring 2017</b><p>Legendary Pest Control is established in Waco.</p></div>
+      <div><b>Today</b><p>Residential, commercial and industrial service from 2125 Franklin Avenue.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--ink2)">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">How it works</div><h2>Run 'em out in four steps</h2></div></div>
+    <div class="steps reveal">
+      <div><h3>Call or request</h3><p>Phone (254) 399-6637 or send the form for a free estimate.</p></div>
+      <div><h3>We inspect</h3><p>We find where they're getting in and where they're living.</p></div>
+      <div><h3>We treat</h3><p>Targeted treatment for your home or business.</p></div>
+      <div><h3>We stand behind it</h3><p>Pests come back? So do we.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">Free estimate</div><h2>Tell us who's moved in</h2></div><p>Leave your info and we'll get back to you with a free estimate.</p></div>
+    <div class="cgrid">
+      <form id="f" class="reveal" novalidate>
+        <div class="two"><label>Name<input autocomplete="name"></label><label>Phone<input type="tel" autocomplete="tel"></label></div>
+        <div class="two"><label>Email<input type="email" autocomplete="email"></label>
+          <label>Service<select><option>Residential</option><option>Commercial</option><option>Industrial</option><option>Virus disinfection</option></select></label></div>
+        <label>Message<textarea placeholder="What pests, and where are you seeing them?"></textarea></label>
+        <button class="btn" type="submit">Request free estimate</button>
+        <div class="fn" id="fn" role="status"></div>
+      </form>
+      <div class="side reveal">
+        <div class="card"><div class="eyebrow">Call or email</div><p><a href="tel:+12543996637" style="font-size:1.5rem">(254) 399-6637</a></p><p><a href="mailto:legendarypestcontrol@gmail.com">legendarypestcontrol@gmail.com</a></p><p>2125 Franklin Avenue, Waco, TX 76701</p></div>
+        <div class="card"><div class="eyebrow">Hours</div>
+          <table class="hours" id="hrs"><tr data-d="1,2,3,4,5"><td>Monday – Friday</td><td>8:30am – 5:30pm</td></tr><tr data-d="6"><td>Saturday</td><td>8:30am – 12:00pm</td></tr><tr data-d="0"><td>Sunday</td><td>Closed</td></tr></table>
+        </div>
+        <div class="map"><iframe title="Map: 2125 Franklin Avenue, Waco" loading="lazy" src="https://www.google.com/maps?q=2125+Franklin+Avenue,+Waco,+TX+76701&output=embed"></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><div><b style="font-family:var(--slab);font-weight:400;color:var(--parch);font-size:1.1rem">Legendary Pest Control</b><br>2125 Franklin Avenue, Waco, TX 76701 · Local, family owned</div><div>(254) 399-6637 · legendarypestcontrol@gmail.com<br>© <span id="y"></span> Legendary Pest Control · <em>Concept preview, not the official website.</em></div></div></footer>
+<a class="btn mcall" href="tel:+12543996637">📞 Call Legendary (254) 399-6637</a>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})).getDay();
+document.querySelectorAll('#hrs tr').forEach(r=>{if(r.dataset.d.split(',').includes(String(d)))r.classList.add('today')});
+const P={
+ Roaches:'<path d="M60 22c14 0 24 14 24 36s-10 40-24 40-24-18-24-40 10-36 24-36z" fill="#3a2418"/><path d="M60 26v70" stroke="#eadcbf" stroke-width="2"/><path d="M50 22c-8-8-16-12-26-12M70 22c8-8 16-12 26-12M38 50H18M38 66l-18 8M38 82l-14 14M82 50h20M82 66l18 8M82 82l14 14" stroke="#3a2418" stroke-width="3" fill="none" stroke-linecap="round"/>',
+ Ants:'<circle cx="60" cy="32" r="12" fill="#3a2418"/><ellipse cx="60" cy="58" rx="9" ry="11" fill="#3a2418"/><ellipse cx="60" cy="88" rx="15" ry="19" fill="#3a2418"/><path d="M52 24l-10-14M68 24l10-14M51 54l-20-8M51 62l-22 6M51 68l-16 18M69 54l20-8M69 62l22 6M69 68l16 18" stroke="#3a2418" stroke-width="3" fill="none" stroke-linecap="round"/>',
+ Spiders:'<circle cx="60" cy="48" r="12" fill="#3a2418"/><ellipse cx="60" cy="76" rx="18" ry="20" fill="#3a2418"/><path d="M50 46L26 30 14 44M50 52L22 52 12 66M50 60L26 74 18 92M50 66L34 92 30 108M70 46l24-16 12 14M70 52h28l10 14M70 60l24 14 8 18M70 66l16 26 4 16" stroke="#3a2418" stroke-width="3" fill="none" stroke-linecap="round"/>',
+ Rodents:'<path d="M18 78c4-24 26-36 50-32 16 3 30 14 34 28-10 8-30 10-50 10H22" fill="#3a2418"/><circle cx="76" cy="44" r="10" fill="#3a2418"/><circle cx="92" cy="66" r="3" fill="#eadcbf"/><path d="M20 80c-10 2-14 12-6 20" stroke="#3a2418" stroke-width="3" fill="none" stroke-linecap="round"/>'
+};
+const pic=document.getElementById('pic'),pname=document.getElementById('pname'),poster=document.getElementById('poster'),pk=document.getElementById('picker');
+function show(k){pic.innerHTML=`<svg viewBox="0 0 120 120">${P[k]}</svg>`;pname.textContent=k;poster.classList.remove('got');[...pk.querySelectorAll('button[data-k]')].forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));}
+Object.keys(P).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.dataset.k=k;b.addEventListener('click',()=>show(k));pk.appendChild(b)});
+const go=document.createElement('button');go.className='go';go.textContent='Run \'em out';go.addEventListener('click',()=>poster.classList.add('got'));pk.appendChild(go);
+show('Roaches');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('fn').textContent='Thanks! This is a concept preview, so the form is not connected yet. Please call (254) 399-6637.'});
+</script>
+</body>
+</html>

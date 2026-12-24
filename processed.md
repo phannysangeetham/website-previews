@@ -22,3 +22,8 @@
 | Lanco Plumbing, Inc. | Dickinson, TX (League City area) | 2026-12-23 | https://phannysangeetham.github.io/website-previews/lanco-plumbing/ | Form only |
 | Stoffer's Air Conditioning & Heating | Alvin, TX (Pearland area) | 2026-12-23 | https://phannysangeetham.github.io/website-previews/stoffers-ac/ | Form only |
 | Texas Best Recycling | Alvin, TX (Pearland area) | 2026-12-23 | https://phannysangeetham.github.io/website-previews/texas-best-recycling/ | Yes (info@texasbestrecycling.com) |
+| Brown's Termite & Pest Control | Waco, TX | 2026-12-24 | https://phannysangeetham.github.io/website-previews/browns-termite-pest/ | Yes (contact@brownspestcontrol.net) |
+| Green's Automatic Transmissions | Waco, TX | 2026-12-24 | https://phannysangeetham.github.io/website-previews/greens-transmissions/ | No (phone only) |
+| Cornerstone Plumbing | Waco, TX | 2026-12-24 | https://phannysangeetham.github.io/website-previews/cornerstone-plumbing-waco/ | Yes (cornerstone@cspwaco.com) |
+| Megg's Cafe | Temple, TX | 2026-12-24 | https://phannysangeetham.github.io/website-previews/meggs-cafe-temple/ | Yes (info@meggs-cafe.com) |
+| Legendary Pest Control | Waco, TX | 2026-12-24 | https://phannysangeetham.github.io/website-previews/legendary-pest-control/ | Yes (legendarypestcontrol@gmail.com) |

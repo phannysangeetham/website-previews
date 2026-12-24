@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Green's Automatic Transmissions | Waco, TX since 1963 (Concept Preview)</title>
+<meta name="description" content="Concept redesign for Green's Automatic Transmissions, a second-generation, family owned Waco transmission shop since 1963. 12-month / 12,000-mile warranty on rebuilds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#08120d; --green:#0e2219; --green2:#143126; --green3:#1d4434;
+  --brass:#c9a24a; --brass2:#e6c36f; --chrome:#d4dbd7; --muted:#93a89d; --red:#d6473a;
+  --line:rgba(201,162,74,.2);
+  --disp:"Russo One","Arial Black",Impact,sans-serif; --body:"Manrope","Segoe UI",Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--chrome);font-family:var(--body);font-size:17px;line-height:1.65;overflow-x:hidden}
+a{color:inherit}
+.wrap{width:min(1120px,90vw);margin:0 auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.05;margin:0 0 .5em;color:#fff;letter-spacing:.01em}
+h2{font-size:clamp(2rem,4.2vw,3.2rem)}
+.tag{font-weight:800;font-size:.75rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+.concept{background:var(--brass);color:#14110a;text-align:center;font-weight:700;font-size:.86rem;padding:.5rem 1rem}
+header{position:sticky;top:0;z-index:50;background:rgba(8,18,13,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.75rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo .g{width:42px;height:42px;border-radius:10px;background:linear-gradient(145deg,var(--green3),var(--green));border:1px solid var(--brass);display:grid;place-items:center;font-family:var(--disp);color:var(--brass2);font-size:1.4rem}
+.logo b{font-family:var(--disp);font-weight:400;color:#fff;font-size:1.15rem;display:block;line-height:1}
+.logo small{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.nav nav{display:flex;gap:1.5rem;font-weight:600;font-size:.95rem}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.nav nav a:hover{color:var(--brass2)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--brass);color:#14110a;text-decoration:none;font-weight:800;padding:.75rem 1.25rem;border-radius:8px;border:0;cursor:pointer;font-family:var(--body);font-size:1rem;transition:transform .2s,background .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);background:var(--brass2);box-shadow:0 10px 24px -10px var(--brass)}
+.btn.line{background:transparent;color:#fff;border:1.5px solid var(--line)}
+/* shifter rail */
+.shifter{position:fixed;right:28px;top:50%;transform:translateY(-40%);z-index:40;background:linear-gradient(180deg,#1a1f1c,#0c0f0d);border:1px solid #2b322e;border-radius:40px;padding:18px 10px;box-shadow:inset 0 2px 8px rgba(0,0,0,.8),0 20px 40px -20px #000;width:64px}
+.gate{position:relative;display:flex;flex-direction:column;gap:6px;align-items:center}
+.gate button{all:unset;cursor:pointer;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-family:var(--disp);font-size:1.05rem;color:#5d6b63;position:relative;z-index:2;transition:color .3s}
+.gate button.on{color:#14110a}
+.gate button:focus-visible{outline:2px solid var(--brass2)}
+.knob{position:absolute;left:50%;top:0;width:44px;height:44px;margin-left:-22px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f2d68e,var(--brass) 55%,#8a6a25);box-shadow:0 6px 14px rgba(0,0,0,.6);transition:transform .45s cubic-bezier(.3,1.4,.5,1);z-index:1}
+.shifter .lbl{font-size:.55rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center;margin-top:10px}
+/* hero */
+.hero{min-height:82vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:4rem 0}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(900px 500px at 75% 40%,rgba(29,68,52,.9),transparent 60%),repeating-linear-gradient(90deg,transparent 0 79px,rgba(255,255,255,.025) 79px 80px)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(2.8rem,6.4vw,5.4rem)}
+.hero h1 span{color:var(--brass2)}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:32em}
+.badges{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.5rem 0 2rem}
+.badge{border:1px solid var(--line);background:rgba(201,162,74,.06);border-radius:8px;padding:.5rem .8rem;font-weight:700;font-size:.88rem}
+.badge b{color:var(--brass2)}
+.gear-art{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto}
+.gear-art svg{width:100%;height:100%;overflow:visible}
+.spin{transform-origin:center;transform-box:fill-box;animation:spin 18s linear infinite}
+.spin.rev{animation-direction:reverse;animation-duration:12s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.odo{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);background:#050806;border:1px solid #2b322e;border-radius:8px;padding:.4rem .8rem;font-family:var(--disp);color:var(--brass2);letter-spacing:.2em;font-size:1.3rem;white-space:nowrap}
+.odo small{font-family:var(--body);font-size:.6rem;letter-spacing:.14em;color:var(--muted);display:block;text-align:center}
+/* sections */
+section{padding:5.5rem 0;position:relative}
+.gearmark{font-family:var(--disp);font-size:9rem;line-height:1;color:rgba(201,162,74,.07);position:absolute;right:6vw;top:2rem;pointer-events:none}
+.history{background:var(--green)}
+.hist-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.plate{background:linear-gradient(145deg,#d9dfdb,#9fa9a3);color:#0e1611;border-radius:10px;padding:2rem;box-shadow:inset 0 1px 0 #fff,0 30px 60px -30px #000;position:relative}
+.plate::before,.plate::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(#6b756f,#3a413d);top:12px}
+.plate::before{left:12px}.plate::after{right:12px}
+.plate h3{color:#0e1611;font-size:1.4rem}
+.plate .row{display:flex;justify-content:space-between;gap:1rem;text-align:right;border-top:1px solid rgba(0,0,0,.15);padding:.55rem 0;font-weight:700;font-size:.95rem}
+.plate .row span:first-child{color:#3a4a41;font-weight:600}
+.timeline{display:flex;align-items:center;gap:0;margin:1.5rem 0}
+.timeline div{flex:1;text-align:center;font-weight:700;position:relative;padding-top:1.6rem}
+.timeline div::before{content:"";position:absolute;top:.4rem;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--brass)}
+.timeline div::after{content:"";position:absolute;top:.8rem;left:0;right:0;height:2px;background:var(--line);z-index:-1}
+.timeline small{display:block;color:var(--muted);font-weight:500;font-size:.85rem}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:n}
+.st{background:var(--green);border:1px solid var(--line);border-radius:14px;padding:1.5rem;position:relative;overflow:hidden}
+.st::before{counter-increment:n;content:counter(n);position:absolute;right:-6px;top:-20px;font-family:var(--disp);font-size:6rem;color:rgba(201,162,74,.08)}
+.st h3{font-size:1.15rem}
+.st p{color:var(--muted);margin:0;font-size:.95rem}
+.signs{margin-top:2.5rem;display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+.sign{border:1px dashed var(--line);border-radius:10px;padding:.9rem 1rem;font-weight:700;font-size:.95rem;display:flex;gap:.6rem;align-items:center}
+.sign i{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(214,71,58,.2);flex:0 0 auto;animation:blink 2s infinite}
+@keyframes blink{50%{opacity:.35}}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.svc article{background:linear-gradient(160deg,var(--green2),var(--green));border:1px solid var(--line);border-radius:16px;padding:2rem;position:relative;transition:transform .3s,border-color .3s}
+.svc article:hover{transform:translateY(-4px);border-color:var(--brass)}
+.svc .ic{width:52px;height:52px;border-radius:12px;background:rgba(201,162,74,.12);display:grid;place-items:center;margin-bottom:1rem}
+.svc p{color:var(--muted);margin:0}
+.warranty{margin-top:1.6rem;display:flex;align-items:center;gap:1.5rem;background:var(--brass);color:#14110a;border-radius:16px;padding:1.6rem 2rem;flex-wrap:wrap}
+.warranty strong{font-family:var(--disp);font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:400}
+/* contact */
+.contact{background:var(--green)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+form{background:var(--ink);border:1px solid var(--line);border-radius:16px;padding:2rem}
+label{display:block;font-weight:700;font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+input,select,textarea{width:100%;margin-top:.35rem;background:#0f1813;border:1px solid #26332c;color:#fff;border-radius:8px;padding:.8rem .9rem;font:inherit;font-size:1rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brass);border-color:transparent}
+textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.note{font-size:.85rem;color:var(--muted);min-height:1.2em;margin-top:.7rem}
+.side{display:grid;gap:1rem;align-content:start}
+.box{background:var(--ink);border:1px solid var(--line);border-radius:16px;padding:1.5rem}
+.box a{color:var(--brass2);font-weight:800;text-decoration:none}
+.box p{margin:.3rem 0;color:var(--muted)}
+.map{height:280px;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.5) brightness(.8) hue-rotate(60deg)}
+footer{padding:2.5rem 0 6rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.mcall{display:none;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:60;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,.6)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:1240px){.wrap{width:min(1120px,84vw);margin-left:5vw}}
+@media (max-width:900px){
+  .wrap{width:90vw;margin:0 auto}
+  .nav nav{display:none}
+  .shifter{right:auto;left:50%;top:auto;bottom:84px;transform:translateX(-50%);width:auto;padding:6px 10px;border-radius:30px}
+  .gate{flex-direction:row}
+  .gate button{width:38px;height:38px}
+  .knob{width:38px;height:38px;left:0;top:50%;margin:-19px 0 0 0}
+  .shifter .lbl{display:none}
+  .hero .wrap,.hist-grid,.cgrid{grid-template-columns:1fr}
+  .gear-art{max-width:320px}
+  .steps,.signs{grid-template-columns:1fr 1fr}
+  .svc{grid-template-columns:1fr}
+  .mcall{display:flex}
+  footer{padding-bottom:9rem}
+}
+@media (max-width:520px){
+  .steps,.signs,.two{grid-template-columns:1fr}
+  .logo small{display:none}
+  .nav .btn{padding:.6rem .8rem;font-size:.9rem}
+  section{padding:4rem 0}
+  .gearmark{font-size:6rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for Green's Automatic Transmissions. Not the official website.</div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#park"><span class="g">G</span><span><b>Green's</b><small>Automatic Transmissions · Waco</small></span></a>
+    <nav aria-label="Main"><a href="#reverse">Since 1963</a><a href="#neutral">How it works</a><a href="#drive">Services</a><a href="#low">Contact</a></nav>
+    <a class="btn" href="tel:+12547540163">📞 254-754-0163</a>
+  </div>
+</header>
+
+<aside class="shifter" aria-label="Section shifter">
+  <div class="gate" id="gate">
+    <div class="knob" id="knob"></div>
+    <button data-t="park" aria-label="P: Park, top of page">P</button>
+    <button data-t="reverse" aria-label="R: Reverse, our history">R</button>
+    <button data-t="neutral" aria-label="N: Neutral, how it works">N</button>
+    <button data-t="drive" aria-label="D: Drive, services">D</button>
+    <button data-t="low" aria-label="L: Low, contact">L</button>
+  </div>
+  <div class="lbl" id="glbl">Park</div>
+</aside>
+
+<main>
+<section class="hero" id="park">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="tag">Waco, Texas · Family owned since 1963</div>
+      <h1>Quality auto <span>transmission</span> work.</h1>
+      <p>Superior auto services at reasonable rates. Green's is a second-generation, local, family owned shop that can fix any transmission issue, small or big.</p>
+      <div class="badges">
+        <span class="badge"><b>12 mo / 12,000 mi</b> rebuild warranty</span>
+        <span class="badge">ATRA member</span>
+        <span class="badge"><b>2nd</b> generation</span>
+      </div>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+        <a class="btn" href="tel:+12547540163">Call 254-754-0163</a>
+        <a class="btn line" href="#low">Schedule a diagnostic</a>
+      </div>
+    </div>
+    <div class="gear-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 400 400">
+        <defs><radialGradient id="br" cx=".35" cy=".3"><stop offset="0" stop-color="#f2d68e"/><stop offset=".6" stop-color="#c9a24a"/><stop offset="1" stop-color="#7d5f20"/></radialGradient></defs>
+        <g class="spin"><path id="g1" fill="url(#br)" d=""/></g>
+        <g class="spin rev"><path id="g2" fill="#2a5a45" stroke="#3d7a5f" stroke-width="2" d=""/></g>
+        <circle cx="160" cy="170" r="34" fill="#0e2219" stroke="#7d5f20" stroke-width="4"/>
+        <circle cx="300" cy="275" r="20" fill="#0e2219" stroke="#3d7a5f" stroke-width="3"/>
+      </svg>
+      <div class="odo"><span id="yrs">63</span> YRS<small>Serving Waco since 1963</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="history" id="reverse">
+  <div class="gearmark">R</div>
+  <div class="wrap hist-grid">
+    <div class="reveal">
+      <div class="tag">R · Looking back</div>
+      <h2>Two generations of transmission know-how</h2>
+      <p style="color:var(--muted)">Green's Automatic Transmissions opened in Waco in 1963. Today it's a second-generation, family owned business, with Keith Green carrying on the work. The goal hasn't changed: quality transmission work at reasonable rates, done by people who know these units inside and out.</p>
+      <div class="timeline">
+        <div>1963<small>Green's opens in Waco</small></div>
+        <div>2nd gen<small>Keith Green</small></div>
+        <div id="nowyr">Today<small>Still family owned</small></div>
+      </div>
+    </div>
+    <div class="plate reveal" aria-label="Shop specifications">
+      <h3>SHOP SPEC PLATE</h3>
+      <div class="row"><span>Established</span><span>1963</span></div>
+      <div class="row"><span>Ownership</span><span>Family owned, 2nd generation</span></div>
+      <div class="row"><span>Owner</span><span>Keith Green</span></div>
+      <div class="row"><span>Association</span><span>ATRA member</span></div>
+      <div class="row"><span>Rebuild warranty</span><span>12 months / 12,000 miles</span></div>
+      <div class="row"><span>Location</span><span>Waco, Texas</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="neutral">
+  <div class="gearmark">N</div>
+  <div class="wrap">
+    <div class="reveal"><div class="tag">N · How it works</div><h2>Straight answers, no guesswork</h2></div>
+    <div class="steps reveal">
+      <div class="st"><h3>Call the shop</h3><p>Tell us what the car is doing. 254-754-0163.</p></div>
+      <div class="st"><h3>Diagnose first</h3><p>We find the real problem before anything comes apart.</p></div>
+      <div class="st"><h3>Repair or rebuild</h3><p>We fix what's needed, small or big, and explain your options.</p></div>
+      <div class="st"><h3>Drive covered</h3><p>Rebuilds come with a 12-month or 12,000-mile warranty.</p></div>
+    </div>
+    <div class="reveal" style="margin-top:3rem"><div class="tag">Common warning signs</div></div>
+    <div class="signs reveal">
+      <div class="sign"><i></i>Slipping between gears</div>
+      <div class="sign"><i></i>Delayed or hard shifts</div>
+      <div class="sign"><i></i>Red fluid under the car</div>
+      <div class="sign"><i></i>Trouble starting or moving</div>
+    </div>
+  </div>
+</section>
+
+<section id="drive" style="background:var(--green)">
+  <div class="gearmark">D</div>
+  <div class="wrap">
+    <div class="reveal"><div class="tag">D · Services</div><h2>What we do</h2></div>
+    <div class="svc">
+      <article class="reveal"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e6c36f" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></div><h3>Transmission repairs</h3><p>Shifting problems, leaks, trouble starting or moving. Complete automatic transmission service for issues small or big.</p></article>
+      <article class="reveal"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e6c36f" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></div><h3>Transmission rebuilds</h3><p>Full rebuilds of your automatic transmission, backed by a 12-month or 12,000-mile warranty.</p></article>
+      <article class="reveal"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e6c36f" stroke-width="2"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Diagnostics</h3><p>Find out what's really wrong before you spend money on parts.</p></article>
+      <article class="reveal"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e6c36f" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div><h3>Wheel bearing hub repairs</h3><p>Grinding or humming from a wheel? We repair wheel bearing hubs, too.</p></article>
+    </div>
+    <div class="warranty reveal"><strong>12 MONTHS / 12,000 MILES</strong><span style="font-weight:700">Warranty on transmission rebuilds. Ask us for the details when you call.</span></div>
+  </div>
+</section>
+
+<section class="contact" id="low">
+  <div class="gearmark">L</div>
+  <div class="wrap">
+    <div class="reveal"><div class="tag">L · Get it in</div><h2>Schedule your diagnostic</h2></div>
+    <div class="cgrid">
+      <form id="f" class="reveal" novalidate>
+        <div class="two"><label>Name<input name="n" autocomplete="name"></label><label>Phone<input name="p" type="tel" autocomplete="tel"></label></div>
+        <div class="two"><label>Year / make / model<input name="v" placeholder="2015 Ford F-150"></label>
+        <label>Service<select name="s"><option>Diagnostic</option><option>Transmission repair</option><option>Transmission rebuild</option><option>Wheel bearing hub</option><option>Not sure</option></select></label></div>
+        <label>What's it doing?<textarea name="m" placeholder="Slipping, leaking, delayed shifts..."></textarea></label>
+        <button class="btn" type="submit">Request a call back</button>
+        <div class="note" id="fn" role="status"></div>
+      </form>
+      <div class="side reveal">
+        <div class="box"><div class="tag">Call the shop</div><p><a href="tel:+12547540163" style="font-size:1.6rem">254-754-0163</a></p><p>Call for current hours and directions.</p></div>
+        <div class="box"><div class="tag">Find us</div><p>Green's Automatic Transmissions<br>Waco, Texas</p></div>
+        <div class="map"><iframe title="Map: Green's Automatic Transmissions, Waco" loading="lazy" src="https://www.google.com/maps?q=Green%27s+Automatic+Transmissions+Waco+TX&output=embed"></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><div><b style="font-family:var(--disp);font-weight:400;color:#fff">Green's Automatic Transmissions</b><br>Family owned in Waco since 1963 · ATRA member</div><div>254-754-0163<br>© <span id="cy"></span> Green's Automatic Transmissions · <em>Concept preview, not the official website.</em></div></div></footer>
+<a class="btn mcall" href="tel:+12547540163">📞 Call Green's 254-754-0163</a>
+<script>
+const Y=new Date().getFullYear();document.getElementById('cy').textContent=Y;
+document.getElementById('nowyr').firstChild.textContent=Y+' ';
+// gear paths
+function gear(cx,cy,r,teeth,depth){let d='';const n=teeth*2;for(let i=0;i<=n;i++){const a=i/n*Math.PI*2;const rr=i%2?r:r+depth;const a1=a-Math.PI/n*0.45,a2=a+Math.PI/n*0.45;[a1,a2].forEach((aa,j)=>{const x=cx+rr*Math.cos(aa),y=cy+rr*Math.sin(aa);d+=(i===0&&j===0?'M':'L')+x.toFixed(1)+' '+y.toFixed(1)});}return d+'Z';}
+document.getElementById('g1').setAttribute('d',gear(160,170,118,18,18));
+document.getElementById('g2').setAttribute('d',gear(300,275,70,12,14));
+// years counter
+const yrsEl=document.getElementById('yrs');const target=Y-1963;const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce){yrsEl.textContent=target}else{let v=0;const iv=setInterval(()=>{v++;yrsEl.textContent=String(v).padStart(2,'0');if(v>=target)clearInterval(iv)},28);}
+// shifter
+const ids=['park','reverse','neutral','drive','low'],names=['Park','Reverse','Neutral','Drive','Low'];
+const btns=[...document.querySelectorAll('#gate button')],knob=document.getElementById('knob'),lbl=document.getElementById('glbl');
+function setGear(i){const b=btns[i];const mobile=innerWidth<=900;knob.style.transform=mobile?`translate(${b.offsetLeft}px,0)`:`translate(0,${b.offsetTop}px)`;btns.forEach((x,j)=>x.classList.toggle('on',j===i));lbl.textContent=names[i];}
+btns.forEach((b,i)=>b.addEventListener('click',()=>{document.getElementById(ids[i]).scrollIntoView({behavior:reduce?'auto':'smooth'});setGear(i)}));
+function onScroll(){let cur=0;ids.forEach((id,i)=>{const r=document.getElementById(id).getBoundingClientRect();if(r.top<innerHeight*0.45)cur=i});setGear(cur)}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('fn').textContent='Thanks! This is a concept preview, so the form is not connected yet. Please call 254-754-0163.'});
+</script>
+</body>
+</html>

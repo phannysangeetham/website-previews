@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Cornerstone Plumbing | Waco, TX (Concept Preview)</title>
+<meta name="description" content="Concept redesign for Cornerstone Plumbing in Waco, Texas. Residential, commercial and industrial plumbing, hydro jetting, water heaters and gas lines. Call any time, day or night.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --basalt:#0f1215; --basalt2:#171b20; --slate:#222830; --stone:#2d343d;
+  --lime:#d8cbb0; --lime2:#efe6d3; --water:#3b7dd8; --water2:#7fb2ff; --copper:#c8794a;
+  --text:#e6e1d6; --muted:#9aa1a8; --line:rgba(216,203,176,.14);
+  --sans:"Familjen Grotesk","Helvetica Neue",Arial,sans-serif; --mono:"Spline Sans Mono",ui-monospace,Menlo,monospace;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--basalt);color:var(--text);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+.wrap{width:min(1200px,92vw);margin:0 auto}
+h1,h2,h3{margin:0 0 .5em;line-height:1.05;color:var(--lime2);font-weight:700;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.4vw,3.4rem)}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--water2)}
+.concept{background:var(--lime);color:#15181b;text-align:center;font-weight:700;font-size:.86rem;padding:.5rem 1rem}
+header{position:sticky;top:0;z-index:50;background:rgba(15,18,21,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-weight:700;font-size:1.15rem;color:var(--lime2)}
+.brand i{width:34px;height:34px;display:grid;grid-template-columns:1fr 1fr;gap:3px}
+.brand i span{background:var(--lime);border-radius:2px}
+.brand i span:nth-child(4){background:var(--water)}
+.nav nav{display:flex;gap:1.5rem;font-size:.95rem}
+.nav nav a{text-decoration:none;color:var(--muted)}
+.nav nav a:hover{color:var(--lime2)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--water);color:#fff;font-weight:700;text-decoration:none;padding:.75rem 1.2rem;border-radius:4px;border:0;cursor:pointer;font-family:var(--sans);font-size:1rem;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#4b8ff0}
+.btn.stone{background:var(--lime);color:#15181b}
+.btn.stone:hover{background:var(--lime2)}
+/* hero */
+.hero{padding:4rem 0 3rem}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:stretch}
+.hero h1{font-size:clamp(2.8rem,6.6vw,5.8rem)}
+.hero h1 em{font-style:normal;color:var(--water2)}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:34em}
+.live{display:inline-flex;align-items:center;gap:.6rem;border:1px solid var(--line);border-radius:4px;padding:.45rem .8rem;font-family:var(--mono);font-size:.8rem;margin-bottom:1.4rem}
+.live b{width:9px;height:9px;border-radius:50%;background:#46d17a;box-shadow:0 0 0 0 rgba(70,209,122,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(70,209,122,0)}100%{box-shadow:0 0 0 0 rgba(70,209,122,0)}}
+.cornerstone{background:linear-gradient(150deg,#e4d9c2,#bfb196);color:#2a2620;border-radius:6px;padding:2.2rem 2rem;position:relative;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4),0 30px 60px -30px #000;display:flex;flex-direction:column;justify-content:space-between;min-height:320px;overflow:hidden}
+.cornerstone::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 30%,rgba(0,0,0,.05) 0 2px,transparent 3px) 0 0/22px 22px,radial-gradient(circle at 70% 60%,rgba(0,0,0,.04) 0 1px,transparent 2px) 0 0/13px 13px;pointer-events:none}
+.engrave{font-family:var(--mono);letter-spacing:.3em;text-transform:uppercase;font-size:.8rem;color:#5d5444;text-shadow:0 1px 0 rgba(255,255,255,.5)}
+.cornerstone h2{color:#2a2620;font-size:clamp(1.8rem,3vw,2.5rem);letter-spacing:.04em;text-transform:uppercase;text-shadow:0 1px 0 rgba(255,255,255,.6),0 -1px 0 rgba(0,0,0,.25)}
+.cornerstone .lic{border-top:1px solid rgba(0,0,0,.2);padding-top:1rem;font-family:var(--mono);font-size:.8rem;color:#4a4335}
+/* wall of services */
+section{padding:5rem 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2rem}
+.head p{max-width:30em;color:var(--muted);margin:0}
+.wall{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.brick{background:var(--slate);border:1px solid var(--line);border-radius:3px;padding:1.5rem;position:relative;transition:background .3s,transform .3s;min-height:190px}
+.brick:hover{background:var(--stone);transform:translateY(-3px)}
+.brick .n{font-family:var(--mono);color:var(--copper);font-size:.8rem}
+.brick h3{font-size:1.4rem;margin:.5rem 0}
+.brick p{margin:0;color:var(--muted);font-size:.95rem}
+.w2{grid-column:span 2}.w3{grid-column:span 3}.w4{grid-column:span 4}
+.brick.key{background:var(--water);border-color:transparent}
+.brick.key h3,.brick.key p,.brick.key .n{color:#fff}
+/* before/after */
+.jet{background:var(--basalt2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.jet-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+.ba{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;border:1px solid var(--line);user-select:none;touch-action:pan-y;background:#0b0d10}
+.ba svg{position:absolute;inset:0;width:100%;height:100%}
+.ba .after{clip-path:inset(0 0 0 50%)}
+.ba .handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--lime2);transform:translateX(-50%);pointer-events:none}
+.ba .handle::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:var(--lime2);color:#15181b;display:grid;place-items:center;font-weight:700;font-size:1.2rem;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.ba .tagl,.ba .tagr{position:absolute;top:12px;font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;padding:.3rem .55rem;border-radius:3px;background:rgba(0,0,0,.6);color:#fff}
+.ba .tagl{left:12px}.ba .tagr{right:12px;background:var(--water)}
+.flow{stroke-dasharray:14 18;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-32}}
+/* process */
+.proc{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.proc div{padding:1.8rem 1.5rem;border-right:1px solid var(--line);background:var(--basalt2)}
+.proc div:last-child{border-right:0}
+.proc .mono{display:block;margin-bottom:.8rem;color:var(--copper)}
+.proc h3{font-size:1.2rem}
+.proc p{color:var(--muted);margin:0;font-size:.95rem}
+/* why + area */
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.quote{font-size:clamp(1.5rem,2.8vw,2.2rem);line-height:1.25;color:var(--lime2);font-weight:600;border-left:4px solid var(--water);padding-left:1.4rem;margin:0 0 1.5rem}
+.facts{display:grid;gap:.8rem;margin:0;padding:0;list-style:none}
+.facts li{display:flex;gap:1rem;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:.8rem}
+.facts li span{font-family:var(--mono);font-size:.75rem;color:var(--water2);min-width:7.5em;text-transform:uppercase;letter-spacing:.1em}
+.towns{display:flex;flex-wrap:wrap;gap:.5rem}
+.towns span{border:1px solid var(--line);padding:.4rem .75rem;border-radius:3px;font-size:.92rem;background:var(--basalt2);transition:background .2s,color .2s}
+.towns span:hover,.towns span.hit{background:var(--water);color:#fff}
+.town-check{display:flex;gap:.5rem;margin:1rem 0}
+.town-check input{flex:1}
+/* contact */
+.cgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem}
+form{background:var(--basalt2);border:1px solid var(--line);border-radius:6px;padding:2rem}
+label{display:block;font-size:.85rem;font-weight:600;color:var(--muted);margin-bottom:1rem}
+input,select,textarea{width:100%;margin-top:.35rem;background:var(--basalt);border:1px solid var(--stone);border-radius:4px;color:var(--lime2);padding:.8rem .9rem;font:inherit;font-size:1rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--water);border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fnote{font-size:.85rem;color:var(--muted);min-height:1.2em;margin-top:.7rem}
+.cards{display:grid;gap:1rem;align-content:start}
+.ccard{background:var(--basalt2);border:1px solid var(--line);border-radius:6px;padding:1.4rem}
+.ccard a{color:var(--water2);font-weight:700;text-decoration:none}
+.ccard p{margin:.3rem 0;color:var(--muted)}
+.map{height:260px;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.6) brightness(.85)}
+footer{border-top:1px solid var(--line);padding:2.5rem 0 6rem;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.mcall{display:none;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:60;justify-content:center;box-shadow:0 14px 30px rgba(0,0,0,.6)}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:920px){
+  .nav nav{display:none}
+  .hero-grid,.jet-grid,.why-grid,.cgrid{grid-template-columns:1fr}
+  .wall{grid-template-columns:repeat(2,1fr)}
+  .w2,.w3,.w4{grid-column:span 1}
+  .brick.key{grid-column:span 2}
+  .proc{grid-template-columns:1fr 1fr}
+  .proc div:nth-child(2){border-right:0}
+  .proc div{border-bottom:1px solid var(--line)}
+  .mcall{display:flex}
+}
+@media (max-width:540px){
+  .wall{grid-template-columns:1fr}.brick.key{grid-column:span 1}
+  .proc{grid-template-columns:1fr}.proc div{border-right:0}
+  .two{grid-template-columns:1fr}
+  .nav .btn{padding:.6rem .8rem;font-size:.9rem}
+  section{padding:3.5rem 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for Cornerstone Plumbing. Not the official website.</div>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><i aria-hidden="true"><span></span><span></span><span></span><span></span></i>Cornerstone Plumbing</a>
+    <nav aria-label="Main"><a href="#services">Services</a><a href="#jetting">Hydro jetting</a><a href="#process">Process</a><a href="#area">Service area</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="tel:+12547325918">📞 (254) 732-5918</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <div class="live"><b></b><span id="clock">Open now</span> · we never close</div>
+      <h1>Plumbing solutions based on the <em>actual problem.</em></h1>
+      <p>Residential, commercial and industrial plumbing for Waco and Central Texas. We find the real source of the trouble, so you're not paying for the same fix twice.</p>
+      <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.6rem">
+        <a class="btn" href="tel:+12547325918">Call day or night</a>
+        <a class="btn stone" href="#contact">Request service</a>
+      </div>
+    </div>
+    <div class="cornerstone reveal" aria-label="Company cornerstone">
+      <div class="engrave">Waco · Central Texas</div>
+      <h2>Cornerstone<br>Plumbing</h2>
+      <div class="lic">Master Plumber Justin Foster · M37787<br>Regulated by the Texas State Board of Plumbing Examiners</div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="mono">Services</div><h2>Built block by block</h2></div><p>One local team for everyday leaks, full water heater replacements and the jobs bigger buildings need.</p></div>
+    <div class="wall">
+      <div class="brick w3 reveal"><span class="n">01</span><h3>General plumbing</h3><p>Leaks, damaged piping, fixture problems, low water pressure and slow drains, diagnosed and repaired.</p></div>
+      <div class="brick w3 reveal"><span class="n">02</span><h3>Kitchen &amp; bathroom</h3><p>Faucets, sinks, toilets, showers, tubs, drains and supply lines, plus fixture swaps and remodel work.</p></div>
+      <div class="brick w2 reveal"><span class="n">03</span><h3>Water heaters</h3><p>Repair, maintenance, replacement and new installs for homes and businesses.</p></div>
+      <div class="brick w2 reveal"><span class="n">04</span><h3>Gas lines</h3><p>Repair, replacement and changes for your appliances and equipment.</p></div>
+      <div class="brick w2 reveal"><span class="n">05</span><h3>Video inspection</h3><p>A camera look inside the line, so the fix matches the problem.</p></div>
+      <div class="brick w4 key reveal"><span class="n">06</span><h3>Hydro jetting</h3><p>High-pressure cleaning that clears grease, sludge, scale and buildup from drains and sewer lines, for clogs that keep coming back.</p></div>
+      <div class="brick w2 reveal"><span class="n">07</span><h3>Commercial &amp; industrial</h3><p>Offices, commercial buildings and high-use systems.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="jet" id="jetting">
+  <div class="wrap jet-grid">
+    <div class="reveal">
+      <div class="mono">See the difference</div>
+      <h2>Why hydro jetting beats snaking</h2>
+      <p style="color:var(--muted)">A snake punches a hole through a clog. Hydro jetting scours the pipe wall, so grease, sludge and scale go with it. Drag the slider to compare a buildup-choked line with a jetted one.</p>
+      <a class="btn" href="tel:+12547325918" style="margin-top:.8rem">Ask about hydro jetting</a>
+    </div>
+    <div class="ba reveal" id="ba" aria-label="Before and after comparison of a drain pipe">
+      <svg viewBox="0 0 640 400" aria-hidden="true">
+        <rect width="640" height="400" fill="#14181d"/>
+        <rect x="0" y="110" width="640" height="180" fill="#5a4a3a"/>
+        <rect x="0" y="122" width="640" height="156" fill="#2b2520"/>
+        <path d="M0 122 C60 160 120 150 180 180 S300 170 340 200 S460 190 520 175 S600 165 640 172 L640 278 L0 278 Z" fill="#6b5a3a"/>
+        <path d="M0 278 C80 240 140 250 200 230 S320 240 380 220 S500 236 640 226 L640 278Z" fill="#7d6a44"/>
+        <g fill="#8c7a4f" opacity=".9"><circle cx="90" cy="200" r="16"/><circle cx="260" cy="205" r="20"/><circle cx="420" cy="198" r="14"/><circle cx="560" cy="204" r="18"/></g>
+        <path class="flow" d="M0 205 H640" stroke="#3b7dd8" stroke-width="4" opacity=".35"/>
+      </svg>
+      <svg class="after" id="after" viewBox="0 0 640 400" aria-hidden="true">
+        <rect width="640" height="400" fill="#14181d"/>
+        <rect x="0" y="110" width="640" height="180" fill="#6a6f75"/>
+        <rect x="0" y="122" width="640" height="156" fill="#1a2a3d"/>
+        <rect x="0" y="122" width="640" height="156" fill="url(#shine)"/>
+        <defs><linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb2ff" stop-opacity=".25"/><stop offset=".5" stop-color="#3b7dd8" stop-opacity=".05"/><stop offset="1" stop-color="#7fb2ff" stop-opacity=".2"/></linearGradient></defs>
+        <path class="flow" d="M0 170 H640" stroke="#7fb2ff" stroke-width="5"/>
+        <path class="flow" d="M0 200 H640" stroke="#3b7dd8" stroke-width="8"/>
+        <path class="flow" d="M0 230 H640" stroke="#7fb2ff" stroke-width="5"/>
+      </svg>
+      <span class="tagl">BEFORE · BUILDUP</span><span class="tagr">AFTER · JETTED</span>
+      <div class="handle" id="handle"></div>
+      <input type="range" min="0" max="100" value="50" id="baR" aria-label="Compare before and after">
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="mono">How it works</div><h2>Find it. Fix it. Done.</h2></div></div>
+    <div class="proc reveal">
+      <div><span class="mono">Step 01</span><h3>Call any time</h3><p>Day or night, we pick up: (254) 732-5918.</p></div>
+      <div><span class="mono">Step 02</span><h3>Evaluate the system</h3><p>We look at the whole system, not just the symptom.</p></div>
+      <div><span class="mono">Step 03</span><h3>Fix the real cause</h3><p>Repair or replace what's actually failing.</p></div>
+      <div><span class="mono">Step 04</span><h3>No repeat visits</h3><p>Recurring problems solved at the source.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="area" style="background:var(--basalt2)">
+  <div class="wrap why-grid">
+    <div class="reveal">
+      <div class="mono">Why Cornerstone</div>
+      <p class="quote">Do the job right, at the source, the first time.</p>
+      <ul class="facts">
+        <li><span>Licensed</span>Master Plumber Justin Foster, M37787</li>
+        <li><span>Regulated</span>Texas State Board of Plumbing Examiners</li>
+        <li><span>Availability</span>Day or night, we never close</li>
+        <li><span>Work</span>Residential, commercial &amp; industrial</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <div class="mono">Service area</div>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem)">Do we serve your town?</h2>
+      <div class="town-check"><input id="tq" placeholder="Type your town, e.g. Hewitt" aria-label="Your town"></div>
+      <div class="towns" id="towns"></div>
+      <p id="tmsg" style="color:var(--muted);min-height:1.5em;margin-top:1rem" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="mono">Request service</div><h2>Tell us what's going on</h2></div><p>Send a few details and we'll call you back. For a leak or no water, call now.</p></div>
+    <div class="cgrid">
+      <form id="f" class="reveal" novalidate>
+        <div class="two"><label>Name<input autocomplete="name" name="n"></label><label>Phone<input type="tel" autocomplete="tel" name="p"></label></div>
+        <div class="two"><label>Email<input type="email" autocomplete="email" name="e"></label>
+        <label>Service<select><option>General plumbing</option><option>Kitchen &amp; bathroom</option><option>Water heater</option><option>Gas line</option><option>Hydro jetting</option><option>Video inspection</option><option>Commercial / industrial</option></select></label></div>
+        <label>Message<textarea placeholder="What's happening, and where?"></textarea></label>
+        <button class="btn" type="submit">Send request</button>
+        <div class="fnote" id="fn" role="status"></div>
+      </form>
+      <div class="cards reveal">
+        <div class="ccard"><div class="mono">24/7 phone</div><p><a href="tel:+12547325918" style="font-size:1.5rem">(254) 732-5918</a></p><p>Call any time, day or night.</p></div>
+        <div class="ccard"><div class="mono">Email</div><p><a href="mailto:cornerstone@cspwaco.com">cornerstone@cspwaco.com</a></p></div>
+        <div class="map"><iframe title="Map of Waco, Texas" loading="lazy" src="https://www.google.com/maps?q=Waco,+TX&z=10&output=embed"></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><div><b style="color:var(--lime2)">Cornerstone Plumbing</b> · Waco, Texas<br>Justin Foster, Master Plumber M37787 · Regulated by the Texas State Board of Plumbing Examiners</div><div>(254) 732-5918 · cornerstone@cspwaco.com<br>© <span id="y"></span> Cornerstone Plumbing · <em>Concept preview, not the official website.</em></div></div></footer>
+<a class="btn mcall" href="tel:+12547325918">📞 Call Cornerstone (254) 732-5918</a>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+function tick(){const t=new Date().toLocaleTimeString('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'2-digit'});document.getElementById('clock').textContent='Open now · '+t+' in Waco';}
+tick();setInterval(tick,30000);
+const r=document.getElementById('baR'),a=document.getElementById('after'),h=document.getElementById('handle');
+function upd(){a.style.clipPath=`inset(0 0 0 ${r.value}%)`;h.style.left=r.value+'%'}r.addEventListener('input',upd);upd();
+const towns=["Waco","Hewitt","Woodway","Bellmead","China Spring","Crawford","Valley Mills","Gatesville","Mart","Marlin","Hillsboro","Hubbard","Dawson","Abbott","Whitney","Mexia"];
+const tw=document.getElementById('towns');towns.forEach(t=>{const s=document.createElement('span');s.textContent=t;tw.appendChild(s)});
+document.getElementById('tq').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();let hit=false;[...tw.children].forEach(s=>{const m=q&&s.textContent.toLowerCase().startsWith(q);s.classList.toggle('hit',!!m);if(m)hit=true});document.getElementById('tmsg').textContent=!q?'':hit?'Yes, we serve your area. Call (254) 732-5918.':'Not on our list? Call and ask, we may still be able to help.';});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('fn').textContent='Thanks! This is a concept preview, so the form is not connected yet. Please call (254) 732-5918.'});
+</script>
+</body>
+</html>
