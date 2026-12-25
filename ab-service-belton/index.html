@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A &amp; B Service — Heating &amp; Air Conditioning in Belton, TX (Concept Redesign)</title>
+<meta name="description" content="Concept redesign for A & B Service, family-owned heating and air conditioning in Belton, TX since 1981. Emergency service available 24/7.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f1113; --bg2:#1a1d21; --bg3:#22262b; --line:rgba(236,235,230,.12);
+  --frost:#5bb8e8; --ember:#e8763a; --ink:#ecebe6; --mute:rgba(236,235,230,.7); --dim:rgba(236,235,230,.5);
+  --hdr:68px;
+  --serif:'Gloock',Georgia,serif; --sans:'Hanken Grotesk',system-ui,-apple-system,Segoe UI,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr) + 12px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-999px;top:0;background:var(--frost);color:#0f1113;padding:8px 14px;z-index:999}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:2px solid var(--frost);outline-offset:3px;border-radius:4px}
+
+/* concept banner */
+.concept{background:#e8763a;color:#160b05;font-size:13.5px;font-weight:700;text-align:center;padding:7px 14px;letter-spacing:.01em;position:relative;z-index:60}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:50;height:var(--hdr);display:flex;align-items:center;gap:24px;padding:0 28px;background:rgba(15,17,19,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
+.brand-mark{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:16px;background:conic-gradient(from 200deg,var(--frost) 0 50%,var(--ember) 50% 100%);color:#0f1113;position:relative}
+.brand-mark::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--bg)}
+.brand-mark span{position:relative;z-index:1;color:var(--ink)}
+.brand-name{font-family:var(--serif);font-size:21px;line-height:1}
+.brand-name small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.nav{display:flex;gap:22px;margin-left:auto}
+.nav a{text-decoration:none;font-size:14.5px;font-weight:500;color:var(--mute);position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-2px;height:2px;background:linear-gradient(90deg,var(--frost),var(--ember));transition:right .3s}
+.nav a:hover{color:var(--ink)} .nav a:hover::after{right:0}
+.call{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:15px;padding:10px 18px;border-radius:999px;background:var(--ink);color:#0f1113;white-space:nowrap;transition:transform .2s,box-shadow .2s}
+.call:hover{transform:translateY(-2px);box-shadow:0 8px 24px -8px rgba(91,184,232,.6)}
+.call svg{width:16px;height:16px}
+
+/* emergency strip */
+.ems{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:11px 20px;background:linear-gradient(90deg,#10202b,#1a1d21 45%,#2a160c);border-bottom:1px solid var(--line);font-size:14.5px;text-align:center}
+.ems b{font-weight:700;letter-spacing:.04em}
+.ems a{font-weight:700;color:var(--frost);text-decoration:none;border-bottom:1px solid rgba(91,184,232,.4)}
+.pulse{width:10px;height:10px;border-radius:50%;background:var(--ember);box-shadow:0 0 0 0 rgba(232,118,58,.7);animation:pulse 1.8s infinite;flex-shrink:0}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,118,58,.7)}70%{box-shadow:0 0 0 12px rgba(232,118,58,0)}100%{box-shadow:0 0 0 0 rgba(232,118,58,0)}}
+
+/* split */
+.split{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr)}
+.panel{position:sticky;top:var(--hdr);height:calc(100vh - var(--hdr));overflow:hidden;background:radial-gradient(120% 80% at 20% 10%,#16222b 0,transparent 55%),radial-gradient(100% 70% at 90% 100%,#2a1810 0,transparent 55%),var(--bg2);border-right:1px solid var(--line)}
+.panel::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:48px 48px;opacity:.35;mask-image:radial-gradient(circle at 50% 50%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 30%,transparent 75%)}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px;opacity:0;transform:scale(.96) translateY(14px);transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1);pointer-events:none;text-align:center}
+.scene.on{opacity:1;transform:none}
+.scene-tag{position:absolute;left:28px;bottom:24px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);display:flex;gap:10px;align-items:center}
+.scene-tag i{display:inline-block;width:26px;height:1px;background:var(--dim)}
+.scene-count{position:absolute;right:28px;bottom:24px;font-family:var(--serif);font-size:15px;color:var(--dim)}
+
+/* scene: hero dial */
+.dial{width:min(78%,420px);aspect-ratio:1}
+.dial .needle{transform-origin:200px 200px;animation:sweep 9s ease-in-out infinite alternate}
+@keyframes sweep{from{transform:rotate(-58deg)}to{transform:rotate(58deg)}}
+/* scene: 1981 */
+.year{font-family:var(--serif);font-size:clamp(110px,15vw,230px);line-height:.85;background:linear-gradient(180deg,var(--ink) 20%,rgba(236,235,230,.15));-webkit-background-clip:text;background-clip:text;color:transparent}
+.year-sub{display:flex;gap:18px;align-items:center;margin-top:24px;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.year-sub b{font-family:var(--serif);font-size:44px;letter-spacing:0;color:var(--ember);text-transform:none;font-weight:400}
+.year-sub i{width:1px;height:40px;background:var(--line)}
+/* scene: airflow */
+.flow{width:92%;max-width:520px}
+.flow path{fill:none;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:14 22;animation:flow 2.6s linear infinite}
+.flow path:nth-child(2n){animation-duration:3.4s}
+.flow path:nth-child(3n){animation-duration:2.1s}
+@keyframes flow{to{stroke-dashoffset:-144}}
+.scene h3{font-size:clamp(28px,3vw,40px);margin-top:22px}
+.scene p.s{color:var(--mute);max-width:360px;margin:10px auto 0;font-size:15px}
+/* scene: season */
+.season-orb{width:min(60%,300px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;position:relative;transition:background .8s, box-shadow .8s;background:radial-gradient(circle at 40% 35%,#9fd8f6,#5bb8e8 40%,#14374b 100%);box-shadow:0 0 90px -10px rgba(91,184,232,.6)}
+body.winter .season-orb{background:radial-gradient(circle at 40% 35%,#ffc39d,#e8763a 40%,#4b1e0b 100%);box-shadow:0 0 90px -10px rgba(232,118,58,.65)}
+.season-orb svg{width:46%;height:46%;position:absolute;transition:opacity .6s,transform .8s}
+.season-orb .sn{opacity:0;transform:rotate(-90deg) scale(.6)}
+body.winter .season-orb .sn{opacity:1;transform:none}
+body.winter .season-orb .su{opacity:0;transform:rotate(90deg) scale(.6)}
+.season-word{font-family:var(--serif);font-size:clamp(46px,5.5vw,80px);margin-top:30px;line-height:1}
+.season-word span{transition:color .6s}
+/* scene: diagram */
+.diagram{width:94%;max-width:540px}
+.diagram .part{transition:opacity .4s}
+.diagram .part *{transition:stroke .4s,fill .4s,filter .4s}
+.diagram.focus .part{opacity:.28}
+.diagram.focus .part.on{opacity:1}
+.diagram .part.on .hl{stroke:var(--frost);filter:drop-shadow(0 0 6px rgba(91,184,232,.8))}
+.diagram .part.on.warm .hl{stroke:var(--ember);filter:drop-shadow(0 0 6px rgba(232,118,58,.8))}
+.diagram text{font-family:var(--sans);font-size:10px;fill:var(--mute);letter-spacing:.06em}
+.diagram .fan{transform-box:fill-box;transform-origin:center;animation:spin 2.4s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* scene: shield */
+.shield{width:min(55%,260px)}
+.shield .ring{transform-origin:100px 100px;animation:spin 30s linear infinite}
+/* scene: phone */
+.bigphone{font-family:var(--serif);font-size:clamp(40px,4.6vw,68px);line-height:1;text-decoration:none;background:linear-gradient(90deg,var(--frost),var(--ink) 50%,var(--ember));-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* right content */
+.content{min-width:0}
+.sec{padding:110px clamp(24px,5vw,80px);border-bottom:1px solid var(--line);position:relative}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--frost);margin-bottom:22px}
+.eyebrow::before{content:"";width:28px;height:2px;background:linear-gradient(90deg,var(--frost),var(--ember))}
+.eyebrow.warm{color:var(--ember)}
+h2{font-size:clamp(36px,4.2vw,58px);margin-bottom:22px}
+h2 em{font-style:italic;color:var(--frost)} h2 em.w{color:var(--ember)}
+.lead{font-size:19px;color:var(--mute);max-width:620px}
+
+/* hero */
+.hero{padding-top:90px;padding-bottom:90px;min-height:calc(100vh - var(--hdr) - 44px);display:flex;flex-direction:column;justify-content:center}
+.hero h1{font-size:clamp(46px,5.6vw,84px);margin-bottom:26px}
+.hero h1 .c{color:var(--frost)} .hero h1 .w{color:var(--ember)}
+.hero .lead{font-size:20px}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:var(--sans);transition:transform .2s,box-shadow .25s,background .25s,border-color .25s}
+.btn-hot{background:linear-gradient(135deg,#f08a50,var(--ember));color:#1a0b03;box-shadow:0 10px 30px -12px rgba(232,118,58,.8)}
+.btn-hot:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(232,118,58,.9)}
+.btn-ghost{border-color:rgba(236,235,230,.3);color:var(--ink);background:transparent}
+.btn-ghost:hover{border-color:var(--frost);background:rgba(91,184,232,.08);transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:44px}
+.chip{font-size:13.5px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.02);color:var(--mute);display:inline-flex;gap:8px;align-items:center}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--frost)}
+.chip:nth-child(2n) i{background:var(--ember)}
+
+/* season switch */
+.season{background:linear-gradient(180deg,rgba(91,184,232,.05),transparent 40%)}
+body.winter .season{background:linear-gradient(180deg,rgba(232,118,58,.07),transparent 40%)}
+.switch{margin:34px 0 26px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:16px}
+.switch button{background:none;border:1px solid var(--line);color:var(--mute);font-family:var(--sans);font-weight:700;font-size:14px;padding:9px 14px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:all .3s}
+.switch button[aria-pressed="true"].sb{color:#0f1113;background:var(--frost);border-color:var(--frost)}
+.switch button[aria-pressed="true"].wb{color:#1a0b03;background:var(--ember);border-color:var(--ember)}
+.switch button svg{width:16px;height:16px}
+.range{-webkit-appearance:none;appearance:none;width:100%;height:12px;border-radius:999px;background:linear-gradient(90deg,var(--frost),#2a2e33 50%,var(--ember));outline:none;cursor:pointer;margin:0}
+.range::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;border-radius:50%;background:var(--ink);border:5px solid var(--frost);box-shadow:0 4px 18px rgba(0,0,0,.5);transition:border-color .4s}
+.range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--ink);border:5px solid var(--frost)}
+body.winter .range::-webkit-slider-thumb{border-color:var(--ember)}
+body.winter .range::-moz-range-thumb{border-color:var(--ember)}
+.range:focus-visible{outline:2px solid var(--ink);outline-offset:6px}
+.house-wrap{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#0b0d0f}
+.house-wrap svg{display:block;width:100%;height:auto}
+.house-wrap canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.house-badge{position:absolute;top:14px;left:14px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:rgba(15,17,19,.75);border:1px solid var(--line);color:var(--frost);transition:color .5s}
+body.winter .house-badge{color:var(--ember)}
+.sky-s,.sky-w,.sun,.moon{transition:opacity .9s}
+.sky-w,.moon{opacity:0}
+body.winter .sky-w,body.winter .moon{opacity:1}
+body.winter .sky-s,body.winter .sun{opacity:0}
+.duct-glow{transition:stroke .8s}
+.sun-rays{transform-origin:84px 70px;animation:spin 40s linear infinite}
+.swap{display:grid;margin-top:30px}
+.swap>div{grid-area:1/1;transition:opacity .5s,transform .5s}
+.swap .w{opacity:0;transform:translateY(10px);visibility:hidden}
+body.winter .swap .w{opacity:1;transform:none;visibility:visible}
+body.winter .swap .s{opacity:0;transform:translateY(-10px);visibility:hidden}
+.swap h3{font-size:30px;margin-bottom:10px}
+.swap ul{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.swap li{padding:12px 14px;border-radius:12px;background:var(--bg2);border:1px solid var(--line);font-weight:600;font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.swap li::before{content:"";width:8px;height:8px;border-radius:50%;margin-top:8px;flex-shrink:0;background:var(--frost)}
+.swap .w li::before{background:var(--ember)}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:40px}
+.svc{padding:22px 22px 20px;border-radius:16px;background:var(--bg2);border:1px solid var(--line);position:relative;overflow:hidden;transition:transform .3s,border-color .3s}
+.svc::before{content:"";position:absolute;inset:0;background:radial-gradient(400px 140px at var(--mx,50%) 0,rgba(91,184,232,.14),transparent 70%);opacity:0;transition:opacity .3s}
+.svc:nth-child(2n)::before{background:radial-gradient(400px 140px at var(--mx,50%) 0,rgba(232,118,58,.14),transparent 70%)}
+.svc:hover{transform:translateY(-3px);border-color:rgba(236,235,230,.25)}
+.svc:hover::before{opacity:1}
+.svc .n{font-family:var(--serif);font-size:14px;color:var(--dim);position:relative}
+.svc h3{font-family:var(--sans);font-weight:700;font-size:18px;margin:8px 0 6px;line-height:1.3;position:relative}
+.svc p{color:var(--mute);font-size:15px;margin:0;position:relative}
+.svc.feat{grid-column:span 2;background:linear-gradient(120deg,#15232c,#1a1d21 50%,#2a1a11);display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.svc.feat h3{font-family:var(--serif);font-weight:400;font-size:28px}
+
+/* systems guide */
+.sys-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:36px}
+.sys-btn{text-align:left;background:var(--bg2);border:1px solid var(--line);color:var(--ink);font-family:var(--sans);font-size:15.5px;font-weight:600;padding:15px 16px;border-radius:14px;cursor:pointer;display:flex;align-items:center;gap:12px;transition:all .25s}
+.sys-btn svg{width:22px;height:22px;flex-shrink:0;color:var(--frost)}
+.sys-btn:hover{border-color:rgba(91,184,232,.5);transform:translateX(3px)}
+.sys-btn[aria-pressed="true"]{background:linear-gradient(120deg,rgba(91,184,232,.18),rgba(232,118,58,.12));border-color:var(--frost)}
+.sys-card{margin-top:20px;padding:26px;border-radius:18px;background:var(--bg3);border:1px solid var(--line);min-height:170px}
+.sys-card h3{font-size:30px;margin-bottom:8px}
+.sys-card .tags{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.sys-card .tags span{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:6px;background:rgba(91,184,232,.12);color:var(--frost)}
+.sys-card .tags span.w{background:rgba(232,118,58,.12);color:var(--ember)}
+.sys-card p{color:var(--mute)}
+.mini-diagram{display:none}
+.arco{margin-top:26px;display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:14px;border:1px dashed rgba(236,235,230,.22);color:var(--mute);font-size:15.5px}
+.arco b{color:var(--ink)}
+.arco svg{width:34px;height:34px;flex-shrink:0}
+
+/* story / milestones */
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:36px 0}
+.fact{padding:20px;border-radius:16px;background:var(--bg2);border:1px solid var(--line)}
+.fact svg{width:28px;height:28px;color:var(--ember);margin-bottom:10px}
+.fact b{display:block;font-size:16.5px;margin-bottom:4px}
+.fact span{font-size:14.5px;color:var(--mute)}
+.mile{position:relative;display:grid;grid-template-columns:1fr 1fr;margin-top:40px;border-top:2px solid transparent;border-image:linear-gradient(90deg,var(--frost),var(--ember)) 1}
+.mile div{padding:26px 10px 0 0;position:relative}
+.mile div::before{content:"";position:absolute;top:-9px;left:0;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--frost)}
+.mile div:last-child::before{border-color:var(--ember)}
+.mile strong{font-family:var(--serif);font-weight:400;font-size:52px;display:block;line-height:1}
+.mile div:last-child strong{color:var(--ember)}
+.mile span{color:var(--mute);font-size:15px}
+blockquote{margin:44px 0 0;padding:0 0 0 22px;border-left:3px solid var(--ember);font-family:var(--serif);font-size:clamp(26px,2.6vw,34px);line-height:1.2}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:40px 0 0;counter-reset:s;display:grid;gap:0}
+.steps li{counter-increment:s;display:grid;grid-template-columns:72px 1fr;gap:18px;padding:24px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps li::before{content:"0" counter(s);font-family:var(--serif);font-size:44px;line-height:1;background:linear-gradient(180deg,var(--frost),var(--ember));-webkit-background-clip:text;background-clip:text;color:transparent}
+.steps b{display:block;font-size:19px;margin-bottom:4px}
+.steps span{color:var(--mute);font-size:15.5px}
+
+/* care */
+.care-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;margin-top:38px}
+.care{padding:28px;border-radius:20px;border:1px solid var(--line);background:var(--bg2)}
+.care.ag{background:linear-gradient(160deg,#132430,#1a1d21 60%)}
+.care.fin{background:linear-gradient(160deg,#2b170c,#1a1d21 60%)}
+.care h3{font-size:30px;margin-bottom:10px}
+.care ul{padding:0;margin:16px 0 22px;list-style:none}
+.care li{padding:8px 0 8px 28px;position:relative;color:var(--mute);font-size:15.5px;border-bottom:1px solid var(--line)}
+.care li::before{content:"";position:absolute;left:0;top:15px;width:14px;height:8px;border-left:2px solid var(--frost);border-bottom:2px solid var(--frost);transform:rotate(-45deg)}
+.care.fin li::before{border-color:var(--ember)}
+.care .big{font-family:var(--serif);font-size:24px;line-height:1.25;margin:8px 0 20px}
+
+/* area */
+.towns{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0}
+.town{padding:14px 22px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);font-family:var(--serif);font-size:26px;display:flex;align-items:center;gap:12px}
+.town i{width:10px;height:10px;border-radius:50%;background:var(--frost);box-shadow:0 0 12px var(--frost)}
+.town:nth-child(2) i{background:var(--ember);box-shadow:0 0 12px var(--ember)}
+.map{border-radius:20px;overflow:hidden;border:1px solid var(--line);aspect-ratio:16/9;background:var(--bg2)}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:invert(.9) hue-rotate(180deg) saturate(.6) brightness(.9)}
+
+/* form */
+.form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px;padding:30px;border-radius:22px;background:var(--bg2);border:1px solid var(--line)}
+.form .full{grid-column:1/-1}
+.form label{display:block;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:7px}
+.form input,.form select,.form textarea{width:100%;background:#121417;border:1px solid rgba(236,235,230,.16);color:var(--ink);font:inherit;font-size:16px;padding:13px 14px;border-radius:12px;transition:border-color .2s,box-shadow .2s}
+.form select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),linear-gradient(135deg,var(--mute) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
+.form input:focus,.form select:focus,.form textarea:focus{outline:none;border-color:var(--frost);box-shadow:0 0 0 3px rgba(91,184,232,.2)}
+.form textarea{min-height:120px;resize:vertical}
+.form .btn{justify-self:start}
+.form-note{font-size:14px;color:var(--dim);margin:0;align-self:center}
+.form-msg{grid-column:1/-1;display:none;padding:16px 18px;border-radius:12px;background:rgba(91,184,232,.1);border:1px solid rgba(91,184,232,.45);font-weight:600}
+.form-msg.show{display:block}
+.form-msg a{color:var(--frost)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:34px 0 26px}
+.ci{padding:20px 22px;border-radius:16px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;display:block;transition:border-color .25s,transform .25s;min-width:0}
+a.ci:hover{border-color:var(--frost);transform:translateY(-2px)}
+.ci small{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);font-weight:700;margin-bottom:6px}
+.ci b{font-size:18px;overflow-wrap:anywhere}
+
+/* footer */
+footer{padding:60px clamp(24px,5vw,80px) 40px;background:#0b0c0e;border-top:1px solid var(--line)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px}
+.foot h3{font-size:30px}
+.foot p{color:var(--mute);font-size:15px;margin:8px 0 0}
+.foot nav{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start}
+.foot nav a{color:var(--mute);text-decoration:none;font-size:15px}
+.foot nav a:hover{color:var(--ink)}
+.credit{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--dim);display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+.mcall{display:none}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1100px){
+  .nav{display:none}
+  .hdr .call{margin-left:auto}
+  .svc-grid,.sys-list{grid-template-columns:1fr}
+  .svc.feat{grid-column:auto}
+  .care-grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .split{display:block}
+  .panel{position:relative;top:0;height:340px;border-right:0;border-bottom:1px solid var(--line)}
+  .scene:not([data-scene="hero"]){display:none}
+  .scene[data-scene="hero"]{opacity:1;transform:none}
+  .scene-tag,.scene-count{display:none}
+  .dial{width:min(70%,280px)}
+  .mini-diagram{display:block;margin-top:20px;padding:12px;border-radius:18px;background:var(--bg2);border:1px solid var(--line)}
+  .hero{min-height:0;padding-top:60px}
+  .sec{padding:76px 22px}
+}
+@media (max-width:760px){
+  body{font-size:16px;padding-bottom:76px}
+  .hdr{padding:0 16px;gap:12px}
+  .brand-name small{display:none}
+  .hdr .call{padding:9px 14px;font-size:14px}
+  .hdr .call .lbl{display:none}
+  .ems{font-size:13.5px;gap:8px}
+  .switch{grid-template-columns:1fr 1fr;gap:12px}
+  .switch .range{grid-column:1/-1;grid-row:1}
+  .switch .wb{justify-self:end}
+  .swap ul{grid-template-columns:1fr}
+  .form{grid-template-columns:1fr;padding:20px}
+  .contact-grid{grid-template-columns:1fr}
+  .mile strong{font-size:40px}
+  .town{font-size:21px}
+  .mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:80;justify-content:center;align-items:center;gap:10px;padding:16px;border-radius:999px;background:linear-gradient(135deg,#f08a50,var(--ember));color:#1a0b03;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 12px 30px -8px rgba(0,0,0,.7)}
+  .mcall svg{width:20px;height:20px}
+}
+@media (max-width:420px){
+  .brand-name{font-size:18px}
+  .hero h1{font-size:44px}
+  h2{font-size:34px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept redesign prepared for A &amp; B Service. Not the official website.</div>
+
+<header class="hdr">
+  <a class="brand" href="#top" aria-label="A &amp; B Service home">
+    <span class="brand-mark" aria-hidden="true"><span>AB</span></span>
+    <span class="brand-name">A &amp; B Service<small>Heating &amp; Air · Belton, TX</small></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#season">Seasons</a>
+    <a href="#services">Services</a>
+    <a href="#systems">Systems</a>
+    <a href="#story">Our story</a>
+    <a href="#care">Agreements</a>
+    <a href="#estimate">Free estimate</a>
+  </nav>
+  <a class="call" href="tel:+12547732854" aria-label="Call A &amp; B Service at 254-773-2854">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+    <span class="lbl">254-773-2854</span>
+  </a>
+</header>
+
+<div class="ems" role="region" aria-label="Emergency service">
+  <span class="pulse" aria-hidden="true"></span>
+  <span><b>24/7 EMERGENCY A/C &amp; HEATING</b> — Emergency service available 24/7, any day of the year.</span>
+  <a href="tel:+12547732854">Call 254-773-2854</a>
+</div>
+
+<div class="split" id="top">
+  <!-- Sticky visual panel -->
+  <aside class="panel" aria-hidden="true">
+    <div class="scene on" data-scene="hero">
+      <svg class="dial" viewBox="0 0 400 400">
+        <defs>
+          <linearGradient id="gArc" x1="0" x2="1"><stop offset="0" stop-color="#5bb8e8"/><stop offset=".5" stop-color="#ecebe6" stop-opacity=".6"/><stop offset="1" stop-color="#e8763a"/></linearGradient>
+          <radialGradient id="gCore" cx=".5" cy=".4"><stop offset="0" stop-color="#262a30"/><stop offset="1" stop-color="#121417"/></radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="186" fill="none" stroke="rgba(236,235,230,.08)" stroke-width="2"/>
+        <path d="M62 290 A150 150 0 1 1 338 290" fill="none" stroke="url(#gArc)" stroke-width="16" stroke-linecap="round"/>
+        <g stroke="rgba(236,235,230,.35)" stroke-width="2">
+          <line x1="200" y1="28" x2="200" y2="42"/><line x1="78" y1="78" x2="88" y2="88"/><line x1="322" y1="78" x2="312" y2="88"/><line x1="28" y1="200" x2="42" y2="200"/><line x1="372" y1="200" x2="358" y2="200"/>
+        </g>
+        <circle cx="200" cy="200" r="118" fill="url(#gCore)" stroke="rgba(236,235,230,.12)"/>
+        <g class="needle"><line x1="200" y1="200" x2="200" y2="70" stroke="#ecebe6" stroke-width="3" stroke-linecap="round"/><circle cx="200" cy="200" r="9" fill="#ecebe6"/></g>
+        <text x="200" y="196" text-anchor="middle" font-family="Gloock,serif" font-size="58" fill="#ecebe6">A&amp;B</text>
+        <text x="200" y="232" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-size="13" letter-spacing="4" fill="rgba(236,235,230,.6)">SINCE 1981</text>
+        <text x="74" y="330" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#5bb8e8">COOL</text>
+        <text x="326" y="330" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#e8763a">HEAT</text>
+      </svg>
+      <h3>Belton &amp; Temple comfort</h3>
+      <p class="s">Family owned and operated heating &amp; air conditioning.</p>
+      <span class="scene-tag"><i></i>Welcome</span><span class="scene-count">01</span>
+    </div>
+
+    <div class="scene" data-scene="season">
+      <div class="season-orb">
+        <svg class="su" viewBox="0 0 48 48" fill="none" stroke="#0f1113" stroke-width="3" stroke-linecap="round"><circle cx="24" cy="24" r="9"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6M9.9 9.9l4.2 4.2M33.9 33.9l4.2 4.2M9.9 38.1l4.2-4.2M33.9 14.1l4.2-4.2"/></svg>
+        <svg class="sn" viewBox="0 0 48 48" fill="none" stroke="#1a0b03" stroke-width="3" stroke-linecap="round"><path d="M24 4v40M6.7 14l34.6 20M6.7 34l34.6-20M18 6l6 5 6-5M18 42l6-5 6 5"/></svg>
+      </div>
+      <div class="season-word"><span class="sw-txt">Keep it cool.</span></div>
+      <p class="s sw-sub">Texas summer — A/C service, repair &amp; replacement.</p>
+      <span class="scene-tag"><i></i>Season switch</span><span class="scene-count">02</span>
+    </div>
+
+    <div class="scene" data-scene="services">
+      <svg class="flow" viewBox="0 0 520 300">
+        <defs><linearGradient id="gFlow" x1="0" x2="1"><stop offset="0" stop-color="#5bb8e8"/><stop offset="1" stop-color="#e8763a"/></linearGradient></defs>
+        <rect x="10" y="110" width="60" height="80" rx="10" fill="#22262b" stroke="rgba(236,235,230,.25)"/>
+        <g stroke="rgba(236,235,230,.35)" stroke-width="2"><line x1="20" y1="126" x2="60" y2="126"/><line x1="20" y1="140" x2="60" y2="140"/><line x1="20" y1="154" x2="60" y2="154"/><line x1="20" y1="168" x2="60" y2="168"/></g>
+        <g stroke="url(#gFlow)">
+          <path d="M72 120 C160 60, 240 60, 320 110 S 460 150, 510 90"/>
+          <path d="M72 135 C170 100, 250 120, 330 130 S 450 120, 510 130"/>
+          <path d="M72 150 C180 150, 260 150, 340 150 S 450 160, 510 150"/>
+          <path d="M72 165 C170 200, 250 180, 330 170 S 450 180, 510 170"/>
+          <path d="M72 180 C160 240, 240 240, 320 190 S 460 150, 510 210"/>
+          <path d="M72 128 C200 20, 300 40, 400 70 S 480 60, 510 40" opacity=".5"/>
+          <path d="M72 172 C200 280, 300 260, 400 230 S 480 240, 510 260" opacity=".5"/>
+        </g>
+      </svg>
+      <h3>Repair. Replace. Tune up.</h3>
+      <p class="s">Every service A &amp; B offers, from emergency calls to new construction.</p>
+      <span class="scene-tag"><i></i>Services</span><span class="scene-count">03</span>
+    </div>
+
+    <div class="scene" data-scene="systems">
+      <svg class="diagram focus" id="diagram" viewBox="0 0 420 360" role="img" aria-label="Comfort system diagram">
+        <!-- ground -->
+        <line x1="0" y1="330" x2="420" y2="330" stroke="rgba(236,235,230,.25)" stroke-width="2"/>
+        <!-- house shell (always visible) -->
+        <g fill="none" stroke="rgba(236,235,230,.4)" stroke-width="2">
+          <path d="M46 172 L158 92 L270 172"/>
+          <rect x="60" y="172" width="196" height="158"/>
+          <line x1="158" y1="172" x2="158" y2="330" stroke-dasharray="4 5" opacity=".6"/>
+        </g>
+        <!-- ducts -->
+        <g class="part" data-part="ducts">
+          <path class="hl" d="M88 222 V160 H230 M110 160 V172 M205 160 V172" fill="none" stroke="rgba(236,235,230,.55)" stroke-width="7" stroke-linejoin="round"/>
+          <text x="150" y="150" text-anchor="middle">DUCTWORK</text>
+        </g>
+        <!-- furnace / air handler -->
+        <g class="part" data-part="furnace">
+          <rect class="hl" x="70" y="246" width="38" height="82" rx="3" fill="#22262b" stroke="rgba(236,235,230,.55)" stroke-width="2"/>
+          <g stroke="rgba(236,235,230,.35)"><line x1="76" y1="262" x2="102" y2="262"/><line x1="76" y1="270" x2="102" y2="270"/><line x1="76" y1="278" x2="102" y2="278"/></g>
+          <text x="89" y="345" text-anchor="middle">AIR HANDLER</text>
+        </g>
+        <!-- IAQ module -->
+        <g class="part" data-part="iaq">
+          <rect class="hl" x="70" y="224" width="38" height="20" rx="3" fill="#1a1d21" stroke="rgba(236,235,230,.55)" stroke-width="2"/>
+          <text x="40" y="238" text-anchor="end">IAQ</text>
+        </g>
+        <!-- water heater -->
+        <g class="part" data-part="water">
+          <rect class="hl" x="118" y="276" width="28" height="52" rx="12" fill="#22262b" stroke="rgba(236,235,230,.55)" stroke-width="2"/>
+          <text x="132" y="304" text-anchor="middle" font-size="8">WH</text>
+        </g>
+        <!-- thermostat -->
+        <g class="part" data-part="thermo">
+          <rect class="hl" x="168" y="236" width="16" height="22" rx="3" fill="#1a1d21" stroke="rgba(236,235,230,.55)" stroke-width="2"/>
+          <circle cx="176" cy="245" r="3" fill="rgba(236,235,230,.6)"/>
+          <text x="176" y="230" text-anchor="middle" font-size="8">THERMOSTAT</text>
+        </g>
+        <!-- ductless -->
+        <g class="part" data-part="ductless">
+          <rect class="hl" x="196" y="186" width="52" height="16" rx="6" fill="#22262b" stroke="rgba(236,235,230,.55)" stroke-width="2"/>
+          <line x1="202" y1="198" x2="242" y2="198" stroke="rgba(236,235,230,.35)"/>
+          <text x="222" y="216" text-anchor="middle" font-size="8">DUCTLESS</text>
+        </g>
+        <!-- portable -->
+        <g class="part" data-part="portable">
+          <rect class="hl" x="212" y="290" width="26" height="38" rx="4" fill="#22262b" stroke="rgba(236,235,230,.55)" stroke-width="2"/>
+          <line x1="216" y1="298" x2="234" y2="298" stroke="rgba(236,235,230,.35)"/>
+          <text x="220" y="345" text-anchor="middle">PORTABLE</text>
+        </g>
+        <!-- outdoor unit + line set -->
+        <g class="part" data-part="outdoor">
+          <path class="hl" d="M108 300 H150 V320 H274" fill="none" stroke="rgba(236,235,230,.4)" stroke-width="2" stroke-dasharray="3 3"/>
+          <rect class="hl" x="270" y="280" width="54" height="48" rx="4" fill="#22262b" stroke="rgba(236,235,230,.55)" stroke-width="2"/>
+          <circle cx="297" cy="304" r="15" fill="none" stroke="rgba(236,235,230,.3)"/>
+          <g class="fan"><path d="M297 292 L300 304 L297 316 L294 304 Z M285 304 L297 301 L309 304 L297 307 Z" fill="rgba(236,235,230,.55)"/></g>
+          <text x="306" y="345" text-anchor="middle">OUTDOOR UNIT</text>
+        </g>
+        <!-- commercial -->
+        <g class="part" data-part="commercial">
+          <rect x="340" y="220" width="70" height="110" fill="none" stroke="rgba(236,235,230,.4)" stroke-width="2"/>
+          <g stroke="rgba(236,235,230,.2)"><line x1="350" y1="240" x2="400" y2="240"/><line x1="350" y1="260" x2="400" y2="260"/><line x1="350" y1="280" x2="400" y2="280"/></g>
+          <rect class="hl" x="350" y="200" width="50" height="20" rx="3" fill="#22262b" stroke="rgba(236,235,230,.55)" stroke-width="2"/>
+          <text x="375" y="192" text-anchor="middle">COMMERCIAL</text>
+        </g>
+        <text x="158" y="80" text-anchor="middle" font-size="11" fill="#ecebe6" id="diagLabel">CENTRAL AIR CONDITIONING</text>
+      </svg>
+      <span class="scene-tag"><i></i>Comfort systems</span><span class="scene-count">04</span>
+    </div>
+
+    <div class="scene" data-scene="story">
+      <div class="year">1981</div>
+      <div class="year-sub"><span>Since</span><i></i><b>40+</b><span>years</span></div>
+      <p class="s" style="margin-top:22px">Family owned and operated in Belton, TX.</p>
+      <span class="scene-tag"><i></i>Our story</span><span class="scene-count">05</span>
+    </div>
+
+    <div class="scene" data-scene="process">
+      <svg class="shield" viewBox="0 0 200 200">
+        <defs><linearGradient id="gSh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5bb8e8"/><stop offset="1" stop-color="#e8763a"/></linearGradient></defs>
+        <g class="ring"><circle cx="100" cy="100" r="92" fill="none" stroke="url(#gSh)" stroke-width="2" stroke-dasharray="4 10"/></g>
+        <path d="M100 36 L152 56 V100 C152 132 128 152 100 164 C72 152 48 132 48 100 V56 Z" fill="#22262b" stroke="url(#gSh)" stroke-width="4"/>
+        <path d="M76 100 L94 118 L126 84" fill="none" stroke="#ecebe6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <h3>100% Satisfaction Guarantee!</h3>
+      <p class="s">Upfront pricing and warranty protection on the work.</p>
+      <span class="scene-tag"><i></i>How it works</span><span class="scene-count">06</span>
+    </div>
+
+    <div class="scene" data-scene="care">
+      <svg class="shield" viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="80" fill="none" stroke="rgba(236,235,230,.1)" stroke-width="14"/>
+        <g class="ring"><circle cx="100" cy="100" r="80" fill="none" stroke="url(#gSh)" stroke-width="14" stroke-linecap="round" stroke-dasharray="300 503" transform="rotate(-90 100 100)"/></g>
+        <path d="M84 84 l-14 -14 m 60 0 l -14 14 M100 70 v -12" stroke="rgba(236,235,230,.4)" stroke-width="3" stroke-linecap="round"/>
+        <path d="M82 118 a24 24 0 0 1 36 -30" fill="none" stroke="#ecebe6" stroke-width="6" stroke-linecap="round"/>
+        <path d="M118 74 l2 16 -16 0" fill="none" stroke="#ecebe6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="100" y="146" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="rgba(236,235,230,.7)">TUNE-UP</text>
+      </svg>
+      <h3>Stay ahead of the season</h3>
+      <p class="s">Maintenance &amp; service agreements, plus financing options.</p>
+      <span class="scene-tag"><i></i>Agreements &amp; financing</span><span class="scene-count">07</span>
+    </div>
+
+    <div class="scene" data-scene="contact">
+      <p class="s" style="text-transform:uppercase;letter-spacing:.2em;font-size:12px;margin-bottom:18px">Call any time — 24/7 emergency service</p>
+      <span class="bigphone">254-773-2854</span>
+      <p class="s" style="margin-top:22px">105 Lake Rd., Belton, TX 76513</p>
+      <p class="s" style="margin-top:4px">Serving Temple Texas &amp; Belton Area</p>
+      <span class="scene-tag"><i></i>Contact</span><span class="scene-count">08</span>
+    </div>
+  </aside>
+
+  <!-- Scrolling content -->
+  <main class="content" id="main">
+    <section class="sec hero" data-scene="hero" aria-labelledby="h-hero">
+      <span class="eyebrow reveal">Heating &amp; Air Conditioning · Belton, TX</span>
+      <h1 id="h-hero" class="reveal">HVAC services with <span class="c">small-town</span> <span class="w">prices.</span></h1>
+      <p class="lead reveal">Trusted heating and air conditioning services in Belton, TX for 40+ years! Family owned and operated since 1981 — and we treat you like family.</p>
+      <div class="btns reveal">
+        <a class="btn btn-hot" href="tel:+12547732854"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call 254-773-2854</a>
+        <a class="btn btn-ghost" href="#estimate">Get a free estimate →</a>
+      </div>
+      <div class="chips reveal">
+        <span class="chip"><i></i>Since 1981</span>
+        <span class="chip"><i></i>Licensed, bonded &amp; insured</span>
+        <span class="chip"><i></i>100% Satisfaction Guarantee</span>
+        <span class="chip"><i></i>Arcoaire installer</span>
+        <span class="chip"><i></i>24/7 emergency service</span>
+      </div>
+    </section>
+
+    <section class="sec season" id="season" data-scene="season" aria-labelledby="h-season">
+      <span class="eyebrow reveal">The season switch</span>
+      <h2 id="h-season" class="reveal">From <em>Texas summer</em> to <em class="w">Central Texas winter.</em></h2>
+      <p class="lead reveal">Slide between seasons to see what your system is doing — and the A &amp; B services that keep it running.</p>
+
+      <div class="switch reveal">
+        <button type="button" class="sb" aria-pressed="true" data-set="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>Texas summer</button>
+        <input class="range" id="seasonRange" type="range" min="0" max="1" step="1" value="0" aria-label="Season: slide between Texas summer and Central Texas winter" aria-valuetext="Texas summer">
+        <button type="button" class="wb" aria-pressed="false" data-set="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17l17.4-10"/></svg>Central Texas winter</button>
+      </div>
+
+      <div class="house-wrap reveal">
+        <span class="house-badge" id="houseBadge">Cooling mode</span>
+        <svg viewBox="0 0 600 420" role="img" aria-label="House cross-section showing air flowing from ceiling vents; blue cool air in summer, orange warm air in winter">
+          <defs>
+            <linearGradient id="skyS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f2533"/><stop offset="1" stop-color="#1d2a30"/></linearGradient>
+            <linearGradient id="skyW" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0e14"/><stop offset="1" stop-color="#1a1d24"/></linearGradient>
+            <linearGradient id="roomG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2025"/><stop offset="1" stop-color="#14171a"/></linearGradient>
+          </defs>
+          <rect class="sky-s" width="600" height="420" fill="url(#skyS)"/>
+          <rect class="sky-w" width="600" height="420" fill="url(#skyW)"/>
+          <g class="sun"><g class="sun-rays" stroke="#f0b27a" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M84 30v-12M84 122v-12M44 70h-12M136 70h-12M56 42l-8-8M120 106l-8-8M56 98l-8 8M120 34l-8 8"/></g><circle cx="84" cy="70" r="24" fill="#f0a868"/></g>
+          <g class="moon"><circle cx="84" cy="70" r="20" fill="#d9dde2"/><circle cx="94" cy="62" r="18" fill="#0d1117"/></g>
+          <!-- ground -->
+          <rect x="0" y="366" width="600" height="54" fill="#121417"/>
+          <line x1="0" y1="366" x2="600" y2="366" stroke="rgba(236,235,230,.2)" stroke-width="2"/>
+          <!-- roof/attic -->
+          <path d="M70 160 L300 52 L530 160 Z" fill="#191c20" stroke="rgba(236,235,230,.35)" stroke-width="3" stroke-linejoin="round"/>
+          <!-- attic duct -->
+          <path class="duct-glow" id="ductPath" d="M150 150 H450" stroke="#5bb8e8" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+          <rect x="268" y="112" width="64" height="38" rx="4" fill="#22262b" stroke="rgba(236,235,230,.4)" stroke-width="2"/>
+          <g stroke="rgba(236,235,230,.35)" stroke-width="2"><line x1="276" y1="122" x2="324" y2="122"/><line x1="276" y1="131" x2="324" y2="131"/><line x1="276" y1="140" x2="324" y2="140"/></g>
+          <text x="300" y="104" text-anchor="middle" font-family="Hanken Grotesk,sans-serif" font-size="11" letter-spacing="2" fill="rgba(236,235,230,.55)">AIR HANDLER</text>
+          <!-- rooms -->
+          <rect x="90" y="160" width="420" height="206" fill="url(#roomG)" stroke="rgba(236,235,230,.35)" stroke-width="3"/>
+          <line x1="300" y1="160" x2="300" y2="366" stroke="rgba(236,235,230,.22)" stroke-width="3"/>
+          <!-- vents -->
+          <g fill="#2c3137" stroke="rgba(236,235,230,.5)" stroke-width="1.5">
+            <rect x="170" y="158" width="60" height="9" rx="2"/><rect x="370" y="158" width="60" height="9" rx="2"/>
+          </g>
+          <!-- left room: sofa + lamp -->
+          <g fill="#262a30" stroke="rgba(236,235,230,.18)">
+            <rect x="120" y="318" width="130" height="34" rx="8"/><rect x="112" y="302" width="18" height="50" rx="7"/><rect x="240" y="302" width="18" height="50" rx="7"/>
+            <rect x="124" y="352" width="8" height="12"/><rect x="238" y="352" width="8" height="12"/>
+          </g>
+          <g><line x1="275" y1="364" x2="275" y2="300" stroke="rgba(236,235,230,.3)" stroke-width="2"/><path d="M262 300 h26 l-6 -20 h-14 z" fill="#3a3530"/></g>
+          <!-- right room: bed + window -->
+          <g fill="#262a30" stroke="rgba(236,235,230,.18)">
+            <rect x="330" y="322" width="150" height="30" rx="6"/><rect x="324" y="296" width="12" height="68" rx="4"/><rect x="342" y="310" width="34" height="14" rx="6" fill="#30353c"/>
+          </g>
+          <g><rect x="410" y="214" width="66" height="60" rx="3" fill="#0d1216" stroke="rgba(236,235,230,.35)" stroke-width="2"/><line x1="443" y1="214" x2="443" y2="274" stroke="rgba(236,235,230,.3)"/><line x1="410" y1="244" x2="476" y2="244" stroke="rgba(236,235,230,.3)"/></g>
+          <!-- thermostat -->
+          <rect x="146" y="236" width="20" height="28" rx="4" fill="#1a1d21" stroke="rgba(236,235,230,.5)"/>
+          <circle id="tstatDot" cx="156" cy="248" r="4" fill="#5bb8e8"/>
+          <!-- outdoor unit -->
+          <g><rect x="528" y="316" width="58" height="50" rx="4" fill="#22262b" stroke="rgba(236,235,230,.45)" stroke-width="2"/><circle cx="557" cy="341" r="16" fill="none" stroke="rgba(236,235,230,.3)"/><g class="fan" style="transform-origin:557px 341px"><path d="M557 328 L560 341 L557 354 L554 341 Z M544 341 L557 338 L570 341 L557 344 Z" fill="rgba(236,235,230,.55)"/></g></g>
+          <path d="M528 350 H510" stroke="rgba(236,235,230,.4)" stroke-width="2" stroke-dasharray="3 3"/>
+        </svg>
+        <canvas id="airCanvas" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="swap" aria-live="polite">
+        <div class="s">
+          <h3>Texas summer: keep it cool.</h3>
+          <p style="color:var(--mute)">When the heat hits, A &amp; B keeps your A/C running — with emergency service available 24/7, any day of the year.</p>
+          <ul>
+            <li>Emergency A/C services</li>
+            <li>A/C repairs</li>
+            <li>A/C replacement</li>
+            <li>Central air conditioning</li>
+            <li>High efficiency heat pumps</li>
+            <li>Dehumidifiers</li>
+          </ul>
+        </div>
+        <div class="w">
+          <h3>Central Texas winter: keep it warm.</h3>
+          <p style="color:var(--mute)">When a cold snap rolls through, A &amp; B keeps the heat on — with emergency service available 24/7, any day of the year.</p>
+          <ul>
+            <li>Emergency heating services</li>
+            <li>Heating repairs</li>
+            <li>Heating replacement</li>
+            <li>Heat pumps</li>
+            <li>Humidifiers</li>
+            <li>Tank &amp; tankless water heaters</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="services" data-scene="services" aria-labelledby="h-svc">
+      <span class="eyebrow reveal">Services</span>
+      <h2 id="h-svc" class="reveal">Everything your home's <em>comfort</em> <em class="w">needs.</em></h2>
+      <p class="lead reveal">Repairs, replacements, tune-ups and new construction — with upfront pricing and warranty protection.</p>
+      <div class="svc-grid">
+        <article class="svc feat reveal">
+          <div><span class="n">24/7</span><h3>Emergency A/C &amp; Heating Services</h3><p>Emergency service available 24/7, any day of the year.</p></div>
+          <a class="btn btn-hot" href="tel:+12547732854">Call now</a>
+        </article>
+        <article class="svc reveal"><span class="n">01</span><h3>A/C &amp; Heating Repairs</h3><p>Diagnosis and repair for cooling and heating systems.</p></article>
+        <article class="svc reveal"><span class="n">02</span><h3>A/C &amp; Heating Replacement</h3><p>New systems sized for your home — ask about Arcoaire.</p></article>
+        <article class="svc reveal"><span class="n">03</span><h3>System Tune Ups</h3><p>Keep equipment ready for the next season.</p></article>
+        <article class="svc reveal"><span class="n">04</span><h3>New Constructions</h3><p>Heating and cooling for new builds.</p></article>
+        <article class="svc reveal"><span class="n">05</span><h3>Tank &amp; Tankless Water Heaters</h3><p>Water heater service for both styles.</p></article>
+        <article class="svc reveal"><span class="n">06</span><h3>Humidifiers &amp; Dehumidifiers</h3><p>Balance the moisture in your indoor air.</p></article>
+        <article class="svc reveal"><span class="n">07</span><h3>Air Cleaners &amp; Air Purifiers</h3><p>Indoor air quality equipment for cleaner air.</p></article>
+        <article class="svc reveal"><span class="n">08</span><h3>Maintenance &amp; Service Agreements</h3><p>Ongoing care for your system — ask for details.</p></article>
+        <article class="svc reveal"><span class="n">09</span><h3>Free Estimates</h3><p>Know your options before any work begins.</p></article>
+        <article class="svc reveal"><span class="n">10</span><h3>Upfront Pricing</h3><p>Small-town prices, stated up front.</p></article>
+        <article class="svc reveal"><span class="n">11</span><h3>Warranty Protection</h3><p>Ask about warranty protection on your work.</p></article>
+        <article class="svc reveal"><span class="n">12</span><h3>Financing Options</h3><p>Financing options available — ask us.</p></article>
+      </div>
+    </section>
+
+    <section class="sec" id="systems" data-scene="systems" aria-labelledby="h-sys">
+      <span class="eyebrow reveal">Select your comfort system</span>
+      <h2 id="h-sys" class="reveal">Which system is <em>right</em> for you?</h2>
+      <p class="lead reveal">Pick a system to see where it lives in your home. Then ask A &amp; B for a free estimate on it.</p>
+      <div class="sys-list reveal" role="group" aria-label="Comfort systems">
+        <button type="button" class="sys-btn" data-sys="0" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg>Central Air Conditioning</button>
+        <button type="button" class="sys-btn" data-sys="1" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="7" rx="3"/><path d="M7 17v2M12 17v3M17 17v2"/></svg>Ductless Heat Pumps</button>
+        <button type="button" class="sys-btn" data-sys="2" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M5 8l14 8M5 16l14-8"/></svg>Heating &amp; Air Conditioning</button>
+        <button type="button" class="sys-btn" data-sys="3" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>High Efficiency Heat Pumps</button>
+        <button type="button" class="sys-btn" data-sys="4" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h12a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/></svg>Indoor Air Quality</button>
+        <button type="button" class="sys-btn" data-sys="5" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9 7h6M9 10h6"/></svg>Portable Air Conditioning</button>
+        <button type="button" class="sys-btn" data-sys="6" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="5"/><path d="M12 9c-1.5 2-1.5 3.5 0 5"/></svg>Water Heaters</button>
+        <button type="button" class="sys-btn" data-sys="7" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="9" width="18" height="12"/><rect x="7" y="4" width="10" height="5"/><path d="M7 13h2M11 13h2M15 13h2"/></svg>Commercial Products</button>
+      </div>
+      <div class="sys-card reveal" aria-live="polite">
+        <h3 id="sysTitle">Central Air Conditioning</h3>
+        <div class="tags" id="sysTags"></div>
+        <p id="sysDesc"></p>
+        <a class="btn btn-ghost" href="#estimate" id="sysAsk">Get a free estimate on this →</a>
+      </div>
+      <div class="mini-diagram" id="miniSlot" aria-hidden="true"></div>
+      <div class="arco reveal">
+        <svg viewBox="0 0 34 34" fill="none" aria-hidden="true"><circle cx="17" cy="17" r="15" stroke="#5bb8e8" stroke-width="2"/><path d="M10 17l5 5 9-10" stroke="#e8763a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>A &amp; B Service is <b>a proud installer of Arcoaire Heating and Cooling Systems.</b></span>
+      </div>
+    </section>
+
+    <section class="sec" id="story" data-scene="story" aria-labelledby="h-story">
+      <span class="eyebrow warm reveal">Our story</span>
+      <h2 id="h-story" class="reveal">Family owned. <em class="w">Belton proud.</em></h2>
+      <p class="lead reveal">A &amp; B Service is family owned and operated, providing trusted heating and air conditioning services since 1981. We keep our prices small-town, and we treat you like family.</p>
+      <div class="facts">
+        <div class="fact reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><b>Family owned</b><span>Owned and operated by family since 1981.</span></div>
+        <div class="fact reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><b>Licensed, bonded &amp; insured</b><span>Peace of mind on every job.</span></div>
+        <div class="fact reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg><b>100% Satisfaction Guarantee!</b><span>We stand behind our work.</span></div>
+      </div>
+      <div class="mile reveal" aria-label="Milestones">
+        <div><strong>1981</strong><span>A &amp; B Service begins serving Belton, TX</span></div>
+        <div><strong>40+ years</strong><span>Of trusted heating &amp; air conditioning service</span></div>
+      </div>
+      <blockquote class="reveal">“HVAC services with small-town prices — and we treat you like family.”</blockquote>
+    </section>
+
+    <section class="sec" id="how" data-scene="process" aria-labelledby="h-how">
+      <span class="eyebrow reveal">How it works</span>
+      <h2 id="h-how" class="reveal">Simple, <em>upfront</em>, guaranteed.</h2>
+      <ol class="steps">
+        <li class="reveal"><div><b>Call or request a free estimate</b><span>Phone 254-773-2854 — emergency service available 24/7, any day of the year — or use the estimate form.</span></div></li>
+        <li class="reveal"><div><b>Get upfront pricing</b><span>We look at your system and talk through repair or replacement options before work begins.</span></div></li>
+        <li class="reveal"><div><b>We do the work</b><span>Repairs, replacements, tune-ups or new installs by a licensed, bonded and insured team.</span></div></li>
+        <li class="reveal"><div><b>Backed by our guarantee</b><span>Warranty protection and a 100% Satisfaction Guarantee!</span></div></li>
+      </ol>
+    </section>
+
+    <section class="sec" id="care" data-scene="care" aria-labelledby="h-care">
+      <span class="eyebrow reveal">Agreements &amp; financing</span>
+      <h2 id="h-care" class="reveal">Stay ahead of <em>every</em> <em class="w">season.</em></h2>
+      <div class="care-grid">
+        <div class="care ag reveal">
+          <h3>Maintenance &amp; Service Agreements</h3>
+          <p style="color:var(--mute)">Regular system tune ups help your equipment face a Texas summer and a Central Texas winter. Ask A &amp; B about setting up an agreement for your home.</p>
+          <ul>
+            <li>System tune ups for heating &amp; cooling</li>
+            <li>Ongoing service from a family-owned company</li>
+            <li>Upfront pricing &amp; warranty protection</li>
+          </ul>
+          <a class="btn btn-ghost" href="#estimate" data-pick-service="Maintenance &amp; service agreement">Ask about an agreement →</a>
+        </div>
+        <div class="care fin reveal">
+          <h3>Financing</h3>
+          <p class="big">Financing options available — ask us.</p>
+          <p style="color:var(--mute)">Replacing a system or adding new equipment? Ask about financing when you request your free estimate.</p>
+          <a class="btn btn-hot" href="tel:+12547732854">Call 254-773-2854</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="area" data-scene="contact" aria-labelledby="h-area">
+      <span class="eyebrow reveal">Service area</span>
+      <h2 id="h-area" class="reveal">Serving Temple Texas &amp; <em>Belton Area</em>.</h2>
+      <div class="towns reveal"><span class="town"><i></i>Belton</span><span class="town"><i></i>Temple</span></div>
+      <p class="lead reveal">Not sure if you're in range? Give us a call at <a href="tel:+12547732854" style="color:var(--frost)">254-773-2854</a>.</p>
+    </section>
+
+    <section class="sec" id="estimate" data-scene="contact" aria-labelledby="h-est">
+      <span class="eyebrow warm reveal">Free estimates</span>
+      <h2 id="h-est" class="reveal">Request your <em class="w">free estimate.</em></h2>
+      <p class="lead reveal">Tell us about your system and what you need. For emergencies, call — service is available 24/7.</p>
+      <form class="form reveal" id="estForm" novalidate>
+        <div><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+        <div class="full"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+        <div><label for="f-system">Comfort system</label>
+          <select id="f-system" name="system">
+            <option>Not sure yet</option>
+            <option>Central Air Conditioning</option>
+            <option>Ductless Heat Pumps</option>
+            <option>Heating &amp; Air Conditioning</option>
+            <option>High Efficiency Heat Pumps</option>
+            <option>Indoor Air Quality</option>
+            <option>Portable Air Conditioning</option>
+            <option>Water Heaters</option>
+            <option>Commercial Products</option>
+          </select></div>
+        <div><label for="f-service">Service needed</label>
+          <select id="f-service" name="service">
+            <option>Repair</option>
+            <option>Replacement</option>
+            <option>System tune up</option>
+            <option>New construction</option>
+            <option>Maintenance &amp; service agreement</option>
+            <option>Water heater</option>
+            <option>Indoor air quality</option>
+            <option>Financing question</option>
+            <option>Other</option>
+          </select></div>
+        <div class="full"><label for="f-msg">Tell us more</label><textarea id="f-msg" name="message" placeholder="What's going on with your system?"></textarea></div>
+        <button class="btn btn-hot" type="submit">Request free estimate</button>
+        <p class="form-note">Concept preview — this form doesn't send anything.</p>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="sec" id="contact" data-scene="contact" aria-labelledby="h-contact">
+      <span class="eyebrow reveal">Contact</span>
+      <h2 id="h-contact" class="reveal">Talk to <em>A &amp; B</em>.</h2>
+      <div class="contact-grid">
+        <a class="ci reveal" href="tel:+12547732854"><small>Phone</small><b>254-773-2854</b></a>
+        <a class="ci reveal" href="mailto:lee.lackey@yahoo.com"><small>Email</small><b>lee.lackey@yahoo.com</b></a>
+        <div class="ci reveal"><small>Address</small><b>105 Lake Rd., Belton, TX 76513</b></div>
+        <div class="ci reveal"><small>Hours</small><b>Emergency service available 24/7, any day of the year</b></div>
+      </div>
+      <div class="map reveal">
+        <iframe title="Map showing A &amp; B Service at 105 Lake Rd., Belton, TX 76513" src="https://www.google.com/maps?q=105%20Lake%20Rd.%2C%20Belton%2C%20TX%2076513&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="foot">
+    <div>
+      <h3>A &amp; B Service</h3>
+      <p>Heating &amp; air conditioning · Family owned and operated since 1981</p>
+      <p>105 Lake Rd., Belton, TX 76513 · <a href="tel:+12547732854">254-773-2854</a></p>
+      <p>Licensed, bonded &amp; insured · Serving Temple Texas &amp; Belton Area</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#season">Seasons</a><a href="#services">Services</a><a href="#systems">Systems</a><a href="#story">Our story</a><a href="#care">Agreements</a><a href="#estimate">Free estimate</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="credit"><span>Concept redesign prepared for A &amp; B Service. Not the official website.</span><span>Concept preview by Phanny Sangeetham</span></div>
+</footer>
+
+<a class="mcall" href="tel:+12547732854" aria-label="Call A &amp; B Service at 254-773-2854">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+  Call 254-773-2854 · 24/7
+</a>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* reveals */
+  var rv = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    rv.forEach(function(el){io.observe(el);});
+  } else { rv.forEach(function(el){el.classList.add('in');}); }
+
+  /* sticky panel scene switching */
+  var scenes = {}; document.querySelectorAll('.scene').forEach(function(s){scenes[s.dataset.scene]=s;});
+  function setScene(name){ Object.keys(scenes).forEach(function(k){scenes[k].classList.toggle('on',k===name);}); }
+  var secs = Array.prototype.slice.call(document.querySelectorAll('.content > .sec[data-scene]'));
+  var ticking=false;
+  function pickScene(){ ticking=false; var mid=window.innerHeight*0.48, cur=secs[0];
+    for (var i=0;i<secs.length;i++){ if (secs[i].getBoundingClientRect().top<=mid) cur=secs[i]; }
+    setScene(cur.dataset.scene); }
+  window.addEventListener('scroll',function(){ if(!ticking){ticking=true;requestAnimationFrame(pickScene);} },{passive:true});
+  window.addEventListener('resize',pickScene); pickScene();
+
+  /* service card hover glow */
+  document.querySelectorAll('.svc').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');});});
+
+  /* season switch */
+  var range = document.getElementById('seasonRange');
+  var sb = document.querySelector('.switch .sb'), wb = document.querySelector('.switch .wb');
+  var badge = document.getElementById('houseBadge'), duct = document.getElementById('ductPath'), tdot = document.getElementById('tstatDot');
+  var swTxt = document.querySelector('.sw-txt'), swSub = document.querySelector('.sw-sub');
+  var winter = false;
+  function setSeason(w){
+    winter = !!w; range.value = winter?1:0;
+    document.body.classList.toggle('winter', winter);
+    range.setAttribute('aria-valuetext', winter?'Central Texas winter':'Texas summer');
+    sb.setAttribute('aria-pressed', String(!winter)); wb.setAttribute('aria-pressed', String(winter));
+    badge.textContent = winter?'Heating mode':'Cooling mode';
+    duct.setAttribute('stroke', winter?'#e8763a':'#5bb8e8'); tdot.setAttribute('fill', winter?'#e8763a':'#5bb8e8');
+    swTxt.textContent = winter?'Keep it warm.':'Keep it cool.';
+    swTxt.style.color = winter?'#e8763a':'#5bb8e8';
+    swSub.textContent = winter?'Central Texas winter — heating service, repair & replacement.':'Texas summer — A/C service, repair & replacement.';
+    if (reduce) drawStatic();
+  }
+  range.addEventListener('input', function(){ setSeason(range.value==='1'); });
+  sb.addEventListener('click', function(){ setSeason(false); });
+  wb.addEventListener('click', function(){ setSeason(true); });
+  swTxt.style.color = '#5bb8e8';
+
+  /* particles */
+  var cv = document.getElementById('airCanvas'), ctx = cv.getContext('2d');
+  var W=0,H=0,S=1,parts=[],snow=[],mix=0;
+  function size(){ var r=cv.getBoundingClientRect(); var d=Math.min(window.devicePixelRatio||1,2); W=r.width;H=r.height; cv.width=W*d; cv.height=H*d; ctx.setTransform(d,0,0,d,0,0); S=W/600; if(reduce) drawStatic(); }
+  window.addEventListener('resize', size);
+  var vents=[200,400];
+  function spawn(){
+    var vx = vents[Math.random()*2|0] + (Math.random()-.5)*50;
+    parts.push({x:vx,y:168,vx:(Math.random()-.5)*.9,vy:.7+Math.random()*.9,life:0,max:150+Math.random()*90,w:winter,r:1.6+Math.random()*2.2});
+  }
+  function col(w,a){ return w?'rgba(232,118,58,'+a+')':'rgba(91,184,232,'+a+')'; }
+  function step(){
+    ctx.clearRect(0,0,W,H);
+    for (var i=0;i<3;i++) spawn();
+    if (winter && Math.random()<.5) snow.push({x:Math.random()<.5?Math.random()*85:520+Math.random()*80,y:-5,vy:.6+Math.random()*.8,vx:(Math.random()-.5)*.4,r:1+Math.random()*1.8});
+    ctx.save(); ctx.scale(S,S);
+    for (var j=parts.length-1;j>=0;j--){
+      var p=parts[j]; p.life++;
+      if (p.w){ p.vy -= .012; p.vx += (Math.random()-.5)*.08; } else { p.vy += .004; p.vx *= .995; }
+      p.x+=p.vx; p.y+=p.vy;
+      if (p.y>360){p.y=360;p.vy*=-.2;p.vx*=1.6;}
+      if (p.y<168){p.y=168;p.vy=Math.abs(p.vy)*.3;}
+      if (p.x<96) {p.x=96;p.vx=Math.abs(p.vx);} if (p.x>504){p.x=504;p.vx=-Math.abs(p.vx);}
+      if (p.x>294&&p.x<306&&p.y>170){ p.vx*=-1; p.x+= p.vx>0?2:-2; }
+      var a = Math.min(1,p.life/20)*Math.max(0,1-p.life/p.max)*.85;
+      if (p.life>p.max){parts.splice(j,1);continue;}
+      ctx.beginPath(); ctx.fillStyle=col(p.w,a); ctx.arc(p.x,p.y,p.r,0,6.283); ctx.fill();
+      ctx.beginPath(); ctx.fillStyle=col(p.w,a*.18); ctx.arc(p.x,p.y,p.r*3.2,0,6.283); ctx.fill();
+    }
+    for (var k=snow.length-1;k>=0;k--){ var s=snow[k]; s.y+=s.vy; s.x+=s.vx; if(s.y>366||(!winter&&Math.random()<.02)){snow.splice(k,1);continue;} ctx.beginPath(); ctx.fillStyle='rgba(236,235,230,.75)'; ctx.arc(s.x,s.y,s.r,0,6.283); ctx.fill(); }
+    ctx.restore();
+    requestAnimationFrame(step);
+  }
+  function drawStatic(){
+    ctx.clearRect(0,0,W,H); ctx.save(); ctx.scale(S,S);
+    for (var v=0; v<2; v++) for (var i=0;i<40;i++){
+      var x=vents[v]+(Math.sin(i*1.7)*0.5)*(20+i*2.2), y=176+i*4.2;
+      ctx.beginPath(); ctx.fillStyle=col(winter,.75-i/60); ctx.arc(x,y,2.4,0,6.283); ctx.fill();
+    }
+    ctx.restore();
+  }
+  size();
+  if (!reduce) requestAnimationFrame(step); else drawStatic();
+
+  /* systems guide */
+  var SYS=[
+    {t:'Central Air Conditioning',parts:['outdoor','furnace','ducts','thermo'],tags:[['Cooling','c'],['Whole home','c']],d:'An outdoor unit and indoor coil work together to send cool air through your ductwork to every room — the classic choice for a Texas summer.'},
+    {t:'Ductless Heat Pumps',parts:['outdoor','ductless'],tags:[['Cooling','c'],['Heating','w'],['No ductwork','c']],d:'A wall-mounted indoor unit connects to an outdoor unit to heat and cool a room or zone directly — handy for additions, garages and rooms without ducts.'},
+    {t:'Heating & Air Conditioning',parts:['outdoor','furnace','ducts','thermo'],tags:[['Cooling','c'],['Heating','w'],['Whole home','c']],d:'A complete system that handles both seasons through the same ductwork and thermostat.'},
+    {t:'High Efficiency Heat Pumps',parts:['outdoor','furnace','ducts','thermo'],tags:[['Cooling','c'],['Heating','w'],['High efficiency','c']],d:'One system that moves heat out of your home in summer and into it in winter, designed for efficient year-round comfort.'},
+    {t:'Indoor Air Quality',parts:['iaq','ducts'],tags:[['Air cleaners','c'],['Purifiers','c'],['Humidity','w']],d:'Air cleaners, air purifiers, humidifiers and dehumidifiers that work with your system to improve the air you breathe.'},
+    {t:'Portable Air Conditioning',parts:['portable'],tags:[['Cooling','c'],['Single room','c']],d:'A self-contained unit for spot cooling a single room.'},
+    {t:'Water Heaters',parts:['water'],tags:[['Tank','w'],['Tankless','w']],d:'Tank and tankless water heaters for your home\u2019s hot water.'},
+    {t:'Commercial Products',parts:['commercial'],tags:[['Commercial','c'],['Heating & cooling','w']],d:'Heating and cooling equipment for businesses and commercial buildings. Call to talk through your building\u2019s needs.'}
+  ];
+  var diagram=document.getElementById('diagram'), dLabel=document.getElementById('diagLabel');
+  var sysBtns=document.querySelectorAll('.sys-btn');
+  var tTitle=document.getElementById('sysTitle'), tTags=document.getElementById('sysTags'), tDesc=document.getElementById('sysDesc');
+  // mobile: clone diagram into the content column
+  var mini=document.getElementById('miniSlot'); var clone=diagram.cloneNode(true); clone.removeAttribute('id'); clone.querySelector('#diagLabel').removeAttribute('id'); mini.appendChild(clone);
+  var diagrams=[diagram,clone];
+  var current=0;
+  function pickSys(i){
+    current=i; var s=SYS[i]; var warm = s.tags.some(function(t){return t[1]==='w';}) && !s.tags.some(function(t){return t[1]==='c';});
+    sysBtns.forEach(function(b,j){b.setAttribute('aria-pressed',String(j===i));});
+    tTitle.textContent=s.t; tDesc.textContent=s.d;
+    tTags.innerHTML=s.tags.map(function(t){return '<span class="'+(t[1]==='w'?'w':'')+'">'+t[0]+'</span>';}).join('');
+    diagrams.forEach(function(dg){
+      dg.querySelectorAll('.part').forEach(function(p){var on=s.parts.indexOf(p.dataset.part)>-1;p.classList.toggle('on',on);p.classList.toggle('warm',on&&warm);});
+      dg.querySelector('text[x="158"][y="80"]').textContent=s.t.toUpperCase();
+    });
+  }
+  sysBtns.forEach(function(b){b.addEventListener('click',function(){pickSys(+b.dataset.sys);});});
+  pickSys(0);
+  document.getElementById('sysAsk').addEventListener('click',function(){document.getElementById('f-system').value=SYS[current].t;});
+  document.querySelectorAll('[data-pick-service]').forEach(function(a){a.addEventListener('click',function(){document.getElementById('f-service').value=a.getAttribute('data-pick-service');});});
+
+  /* form (front-end only) */
+  var form=document.getElementById('estForm'), msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    msg.innerHTML='Thanks! This is a concept preview, so nothing was sent. To request your free estimate, please call A &amp; B Service at <a href="tel:+12547732854">254-773-2854</a>.';
+    msg.classList.add('show'); msg.focus && msg.setAttribute('tabindex','-1'); msg.focus();
+  });
+})();
+</script>
+</body>
+</html>

@@ -27,3 +27,8 @@
 | Cornerstone Plumbing | Waco, TX | 2026-12-24 | https://phannysangeetham.github.io/website-previews/cornerstone-plumbing-waco/ | Yes (cornerstone@cspwaco.com) |
 | Megg's Cafe | Temple, TX | 2026-12-24 | https://phannysangeetham.github.io/website-previews/meggs-cafe-temple/ | Yes (info@meggs-cafe.com) |
 | Legendary Pest Control | Waco, TX | 2026-12-24 | https://phannysangeetham.github.io/website-previews/legendary-pest-control/ | Yes (legendarypestcontrol@gmail.com) |
+| Bluebonnet Electrical Services Inc. | Temple, TX | 2026-12-25 | https://phannysangeetham.github.io/website-previews/bluebonnet-electrical/ | Yes (besi@besitexas.com) |
+| A & B Service | Belton, TX | 2026-12-25 | https://phannysangeetham.github.io/website-previews/ab-service-belton/ | Yes (lee.lackey@yahoo.com) |
+| King Green Lawn | Temple, TX | 2026-12-25 | https://phannysangeetham.github.io/website-previews/king-green-lawn/ | Yes (rjaimes@kinggreenlawn.com) |
+| Complete Paint & Body Shop | Killeen, TX | 2026-12-25 | https://phannysangeetham.github.io/website-previews/complete-paint-body-killeen/ | Yes (s.olier68@gmail.com) |
+| Hunt Plumbing | Belton, TX | 2026-12-25 | https://phannysangeetham.github.io/website-previews/hunt-plumbing-belton/ | Yes (JHunt@huntplumbing.com) |

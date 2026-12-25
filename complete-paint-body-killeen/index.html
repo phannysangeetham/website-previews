@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Complete Paint &amp; Body Shop — Auto Body, Paint &amp; Collision Repair in Killeen, TX</title>
+<meta name="description" content="Complete Paint & Body Shop in Killeen, TX — auto body repair, painting, collision repair and auto glass. Proudly doing business since 1987. Free estimates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Rethink+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0b0b0d; --gun:#17181c; --gun2:#1f2026; --line:#2c2e36;
+  --red:#c8102e; --red2:#e0303f; --chrome:#c9ced6; --text:#e9ebef; --muted:#a3a8b2;
+  --display:'Michroma', 'Rethink Sans', sans-serif; --body:'Rethink Sans', system-ui, sans-serif;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.55;overflow-x:hidden;
+  background-image:
+   radial-gradient(1200px 600px at 85% -10%, rgba(200,16,46,.18), transparent 60%),
+   radial-gradient(900px 500px at -10% 30%, rgba(201,206,214,.06), transparent 60%);
+}
+/* metallic flake */
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;
+  background-image:
+   radial-gradient(1px 1px at 12% 22%, rgba(255,255,255,.5), transparent 60%),
+   radial-gradient(1px 1px at 68% 14%, rgba(255,255,255,.35), transparent 60%),
+   radial-gradient(1px 1px at 42% 66%, rgba(224,48,63,.6), transparent 60%),
+   radial-gradient(1px 1px at 88% 78%, rgba(255,255,255,.4), transparent 60%),
+   radial-gradient(1px 1px at 25% 88%, rgba(201,206,214,.5), transparent 60%),
+   radial-gradient(1px 1px at 55% 40%, rgba(255,255,255,.3), transparent 60%);
+  background-size:180px 180px, 230px 230px, 160px 160px, 210px 210px, 250px 250px, 140px 140px;}
+main,header,footer,.banner{position:relative;z-index:1}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--red2);outline-offset:3px;border-radius:6px}
+
+.banner{background:#000;color:var(--chrome);text-align:center;font-size:13.5px;padding:8px 14px;border-bottom:1px solid var(--line);letter-spacing:.02em}
+.banner strong{color:#fff}
+
+header.top{position:sticky;top:0;z-index:50;background:rgba(11,11,13,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(145deg,var(--red2),#7d0a1c);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 20px rgba(200,16,46,.35)}
+.brand-name{font-family:var(--display);font-size:13px;letter-spacing:.06em;line-height:1.3;text-transform:uppercase}
+.brand-name small{display:block;font-family:var(--body);font-size:12px;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+nav.links{margin-left:auto;display:flex;gap:4px}
+nav.links a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15px;padding:8px 12px;border-radius:999px;transition:color .2s,background .2s}
+nav.links a:hover{color:#fff;background:var(--gun2)}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 20px;border:0;cursor:pointer;font-family:var(--body);font-size:16px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-red{background:linear-gradient(180deg,var(--red2),var(--red));color:#fff;box-shadow:0 8px 24px rgba(200,16,46,.35),inset 0 1px 0 rgba(255,255,255,.3)}
+.btn-red:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(224,48,63,.5),inset 0 1px 0 rgba(255,255,255,.3)}
+.btn-chrome{background:linear-gradient(180deg,#eef0f3,#a9afb9);color:#111;box-shadow:inset 0 1px 0 #fff}
+.btn-chrome:hover{transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:var(--text);border:1px solid #3a3d47}
+.btn-ghost:hover{border-color:var(--chrome)}
+
+/* hero headline strip */
+.intro{padding:56px 0 26px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--chrome)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--red2)}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(30px,5vw,64px);line-height:1.12;margin:16px 0 14px;letter-spacing:-.01em;max-width:16ch}
+h1 .chrome{background:linear-gradient(180deg,#ffffff 0%,#c9ced6 45%,#6f7580 55%,#e6e9ee 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .red{color:var(--red2)}
+.intro p.lead{font-size:19px;color:var(--muted);max-width:60ch;margin:0}
+.intro-row{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.intro-cta{display:flex;gap:12px;flex-wrap:wrap}
+
+/* BENTO */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:minmax(150px,auto);gap:16px;padding-bottom:40px}
+.tile{position:relative;background:linear-gradient(160deg,var(--gun2),var(--gun) 60%);border:1px solid var(--line);border-radius:var(--r);padding:24px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .3s}
+.tile::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.06) 45%,transparent 60%);background-size:250% 100%;background-position:120% 0;transition:background-position .9s ease}
+.tile:hover{transform:translateY(-4px);border-color:#454955;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.tile:hover::after{background-position:-40% 0}
+.tile h3{margin:0 0 6px;font-size:20px;font-weight:700;letter-spacing:-.01em}
+.tile p{margin:0;color:var(--muted);font-size:15.5px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--chrome);opacity:.8;margin-bottom:10px}
+
+.t-since{grid-column:span 5;grid-row:span 2;background:
+   radial-gradient(500px 300px at 100% 0%, rgba(200,16,46,.35), transparent 60%),
+   linear-gradient(160deg,#1d1e24,#0f1013);display:flex;flex-direction:column;justify-content:space-between;min-height:340px}
+.big-year{font-family:var(--display);font-size:clamp(64px,9vw,128px);line-height:.95;margin:10px 0 6px;
+  background:linear-gradient(180deg,#fff 0%,#c9ced6 42%,#5c616b 52%,#dfe3e9 70%,#9aa0aa 100%);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.03em}
+.t-since .quote{font-size:18px;color:var(--text);max-width:34ch;border-left:3px solid var(--red2);padding-left:14px;margin-top:14px}
+
+.t-booth{grid-column:span 7;grid-row:span 3;padding:22px;background:radial-gradient(600px 260px at 50% 110%, rgba(255,255,255,.08), transparent 70%),linear-gradient(180deg,#141519,#0c0c0f)}
+.t-bbb{grid-column:span 3;background:linear-gradient(160deg,#20222a,#14151a);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.t-call{grid-column:span 2;background:linear-gradient(160deg,var(--red2),#8e0b20);border-color:#e0303f;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff}
+.t-call p{color:rgba(255,255,255,.85)}
+.t-call .num{font-family:var(--display);font-size:16px;letter-spacing:.02em;line-height:1.3}
+.t-call:hover{box-shadow:0 18px 40px rgba(200,16,46,.45)}
+.t-hours{grid-column:span 6}
+.t-svc{grid-column:span 3}
+.t-svc.wide{grid-column:span 3}
+.t-ins{grid-column:span 4;background:linear-gradient(160deg,#1c1d22,#121317);border-style:dashed;border-color:#3a3d47}
+.t-area{grid-column:span 4}
+.t-gallery{grid-column:span 4}
+.t-est{grid-column:span 3;background:linear-gradient(160deg,#2a2c33,#17181c);}
+
+.svc-ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:#0e0f12;border:1px solid var(--line);margin-bottom:16px;color:var(--red2)}
+.svc-ico svg{width:24px;height:24px}
+.tile .num-bg{position:absolute;right:16px;top:12px;font-family:var(--display);font-size:13px;color:#4a4e59}
+
+/* BBB badge */
+.badge{display:flex;align-items:center;gap:14px}
+.seal{width:78px;height:78px;flex:none;border-radius:50%;display:grid;place-items:center;text-align:center;
+  background:conic-gradient(from 210deg,#f2f4f7,#8d939d,#e8ebef,#6b717b,#f2f4f7);padding:4px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+.seal span{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#2a2c33,#0d0e10);font-family:var(--display);font-size:22px;color:#fff;line-height:1}
+.seal span small{display:block;font-family:var(--body);font-size:9px;letter-spacing:.14em;color:var(--chrome);margin-top:3px}
+.t-bbb h3{font-size:18px}
+
+/* hours */
+.status{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:14px;padding:6px 12px;border-radius:999px;background:#0e0f12;border:1px solid var(--line);margin-bottom:12px}
+.dot{width:10px;height:10px;border-radius:50%;background:#777}
+.status.open .dot{background:#2ecc71;box-shadow:0 0 0 0 rgba(46,204,113,.6);animation:pulse 2s infinite}
+.status.closed .dot{background:var(--red2)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,204,113,.6)}70%{box-shadow:0 0 0 10px rgba(46,204,113,0)}100%{box-shadow:0 0 0 0 rgba(46,204,113,0)}}
+.hours-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:10px}
+.day{text-align:center;padding:8px 2px;border-radius:10px;background:#0e0f12;border:1px solid var(--line);font-size:12px;color:var(--muted)}
+.day b{display:block;font-size:13px;color:var(--text);margin-bottom:2px}
+.day.today{border-color:var(--red2);box-shadow:inset 0 0 0 1px var(--red2)}
+.day.off{opacity:.55}
+
+/* PAINT BOOTH */
+.booth-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.booth-head h2{font-family:var(--display);font-weight:400;font-size:20px;margin:0;letter-spacing:.02em}
+.booth-head p{margin:4px 0 0;color:var(--muted);font-size:14.5px}
+.stage{position:relative;margin:10px -6px 4px;border-radius:14px;
+  background:
+   repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 1px, transparent 1px 60px),
+   linear-gradient(180deg,#121317 0%,#0b0b0d 70%,#16171b 70.5%,#0b0b0d 100%);
+  overflow:hidden}
+.stage::before{content:"";position:absolute;left:8%;right:8%;top:0;height:6px;border-radius:0 0 8px 8px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent);filter:blur(1px);opacity:.7}
+#car{display:block;width:100%;height:auto}
+.swatches{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.sw{display:inline-flex;align-items:center;gap:8px;background:#0e0f12;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:6px 12px 6px 6px;font:600 13.5px var(--body);cursor:pointer;transition:border-color .2s,transform .2s}
+.sw i{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 -3px 6px rgba(0,0,0,.45),inset 0 2px 3px rgba(255,255,255,.45)}
+.sw:hover{transform:translateY(-2px);border-color:#555a66}
+.sw[aria-pressed="true"]{border-color:var(--chrome);background:#1c1d22}
+.booth-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px}
+.toggle{display:inline-flex;background:#0e0f12;border:1px solid var(--line);border-radius:999px;padding:4px}
+.toggle button{border:0;background:transparent;color:var(--muted);font:700 13.5px var(--body);padding:8px 14px;border-radius:999px;cursor:pointer;transition:background .25s,color .25s}
+.toggle button[aria-pressed="true"]{background:linear-gradient(180deg,#eef0f3,#a9afb9);color:#111}
+.paint-name{font-size:13px;color:var(--muted)}
+.paint-name b{color:var(--text)}
+
+/* ROAD */
+section{scroll-margin-top:80px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+h2.sec{font-family:var(--display);font-weight:400;font-size:clamp(24px,3.4vw,40px);margin:12px 0 0;line-height:1.2}
+.sec-head p{color:var(--muted);max-width:46ch;margin:0}
+.road-sec{padding:80px 0 60px;position:relative}
+.road{position:relative;padding-top:70px}
+.asphalt{position:absolute;left:0;right:0;top:0;height:54px;border-radius:12px;background:linear-gradient(180deg,#1a1b20,#101114);border-top:2px solid #2a2c33;border-bottom:2px solid #2a2c33;overflow:hidden}
+.asphalt::before{content:"";position:absolute;left:0;right:0;top:50%;height:4px;transform:translateY(-50%);
+  background:repeating-linear-gradient(90deg,#e0b23a 0 46px,transparent 46px 80px);opacity:.85}
+.asphalt::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(224,48,63,.18),transparent);width:30%;animation:drive 6s linear infinite}
+@keyframes drive{from{transform:translateX(-100%)}to{transform:translateX(400%)}}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;margin:0;padding:0;counter-reset:s}
+.step{position:relative;padding-top:34px}
+.step::before{content:"";position:absolute;top:-16px;left:34px;width:2px;height:48px;background:linear-gradient(#3a3d47,transparent)}
+.marker{position:absolute;top:-42px;left:12px;width:46px;height:56px;border-radius:8px 8px 4px 4px;background:linear-gradient(180deg,#f3f4f6,#b9bec7);color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--display);font-size:18px;box-shadow:0 6px 16px rgba(0,0,0,.5);border:2px solid #0b0b0d;outline:2px solid #c9ced6}
+.marker small{font-family:var(--body);font-size:8px;font-weight:800;letter-spacing:.12em}
+.step-card{background:linear-gradient(160deg,var(--gun2),var(--gun));border:1px solid var(--line);border-radius:var(--r);padding:24px;height:100%;transition:transform .3s,border-color .3s}
+.step-card:hover{transform:translateY(-4px);border-color:var(--red)}
+.step-card h3{margin:0 0 8px;font-size:21px}
+.step-card p{margin:0;color:var(--muted);font-size:15.5px}
+.step-card a{color:var(--red2);font-weight:700;text-decoration:none}
+.step-card a:hover{text-decoration:underline}
+.road-note{margin-top:28px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;background:#101114;border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--muted)}
+.road-note b{color:var(--text)}
+
+/* story */
+.story{padding:40px 0 70px}
+.story-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:stretch}
+.story-card{background:linear-gradient(160deg,var(--gun2),var(--gun));border:1px solid var(--line);border-radius:var(--r);padding:34px}
+.story-card p{color:var(--muted)}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.why div{background:#101114;border:1px solid var(--line);border-radius:14px;padding:20px}
+.why b{display:block;font-family:var(--display);font-size:22px;font-weight:400;color:#fff;margin-bottom:6px}
+.why span{color:var(--muted);font-size:15px}
+
+/* contact */
+.contact{padding:70px 0 90px;border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(23,24,28,.6),transparent)}
+.contact-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:26px}
+form.quote{background:linear-gradient(160deg,var(--gun2),var(--gun));border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+label{font-size:14px;font-weight:600;color:var(--chrome)}
+input,select,textarea{font:inherit;font-size:16px;color:var(--text);background:#0c0d10;border:1px solid #33363f;border-radius:10px;padding:12px 14px;width:100%;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red2);box-shadow:0 0 0 3px rgba(224,48,63,.25)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--chrome) 50%),linear-gradient(135deg,var(--chrome) 50%,transparent 50%);background-position:calc(100% - 20px) 52%,calc(100% - 14px) 52%;background-size:6px 6px;background-repeat:no-repeat}
+textarea{min-height:110px;resize:vertical}
+.photo-note{display:flex;gap:12px;align-items:flex-start;background:#0c0d10;border:1px dashed #44474f;border-radius:12px;padding:12px 14px;color:var(--muted);font-size:14.5px;margin:16px 0}
+.photo-note svg{flex:none;color:var(--red2)}
+.form-msg{display:none;margin-top:16px;padding:14px 16px;border-radius:12px;background:rgba(200,16,46,.12);border:1px solid var(--red);color:#fff}
+.form-msg.show{display:block}
+.info{display:flex;flex-direction:column;gap:16px}
+.info-card{background:linear-gradient(160deg,var(--gun2),var(--gun));border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.info-card dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:10px 18px}
+.info-card dt{color:var(--muted);font-size:14px;font-weight:600}
+.info-card dd{margin:0;font-weight:600;word-break:break-word}
+.info-card dd a{text-decoration:none;border-bottom:1px solid #444}
+.info-card dd a:hover{border-color:var(--red2)}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);min-height:280px;flex:1;filter:grayscale(.4) contrast(1.05)}
+.map iframe{width:100%;height:100%;min-height:280px;border:0;display:block}
+
+footer{border-top:1px solid var(--line);padding:34px 0 40px;background:#070708}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer p{margin:0;color:var(--muted);font-size:14px}
+footer .credit{font-size:12.5px;color:#7a7f8a}
+
+.mcall{display:none}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:1100px){
+  .t-since{grid-column:span 6}
+  .t-booth{grid-column:span 6}
+  .t-bbb{grid-column:span 6}
+  .t-call{grid-column:span 6}
+  .t-hours{grid-column:span 6}
+  .t-svc,.t-svc.wide,.t-ins,.t-area,.t-gallery,.t-est{grid-column:span 6}
+  .t-booth{grid-column:span 12;grid-row:auto;order:-1}
+  .t-since{grid-row:auto}
+}
+@media (max-width:900px){
+  nav.links{display:none}
+  .top .btn-red{margin-left:auto}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:70px}
+  .story-grid,.contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .top .wrap{height:64px}
+  .top .btn-red{padding:10px 14px;font-size:14px}
+  .top .btn-red .lbl{display:none}
+  .brand-name{font-size:11px}
+  .bento{grid-template-columns:1fr;gap:12px}
+  .bento > .tile{grid-column:1/-1 !important}
+  .t-since{min-height:0}
+  .fields{grid-template-columns:1fr}
+  .why{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;row-gap:24px}
+  .road{padding-top:0;padding-left:44px}
+  .asphalt{top:0;bottom:0;left:0;width:30px;height:auto;right:auto}
+  .asphalt::before{top:0;bottom:0;left:50%;right:auto;width:3px;height:auto;transform:translateX(-50%);background:repeating-linear-gradient(180deg,#e0b23a 0 30px,transparent 30px 54px)}
+  .asphalt::after{display:none}
+  .step{padding-top:0}
+  .step::before{display:none}
+  .marker{position:relative;top:auto;left:auto;margin:0 0 -18px 16px;z-index:2}
+  .step-card{padding-top:30px}
+  .mcall{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:80;justify-content:center;padding:15px 20px;font-size:17px}
+  footer{padding-bottom:100px}
+  .story-card,form.quote{padding:22px}
+  .hours-grid{gap:4px}
+  .day{font-size:11px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .tile,.tile::after,.btn,.step-card,.sw{transition:none}
+  .asphalt::after,.status.open .dot{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div class="banner" role="note">Concept redesign prepared for <strong>Complete Paint &amp; Body Shop</strong>. Not the official website.</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Complete Paint & Body Shop home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 15l2-5.5C5.4 8.6 6.2 8 7.2 8h9.6c1 0 1.8.6 2.2 1.5L21 15v3a1 1 0 01-1 1h-1.5a1 1 0 01-1-1v-1h-11v1a1 1 0 01-1 1H4a1 1 0 01-1-1v-3z" fill="#fff"/><circle cx="7" cy="14" r="1.3" fill="#c8102e"/><circle cx="17" cy="14" r="1.3" fill="#c8102e"/></svg>
+      </span>
+      <span class="brand-name">Complete Paint&nbsp;&amp;&nbsp;Body<small>Killeen, TX · Since 1987</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#booth">Paint Booth</a>
+      <a href="#after-accident">After a Crash</a>
+      <a href="#story">Our Story</a>
+      <a href="#contact">Free Estimate</a>
+    </nav>
+    <a class="btn btn-red" href="tel:+12545262777" aria-label="Call (254) 526-2777">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+      <span class="lbl">(254) 526-2777</span><span class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <section class="intro reveal" aria-labelledby="h1">
+      <span class="eyebrow">Auto Body · Paint · Collision · Glass</span>
+      <div class="intro-row">
+        <div>
+          <h1 id="h1"><span class="chrome">Killeen's body shop,</span> <span class="red">since 1987.</span></h1>
+          <p class="lead">Collision repair, body work, factory-smooth paint and auto glass — with free estimates and one goal: making sure you're 100% satisfied with our work.</p>
+        </div>
+        <div class="intro-cta">
+          <a class="btn btn-red" href="#contact">Get a Free Estimate</a>
+          <a class="btn btn-ghost" href="#after-accident">Just had an accident?</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BENTO GRID -->
+    <div class="bento" id="services" aria-label="About the shop and services">
+
+      <article class="tile t-since reveal">
+        <div>
+          <span class="tag">Proudly doing business since</span>
+          <div class="big-year" aria-label="1987">1987</div>
+          <p>Nearly four decades of fixing dents, repainting panels and putting Central Texas drivers back on the road from our shop on S 2nd St.</p>
+        </div>
+        <p class="quote">“Ensuring that our clients are 100% satisfied with our work is our #1 goal.”</p>
+      </article>
+
+      <article class="tile t-booth reveal" id="booth" aria-labelledby="booth-h">
+        <div class="booth-head">
+          <div>
+            <h2 id="booth-h">The Paint Booth</h2>
+            <p>Pick a color and watch the spray gun lay it down. Then fix the dent.</p>
+          </div>
+          <span class="paint-name" aria-live="polite">Now showing: <b id="paintName">Candy Red</b></span>
+        </div>
+        <div class="stage">
+          <svg id="car" viewBox="0 0 600 250" role="img" aria-labelledby="carTitle carDesc">
+            <title id="carTitle">Side view of a car in the paint booth</title>
+            <desc id="carDesc">Choose a paint swatch to repaint the car, or toggle the dented door panel to repaired.</desc>
+            <defs>
+              <linearGradient id="gOld" x1="0" y1="0" x2="0" y2="1">
+                <stop id="o1" offset="0" stop-color="#ff5468"/><stop id="o2" offset=".45" stop-color="#c8102e"/><stop id="o3" offset="1" stop-color="#4a0510"/>
+              </linearGradient>
+              <linearGradient id="gNew" x1="0" y1="0" x2="0" y2="1">
+                <stop id="n1" offset="0" stop-color="#ff5468"/><stop id="n2" offset=".45" stop-color="#c8102e"/><stop id="n3" offset="1" stop-color="#4a0510"/>
+              </linearGradient>
+              <linearGradient id="gloss" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#3b4250"/><stop offset="1" stop-color="#0d0f13"/>
+              </linearGradient>
+              <radialGradient id="tire" cx=".5" cy=".5" r=".5">
+                <stop offset=".55" stop-color="#2a2b30"/><stop offset=".9" stop-color="#0c0c0e"/><stop offset="1" stop-color="#050506"/>
+              </radialGradient>
+              <radialGradient id="rim" cx=".4" cy=".35" r=".7">
+                <stop offset="0" stop-color="#f4f6f8"/><stop offset=".6" stop-color="#9aa0aa"/><stop offset="1" stop-color="#4b5059"/>
+              </radialGradient>
+              <radialGradient id="mist" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+              </radialGradient>
+              <pattern id="flake" width="8" height="8" patternUnits="userSpaceOnUse">
+                <circle cx="1" cy="2" r=".5" fill="#fff" opacity=".35"/><circle cx="5" cy="6" r=".4" fill="#fff" opacity=".25"/><circle cx="6.5" cy="1.5" r=".3" fill="#fff" opacity=".3"/>
+              </pattern>
+              <clipPath id="bodyClip"><path id="bodyPathClip"/></clipPath>
+              <clipPath id="sprayClip"><rect id="sprayRect" x="20" y="0" width="0" height="250"/></clipPath>
+            </defs>
+
+            <!-- floor shadow -->
+            <ellipse cx="300" cy="222" rx="270" ry="12" fill="#000" opacity=".6"/>
+
+            <!-- body (old color) -->
+            <path class="body" fill="url(#gOld)"/>
+            <!-- body (new color, revealed by spray) -->
+            <g clip-path="url(#sprayClip)"><path class="body" fill="url(#gNew)"/></g>
+            <!-- flake + gloss clipped to body -->
+            <g clip-path="url(#bodyClip)">
+              <rect x="0" y="0" width="600" height="250" fill="url(#flake)"/>
+              <path d="M40 140 Q300 118 566 138 L566 150 Q300 132 40 152Z" fill="#fff" opacity=".10"/>
+              <rect id="glossBar" x="-160" y="0" width="120" height="250" fill="url(#gloss)" transform="skewX(-20)"/>
+              <!-- dent damage -->
+              <g id="damage" opacity="1">
+                <ellipse cx="262" cy="146" rx="40" ry="18" fill="#000" opacity=".35"/>
+                <path d="M232 132 L250 146 L238 160 M262 128 L268 150 L284 162 M280 134 L292 146" stroke="#000" stroke-opacity=".45" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M236 150 Q262 160 290 142" stroke="#bfc4cc" stroke-opacity=".55" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <rect x="226" y="164" width="30" height="7" rx="3" fill="#8b9099" opacity=".7"/>
+              </g>
+              <!-- reflection body line (morphs) -->
+              <path id="bodyLine" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+            </g>
+            <!-- door seams -->
+            <path d="M188 112 L196 176 M306 106 L304 176 M412 108 L420 150" stroke="#000" stroke-opacity=".45" stroke-width="1.5" fill="none"/>
+            <rect x="268" y="120" width="20" height="4" rx="2" fill="#c9ced6" opacity=".8"/>
+            <rect x="380" y="118" width="20" height="4" rx="2" fill="#c9ced6" opacity=".8"/>
+            <!-- windows -->
+            <path d="M198 106 Q232 80 266 74 L300 72 L300 104 Z" fill="url(#glass)" stroke="#c9ced6" stroke-width="2.5"/>
+            <path d="M312 72 L368 72 Q402 76 432 102 L312 104 Z" fill="url(#glass)" stroke="#c9ced6" stroke-width="2.5"/>
+            <path d="M214 100 Q240 84 262 80 L250 100 Z" fill="#fff" opacity=".12"/>
+            <!-- lights -->
+            <path d="M548 128 Q562 130 564 142 L546 140 Z" fill="#fff3c4"/>
+            <path d="M42 136 L56 134 L56 148 L42 150 Z" fill="#ff2a3d"/>
+            <!-- bumpers -->
+            <rect x="540" y="156" width="28" height="6" rx="3" fill="#c9ced6" opacity=".9"/>
+            <rect x="36" y="158" width="26" height="6" rx="3" fill="#c9ced6" opacity=".9"/>
+            <!-- wheels -->
+            <g><circle cx="156" cy="182" r="38" fill="url(#tire)"/><circle cx="156" cy="182" r="22" fill="url(#rim)"/><circle cx="156" cy="182" r="6" fill="#2a2c33"/>
+              <g stroke="#5c616b" stroke-width="3"><path d="M156 162v40M136 182h40M142 168l28 28M170 168l-28 28"/></g></g>
+            <g><circle cx="456" cy="182" r="38" fill="url(#tire)"/><circle cx="456" cy="182" r="22" fill="url(#rim)"/><circle cx="456" cy="182" r="6" fill="#2a2c33"/>
+              <g stroke="#5c616b" stroke-width="3"><path d="M456 162v40M436 182h40M442 168l28 28M470 168l-28 28"/></g></g>
+
+            <!-- spray gun -->
+            <g id="gun" transform="translate(-80 0)" opacity="0">
+              <ellipse cx="0" cy="130" rx="34" ry="70" fill="url(#mist)" opacity=".55"/>
+              <g transform="translate(0 30)">
+                <path d="M-6 0 L18 -4 L22 4 L-6 8 Z" fill="#c9ced6"/>
+                <rect x="14" y="-14" width="18" height="14" rx="4" fill="#8d939d"/>
+                <path d="M22 6 L30 34 L22 36 L16 8Z" fill="#5c616b"/>
+                <circle cx="-8" cy="4" r="4" fill="#e0303f"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <div class="swatches" role="group" aria-label="Paint colors" id="swatches"></div>
+        <div class="booth-foot">
+          <div class="toggle" role="group" aria-label="Door panel condition">
+            <button type="button" id="btnDent" aria-pressed="true">Dent</button>
+            <button type="button" id="btnFix" aria-pressed="false">Repaired</button>
+          </div>
+          <a class="btn btn-chrome" href="#contact" style="padding:10px 16px;font-size:14px">Get this kind of finish → Free estimate</a>
+        </div>
+      </article>
+
+      <article class="tile t-bbb reveal">
+        <div class="badge">
+          <div class="seal" aria-hidden="true"><span><span>A+<small>BBB</small></span></span></div>
+          <div>
+            <span class="tag" style="margin-bottom:4px">Accredited since 1995</span>
+            <h3>BBB A+ Rating</h3>
+          </div>
+        </div>
+        <p style="margin-top:12px">An accredited member of the Better Business Bureau since 1995 with an A+ rating.</p>
+      </article>
+
+      <a class="tile t-call reveal" href="tel:+12545262777" aria-label="Call the shop at (254) 526-2777">
+        <span class="tag" style="color:#fff">Tap to call</span>
+        <div>
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+          <div class="num">(254)<br>526-2777</div>
+        </div>
+      </a>
+
+      <article class="tile t-hours reveal" aria-labelledby="hours-h">
+        <span class="tag">Shop hours</span>
+        <div><span class="status" id="status" aria-live="polite"><span class="dot"></span><span id="statusText">Checking hours…</span></span></div>
+        <h3 id="hours-h">Mon – Fri 8–5 · Sat – Sun Closed</h3>
+        <div class="hours-grid" id="hoursGrid" aria-hidden="true"></div>
+      </article>
+
+      <article class="tile t-svc reveal">
+        <span class="num-bg">01</span>
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 15l2-5c.4-1 1.2-1.6 2.2-1.6h9.6c1 0 1.8.6 2.2 1.6l2 5v3H3z"/><path d="M9 12l2 1.5 1.5-2 2 2"/></svg></div>
+        <h3>Collision Repair</h3>
+        <p>From fender-benders to major impacts — we restore structure, panels and finish after a crash.</p>
+      </article>
+      <article class="tile t-svc reveal">
+        <span class="num-bg">02</span>
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 18c3-1 4-6 8-6s5 5 8 6"/><path d="M12 4v4M8 6l1.5 2.5M16 6l-1.5 2.5"/></svg></div>
+        <h3>Auto Body Repair</h3>
+        <p>Dents, dings, crumpled panels and scrapes worked back to straight, clean lines.</p>
+      </article>
+      <article class="tile t-svc reveal">
+        <span class="num-bg">03</span>
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9v4H4z"/><path d="M13 9h3l2 2M8 11v3M6 14h4l1 6H5z"/><path d="M19 13v1M21 15v1M19 17v1"/></svg></div>
+        <h3>Auto Body Painting</h3>
+        <p>Panel touch-ups to full repaints, blended to match so the repair disappears.</p>
+      </article>
+      <article class="tile t-svc reveal">
+        <span class="num-bg">04</span>
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 17L6 7h12l3 10z"/><path d="M9 10l-2 4M13 9l-3 6"/></svg></div>
+        <h3>Windshield Replacement</h3>
+        <p>Cracked or chipped windshield? We replace it so you can see the road clearly again.</p>
+      </article>
+      <article class="tile t-svc reveal">
+        <span class="num-bg">05</span>
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M8 21h8M12 17v4M8 9l3 3"/></svg></div>
+        <h3>Auto Glass Installation</h3>
+        <p>Side windows, rear glass and more — installed properly and sealed tight.</p>
+      </article>
+      <article class="tile t-est reveal">
+        <span class="num-bg">06</span>
+        <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 3h7l4 4v14H7z"/><path d="M10 12h5M10 16h5M14 3v4h4"/></svg></div>
+        <h3>Free Estimates</h3>
+        <p>Bring it by during shop hours and we'll look it over and tell you what it needs — free.</p>
+        <a class="btn btn-red" href="#contact" style="margin-top:14px;padding:9px 16px;font-size:14px">Request one</a>
+      </article>
+
+      <article class="tile t-ins reveal">
+        <span class="tag">Insurance</span>
+        <h3>Filing a claim?</h3>
+        <p>We can work with your insurance claim — ask us. Call before you drop off and we'll explain how it works at our shop.</p>
+      </article>
+      <article class="tile t-area reveal">
+        <span class="tag">Service area</span>
+        <h3>Central Texas drivers</h3>
+        <p>Serving <b style="color:var(--text)">Killeen, Temple, Fort Hood</b> and <b style="color:var(--text)">Copperas Cove</b> from 621 S 2nd St.</p>
+      </article>
+      <article class="tile t-gallery reveal">
+        <span class="tag">Real work</span>
+        <h3>Before &amp; after gallery</h3>
+        <p>We keep a before-and-after gallery and photos of the shop. Ask to see real results when you stop in for your estimate.</p>
+      </article>
+    </div>
+  </div>
+
+  <!-- ROAD STEPS -->
+  <section class="road-sec" id="after-accident" aria-labelledby="road-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">After the crash</span>
+          <h2 class="sec" id="road-h">Four mile markers<br>back to the road.</h2>
+        </div>
+        <p>Accidents are stressful. Here's exactly what happens when you bring your vehicle to Complete Paint &amp; Body.</p>
+      </div>
+      <div class="road">
+        <div class="asphalt" aria-hidden="true"></div>
+        <ol class="steps">
+          <li class="step reveal">
+            <div class="marker" aria-hidden="true"><small>MILE</small>1</div>
+            <div class="step-card">
+              <h3>Call us</h3>
+              <p>Once everyone's safe, give us a ring at <a href="tel:+12545262777">(254) 526-2777</a>. Tell us what happened and ask about your insurance claim.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <div class="marker" aria-hidden="true"><small>MILE</small>2</div>
+            <div class="step-card">
+              <h3>Free estimate</h3>
+              <p>Bring the vehicle by 621 S 2nd St. We'll inspect the damage and walk you through a free estimate.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <div class="marker" aria-hidden="true"><small>MILE</small>3</div>
+            <div class="step-card">
+              <h3>Repair</h3>
+              <p>Body work, paint, collision repair or glass — our shop gets it done with your satisfaction as the #1 goal.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <div class="marker" aria-hidden="true"><small>MILE</small>4</div>
+            <div class="step-card">
+              <h3>Pick up</h3>
+              <p>We'll let you know when it's ready. Come check the finish and drive home.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+      <div class="road-note reveal">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e0303f" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16v.5"/></svg>
+        <span><b>Working with insurance?</b> We can work with your insurance claim — ask us when you call.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story" id="story" aria-labelledby="story-h">
+    <div class="wrap story-grid">
+      <div class="story-card reveal">
+        <span class="eyebrow">Why us</span>
+        <h2 class="sec" id="story-h">A Killeen shop with staying power.</h2>
+        <p>Complete Paint &amp; Body Shop has been proudly doing business since 1987. Since 1995 we've been an accredited member of the Better Business Bureau — and we hold an A+ rating.</p>
+        <p>That kind of track record comes from one simple rule: <b style="color:var(--text)">ensuring that our clients are 100% satisfied with our work is our #1 goal.</b> Whether it's a scraped bumper, a full collision repair or a new windshield, you get the same care.</p>
+        <a class="btn btn-red" href="tel:+12545262777" style="margin-top:8px">Call (254) 526-2777</a>
+      </div>
+      <div class="why">
+        <div class="reveal"><b>1987</b><span>Proudly doing business in Killeen since 1987.</span></div>
+        <div class="reveal"><b>A+</b><span>BBB accredited since 1995 with an A+ rating.</span></div>
+        <div class="reveal"><b>$0</b><span>Free estimates — come by and we'll look it over.</span></div>
+        <div class="reveal"><b>100%</b><span>Client satisfaction is our #1 goal.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow">Free estimate</span>
+          <h2 class="sec" id="contact-h">Tell us about the damage.</h2>
+        </div>
+        <p>Send the basics and we'll follow up — or just call. Estimates are always free.</p>
+      </div>
+      <div class="contact-grid">
+        <form class="quote reveal" id="quoteForm" novalidate>
+          <div class="fields">
+            <div class="f"><label for="fn">Name</label><input id="fn" name="name" autocomplete="name" required></div>
+            <div class="f"><label for="fp">Phone</label><input id="fp" name="phone" type="tel" autocomplete="tel" required></div>
+            <div class="f"><label for="fe">Email</label><input id="fe" name="email" type="email" autocomplete="email"></div>
+            <div class="f"><label for="fv">Vehicle (year / make / model)</label><input id="fv" name="vehicle"></div>
+            <div class="f"><label for="fd">Damage type</label>
+              <select id="fd" name="damage">
+                <option value="">Choose one…</option>
+                <option>Collision damage</option>
+                <option>Dents / body damage</option>
+                <option>Paint — scratches, fading, repaint</option>
+                <option>Windshield replacement</option>
+                <option>Other auto glass</option>
+                <option>Not sure — need an estimate</option>
+              </select>
+            </div>
+            <div class="f"><label for="fi">Insurance claim?</label>
+              <select id="fi" name="insurance">
+                <option value="">Select…</option>
+                <option>Yes, filing a claim</option>
+                <option>No, paying myself</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="f full"><label for="fm">What happened?</label><textarea id="fm" name="message" placeholder="Where is the damage, and how did it happen?"></textarea></div>
+          </div>
+          <div class="photo-note">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+            <span><b style="color:var(--text)">Have photos?</b> You can bring photos when you visit — along with any insurance paperwork.</span>
+          </div>
+          <button class="btn btn-red" type="submit">Request my free estimate</button>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite">Thanks! This is a concept preview, so nothing was sent. Please call Complete Paint &amp; Body Shop at <a href="tel:+12545262777" style="font-weight:700">(254) 526-2777</a> to set up your free estimate.</div>
+        </form>
+
+        <div class="info">
+          <div class="info-card reveal">
+            <dl>
+              <dt>Address</dt><dd>621 S 2nd St<br>Killeen, TX 76541</dd>
+              <dt>Phone</dt><dd><a href="tel:+12545262777">(254) 526-2777</a></dd>
+              <dt>Fax</dt><dd>(254) 526-2132</dd>
+              <dt>Email</dt><dd><a href="mailto:s.olier68@gmail.com">s.olier68@gmail.com</a></dd>
+              <dt>Hours</dt><dd>Mon – Fri 8–5<br>Sat – Sun Closed</dd>
+              <dt>Serving</dt><dd>Killeen, Temple, Fort Hood, Copperas Cove</dd>
+            </dl>
+          </div>
+          <div class="map reveal">
+            <iframe title="Map to Complete Paint & Body Shop, 621 S 2nd St, Killeen, TX" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=621%20S%202nd%20St%2C%20Killeen%2C%20TX%2076541&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <p style="font-family:var(--display);color:var(--text);font-size:14px;letter-spacing:.04em">COMPLETE PAINT &amp; BODY SHOP</p>
+      <p>621 S 2nd St, Killeen, TX 76541 · <a href="tel:+12545262777">(254) 526-2777</a> · Proudly doing business since 1987</p>
+    </div>
+    <p class="credit">Concept preview by Phanny Sangeetham</p>
+  </div>
+</footer>
+
+<a class="btn btn-red mcall" href="tel:+12545262777" aria-label="Call Complete Paint & Body Shop at (254) 526-2777">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+  Call for a free estimate
+</a>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* reveals */
+  var els = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reduce){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+    },{threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else { els.forEach(function(el){ el.classList.add('in'); }); }
+
+  /* hours / open now (America/Chicago) */
+  var days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function chicagoNow(){
+    try{
+      var parts = new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+      var o={}; parts.forEach(function(p){o[p.type]=p.value;});
+      var h=parseInt(o.hour,10)%24, m=parseInt(o.minute,10);
+      return {d:days.indexOf(o.weekday), mins:h*60+m};
+    }catch(e){ var n=new Date(); return {d:n.getDay(), mins:n.getHours()*60+n.getMinutes()}; }
+  }
+  function renderHours(){
+    var now=chicagoNow(), open = now.d>=1 && now.d<=5 && now.mins>=480 && now.mins<1020;
+    var st=document.getElementById('status'), tx=document.getElementById('statusText');
+    st.className='status '+(open?'open':'closed');
+    if(open){ var left=1020-now.mins; tx.textContent='Open now · closes at 5 PM'+(left<=60?' ('+left+' min left)':''); }
+    else {
+      var msg;
+      if(now.d>=1&&now.d<=5&&now.mins<480) msg='Closed · opens today at 8 AM';
+      else if(now.d>=1&&now.d<=4) msg='Closed · opens tomorrow at 8 AM';
+      else msg='Closed · opens Monday at 8 AM';
+      tx.textContent=msg;
+    }
+    var g=document.getElementById('hoursGrid'); g.innerHTML='';
+    [1,2,3,4,5,6,0].forEach(function(d){
+      var el=document.createElement('div'); var wk=d>=1&&d<=5;
+      el.className='day'+(wk?'':' off')+(d===now.d?' today':'');
+      el.innerHTML='<b>'+days[d]+'</b>'+(wk?'8–5':'Closed');
+      g.appendChild(el);
+    });
+  }
+  renderHours(); setInterval(renderHours,60000);
+
+  /* form */
+  document.getElementById('quoteForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var m=document.getElementById('formMsg'); m.classList.add('show'); m.focus && m.setAttribute('tabindex','-1'); m.focus();
+  });
+
+  /* ===== PAINT BOOTH ===== */
+  var BODY='M40 172 L40 142 Q42 124 70 120 L176 110 Q216 72 262 64 L370 62 Q412 64 452 102 L532 114 Q566 120 567 142 L567 172 Q567 180 557 180 L502 180 A46 46 0 0 0 410 180 L202 180 A46 46 0 0 0 110 180 L50 180 Q40 180 40 172 Z';
+  document.querySelectorAll('#car .body').forEach(function(p){p.setAttribute('d',BODY);});
+  document.getElementById('bodyPathClip').setAttribute('d',BODY);
+
+  var paints=[
+    {n:'Candy Red',     c:['#ff5468','#c8102e','#4a0510']},
+    {n:'Midnight Blue', c:['#5b7bd6','#1a2f6e','#060c22']},
+    {n:'Pearl White',   c:['#ffffff','#e7e3da','#8f8b84']},
+    {n:'Gunmetal',      c:['#8a9099','#3b3f47','#101114']},
+    {n:'Racing Green',  c:['#3fa271','#0f5132','#03170e']},
+    {n:'Sunburst Orange',c:['#ffb15a','#f06a12','#5c1f02']}
+  ];
+  var wrap=document.getElementById('swatches'), current=0, busy=false, raf=null;
+  paints.forEach(function(p,i){
+    var b=document.createElement('button'); b.type='button'; b.className='sw';
+    b.setAttribute('aria-pressed', i===0?'true':'false');
+    b.setAttribute('aria-label','Paint the car '+p.n);
+    b.innerHTML='<i style="background:radial-gradient(circle at 35% 30%,'+p.c[0]+','+p.c[1]+' 55%,'+p.c[2]+')"></i>'+p.n;
+    b.addEventListener('click',function(){ paint(i); });
+    wrap.appendChild(b);
+  });
+  function setStops(prefix,c){ for(var k=0;k<3;k++) document.getElementById(prefix+(k+1)).setAttribute('stop-color',c[k]); }
+  var rect=document.getElementById('sprayRect'), gun=document.getElementById('gun'), gloss=document.getElementById('glossBar');
+  function ease(t){ return t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2; }
+
+  function paint(i){
+    if(i===current && !busy) { glossSweep(); return; }
+    var btns=wrap.querySelectorAll('.sw');
+    btns.forEach(function(b,k){ b.setAttribute('aria-pressed', k===i?'true':'false'); });
+    document.getElementById('paintName').textContent=paints[i].n;
+    if(raf) cancelAnimationFrame(raf);
+    // commit whatever is showing as the old color
+    setStops('o', paints[current].c);
+    if(busy){ setStops('o', paints[current].c); }
+    current=i; setStops('n', paints[i].c);
+    if(reduce){ setStops('o',paints[i].c); rect.setAttribute('width',0); return; }
+    busy=true; var start=null, dur=1500;
+    gun.setAttribute('opacity','1');
+    function step(ts){
+      if(!start) start=ts; var t=Math.min(1,(ts-start)/dur), e=ease(t);
+      var x=20+e*560;
+      rect.setAttribute('width', x-20);
+      gun.setAttribute('transform','translate('+(x)+' '+(Math.sin(t*Math.PI*6)*10)+')');
+      if(t<1){ raf=requestAnimationFrame(step); }
+      else {
+        setStops('o',paints[i].c); rect.setAttribute('width',0);
+        gun.setAttribute('opacity','0'); busy=false; glossSweep();
+      }
+    }
+    raf=requestAnimationFrame(step);
+  }
+  var graf=null;
+  function glossSweep(){
+    if(reduce) return;
+    if(graf) cancelAnimationFrame(graf);
+    var s=null, dur=1100;
+    function g(ts){ if(!s) s=ts; var t=Math.min(1,(ts-s)/dur); gloss.setAttribute('x', -160+ease(t)*900); if(t<1) graf=requestAnimationFrame(g); }
+    graf=requestAnimationFrame(g);
+  }
+
+  /* dent morph: body reflection line + damage fade */
+  var line=document.getElementById('bodyLine'), dmg=document.getElementById('damage');
+  // same command structure: M + 4 Q segments
+  var dented=[40,138, 150,130,210,132, 238,134,250,152, 262,166,282,146, 300,132,420,128, 520,126,566,130];
+  var smooth=[40,138, 150,130,210,131, 238,131,250,131, 262,131,282,131, 300,131,420,128, 520,126,566,130];
+  function lineD(a){ return 'M'+a[0]+' '+a[1]+' Q'+a[2]+' '+a[3]+' '+a[4]+' '+a[5]+' Q'+a[6]+' '+a[7]+' '+a[8]+' '+a[9]+' Q'+a[10]+' '+a[11]+' '+a[12]+' '+a[13]+' Q'+a[14]+' '+a[15]+' '+a[16]+' '+a[17]+' Q'+a[18]+' '+a[19]+' '+a[20]+' '+a[21]; }
+  var state=0, mraf=null; // 0 = dented, 1 = repaired
+  function apply(p){
+    var a=dented.map(function(v,k){ return v+(smooth[k]-v)*p; });
+    line.setAttribute('d', lineD(a));
+    dmg.setAttribute('opacity', (1-p).toFixed(3));
+    dmg.setAttribute('transform','translate(0 '+(p*-4).toFixed(2)+')');
+  }
+  apply(0);
+  function morph(to){
+    var b1=document.getElementById('btnDent'), b2=document.getElementById('btnFix');
+    b1.setAttribute('aria-pressed', to===0?'true':'false'); b2.setAttribute('aria-pressed', to===1?'true':'false');
+    if(mraf) cancelAnimationFrame(mraf);
+    if(reduce){ state=to; apply(to); return; }
+    var from=state, s=null, dur=900;
+    function f(ts){ if(!s) s=ts; var t=Math.min(1,(ts-s)/dur); state=from+(to-from)*ease(t); apply(state); if(t<1) mraf=requestAnimationFrame(f); else if(to===1) glossSweep(); }
+    mraf=requestAnimationFrame(f);
+  }
+  document.getElementById('btnDent').addEventListener('click',function(){ morph(0); });
+  document.getElementById('btnFix').addEventListener('click',function(){ morph(1); });
+
+  // intro sweep when booth comes into view
+  var booth=document.getElementById('booth'), played=false;
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(en,obs){ en.forEach(function(e){ if(e.isIntersecting && !played){ played=true; obs.disconnect(); setTimeout(glossSweep,600);} }); },{threshold:.4}).observe(booth);
+  }
+})();
+</script>
+</body>
+</html>

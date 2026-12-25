@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hunt Plumbing | Family Owned &amp; Operated Plumbing in Belton, TX (Concept)</title>
+<meta name="description" content="Concept redesign for Hunt Plumbing LLC, Belton, Texas. Responsible Master Plumber M-43610. Residential, commercial and new-construction plumbing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,300..900&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#08111f; --navy:#0f1d33; --navy2:#152742;
+  --copper:#c7773f; --copper2:#e0955a; --brass:#d9b45a; --steel:#9aa7b8;
+  --text:#e8edf4; --muted:#b4bfcd; --line:rgba(154,167,184,.18);
+  --disp:"Anybody", "Arial Narrow", sans-serif; --body:"Public Sans", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.6;overflow-x:hidden}
+a{color:var(--copper2)}
+img,svg{max-width:100%}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brass);color:var(--ink);padding:8px 14px;z-index:100}
+.skip:focus{left:10px}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+
+/* banner */
+.concept{background:linear-gradient(90deg,#3a2112,#5a3219,#3a2112);color:#fbe7d4;text-align:center;font-size:13.5px;padding:8px 14px;letter-spacing:.02em;border-bottom:1px solid rgba(224,149,90,.4);position:relative;z-index:60}
+.concept strong{color:#fff}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(8,17,31,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{font-family:var(--disp);font-stretch:130%;font-weight:800;font-size:20px;letter-spacing:.02em;display:block;line-height:1}
+.brand small{display:block;font-family:var(--disp);font-stretch:75%;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass);margin-top:4px}
+nav.main{display:flex;gap:26px}
+nav.main a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:500;position:relative}
+nav.main a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;background:var(--copper2);transition:right .25s}
+nav.main a:hover{color:#fff}
+nav.main a:hover::after{right:0}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--disp);font-stretch:110%;font-weight:700;letter-spacing:.03em;text-decoration:none;border-radius:999px;padding:13px 22px;border:0;cursor:pointer;font-size:16px;transition:transform .2s, box-shadow .2s, background .2s}
+.btn svg{width:18px;height:18px}
+.btn-copper{background:linear-gradient(135deg,var(--copper2),var(--copper));color:#1b0e05;box-shadow:0 8px 24px -10px rgba(224,149,90,.7)}
+.btn-copper:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px rgba(224,149,90,.85)}
+.btn-ghost{background:transparent;color:var(--text);border:1.5px solid rgba(217,180,90,.55)}
+.btn-ghost:hover{background:rgba(217,180,90,.1);transform:translateY(-2px)}
+.top .btn{padding:10px 18px;font-size:15px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:80px 0 90px;background:
+  radial-gradient(900px 500px at 78% 40%,rgba(199,119,63,.18),transparent 60%),
+  radial-gradient(700px 500px at 10% 0%,rgba(21,39,66,.9),transparent 70%),
+  linear-gradient(180deg,var(--navy),var(--ink))}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(154,167,184,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(154,167,184,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{font-family:var(--disp);font-stretch:70%;font-weight:600;text-transform:uppercase;letter-spacing:.28em;color:var(--brass);font-size:14px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--copper2)}
+h1,h2,h3{font-family:var(--disp);line-height:1.02;margin:0}
+h1{font-stretch:135%;font-weight:850;font-size:clamp(40px,6.2vw,82px);letter-spacing:-.01em;margin:18px 0 22px}
+h1 .cu{background:linear-gradient(100deg,var(--copper2),var(--brass) 60%,var(--copper));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--muted);max-width:560px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 34px}
+.hero-facts{display:flex;flex-wrap:wrap;gap:10px 26px;padding:0;margin:0;list-style:none;color:var(--steel);font-size:14.5px}
+.hero-facts li{display:flex;align-items:center;gap:8px}
+.hero-facts li::before{content:"★";color:var(--brass);font-size:12px}
+.badge-wrap{position:relative;display:grid;place-items:center}
+.badge{width:min(440px,100%);aspect-ratio:1;filter:drop-shadow(0 30px 50px rgba(0,0,0,.55))}
+.badge .ring{animation:spin 60s linear infinite;transform-origin:250px 250px}
+.badge .glint{animation:glint 5s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes glint{0%,60%{transform:translateX(-420px)}100%{transform:translateX(420px)}}
+
+/* license strip */
+.license{background:linear-gradient(90deg,#0f1d33,#132643,#0f1d33);border-block:1px solid rgba(217,180,90,.25)}
+.license .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.license div{padding:22px 20px;border-left:1px solid var(--line)}
+.license div:first-child{border-left:0}
+.license dt{font-family:var(--disp);font-stretch:70%;letter-spacing:.2em;text-transform:uppercase;font-size:12px;color:var(--steel)}
+.license dd{margin:4px 0 0;font-family:var(--disp);font-stretch:115%;font-weight:700;font-size:19px;color:#fff}
+.license dd a{color:#fff;text-decoration:none}
+.license dd.gold{color:var(--brass)}
+
+section{padding:96px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+h2{font-stretch:125%;font-weight:800;font-size:clamp(32px,4.4vw,54px);margin-top:12px}
+.sec-head p{max-width:440px;color:var(--muted);margin:0}
+
+/* services accordion spec table */
+.spec{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:linear-gradient(180deg,rgba(15,29,51,.7),rgba(8,17,31,.7))}
+.spec-group{border-top:1px solid var(--line)}
+.spec-group:first-child{border-top:0}
+.group-head{display:grid;grid-template-columns:70px 1fr auto;align-items:center;gap:16px;padding:22px 26px;background:linear-gradient(90deg,rgba(199,119,63,.14),transparent 60%)}
+.group-head .code{font-family:var(--disp);font-stretch:60%;font-weight:700;font-size:13px;letter-spacing:.2em;color:var(--copper2);border:1px solid rgba(224,149,90,.45);border-radius:6px;padding:4px 8px;text-align:center}
+.group-head h3{font-stretch:130%;font-weight:800;font-size:22px}
+.group-head span.n{font-family:var(--disp);font-stretch:70%;letter-spacing:.15em;font-size:13px;color:var(--steel);text-transform:uppercase}
+.spec-cols{display:grid;grid-template-columns:70px 1fr 200px 44px;gap:16px;padding:8px 26px;font-family:var(--disp);font-stretch:65%;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:var(--steel);border-bottom:1px solid var(--line);background:rgba(8,17,31,.6)}
+.row{border-bottom:1px solid rgba(154,167,184,.09)}
+.row:last-child{border-bottom:0}
+.row button{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:70px 1fr 200px 44px;gap:16px;align-items:center;padding:16px 26px;cursor:pointer;transition:background .2s}
+.row button:hover{background:rgba(154,167,184,.06)}
+.row button:focus-visible{outline:3px solid var(--brass);outline-offset:-3px}
+.row .ref{font-family:var(--disp);font-stretch:60%;color:var(--steel);font-size:14px;letter-spacing:.1em}
+.row .name{font-weight:600;font-size:17px;color:#fff}
+.row .tags{display:flex;gap:6px;flex-wrap:wrap}
+.tag{font-family:var(--disp);font-stretch:70%;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding:3px 9px;border-radius:99px;border:1px solid rgba(154,167,184,.35);color:var(--steel)}
+.tag.res{border-color:rgba(224,149,90,.5);color:var(--copper2)}
+.tag.com{border-color:rgba(217,180,90,.5);color:var(--brass)}
+.tag.new{border-color:rgba(154,167,184,.55);color:#cfd8e3}
+.row .pm{width:32px;height:32px;border-radius:50%;border:1px solid rgba(217,180,90,.5);display:grid;place-items:center;transition:transform .3s, background .3s}
+.row .pm::before{content:"+";color:var(--brass);font-weight:700;font-size:19px;line-height:1}
+.row button[aria-expanded="true"] .pm{transform:rotate(45deg);background:rgba(217,180,90,.15)}
+.row button[aria-expanded="true"] .name{color:var(--copper2)}
+.panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+.panel>div{overflow:hidden}
+.row.open .panel{grid-template-rows:1fr}
+.panel p{margin:0;padding:0 26px 20px calc(26px + 70px + 16px);color:var(--muted);max-width:820px}
+.svc-note{margin-top:18px;color:var(--steel);font-size:14.5px}
+
+/* camera */
+.cam-sec{background:radial-gradient(800px 500px at 20% 50%,rgba(199,119,63,.1),transparent 60%),linear-gradient(180deg,var(--ink),var(--navy) 50%,var(--ink))}
+.cam-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.cam-copy p{color:var(--muted)}
+.example-flag{display:inline-flex;align-items:center;gap:8px;background:rgba(217,180,90,.12);border:1px solid rgba(217,180,90,.45);color:var(--brass);font-family:var(--disp);font-stretch:80%;font-weight:600;letter-spacing:.08em;font-size:14px;padding:7px 14px;border-radius:8px;margin:6px 0 18px}
+.viewer{position:relative;background:linear-gradient(145deg,#1a2a44,#0b1526);border:1px solid rgba(154,167,184,.25);border-radius:28px;padding:22px;box-shadow:0 40px 80px -30px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,255,255,.06)}
+.viewer-top{display:flex;justify-content:space-between;align-items:center;font-family:var(--disp);font-stretch:65%;letter-spacing:.2em;font-size:12.5px;color:var(--steel);text-transform:uppercase;margin-bottom:14px;gap:10px}
+.rec{display:flex;align-items:center;gap:7px;color:#ff8b7a}
+.rec i{width:9px;height:9px;border-radius:50%;background:#ff5a45;box-shadow:0 0 10px #ff5a45;animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:.2}}
+.lens{position:relative;width:100%;aspect-ratio:1;border-radius:50%;overflow:hidden;background:#04080f;border:6px solid #23344f;box-shadow:0 0 0 2px #0a1322, inset 0 0 40px rgba(0,0,0,.9)}
+.lens svg{display:block;width:100%;height:100%}
+.hud{position:absolute;inset:0;pointer-events:none}
+.hud .dist{position:absolute;left:50%;bottom:8%;transform:translateX(-50%);font-family:var(--disp);font-stretch:70%;font-weight:700;font-size:clamp(18px,3vw,24px);letter-spacing:.12em;color:#e6f2ff;background:rgba(4,8,15,.65);border:1px solid rgba(154,167,184,.35);border-radius:8px;padding:3px 12px;white-space:nowrap}
+.hud .cross{position:absolute;left:50%;top:50%;width:26px;height:26px;transform:translate(-50%,-50%);opacity:.4}
+.hud .cross::before,.hud .cross::after{content:"";position:absolute;background:#cfe3ff}
+.hud .cross::before{left:50%;top:0;bottom:0;width:1px}
+.hud .cross::after{top:50%;left:0;right:0;height:1px}
+.callout{position:absolute;left:50%;top:9%;transform:translate(-50%,-6px);background:rgba(8,17,31,.88);border:1.5px solid var(--copper2);color:#fff;border-radius:10px;padding:7px 14px;font-size:14px;text-align:center;opacity:0;transition:opacity .3s, transform .3s;max-width:78%;line-height:1.3}
+.callout b{display:block;font-family:var(--disp);font-stretch:110%;font-weight:800;color:var(--copper2);font-size:15px;letter-spacing:.03em}
+.callout small{color:var(--steel);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
+.callout.on{opacity:1;transform:translate(-50%,0)}
+.controls{margin-top:20px}
+.controls label{display:flex;justify-content:space-between;font-family:var(--disp);font-stretch:70%;letter-spacing:.18em;text-transform:uppercase;font-size:12.5px;color:var(--steel)}
+.controls output{color:var(--brass);font-weight:700}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:10px;border-radius:99px;background:linear-gradient(90deg,var(--copper2) var(--p,0%),#22324c var(--p,0%));margin:12px 0 8px;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe3a8,var(--brass) 55%,#8c6c25);border:3px solid #0b1526;box-shadow:0 0 0 2px var(--brass)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--brass);border:3px solid #0b1526}
+.ticks{position:relative;height:18px;font-family:var(--disp);font-stretch:65%;font-size:11.5px;color:var(--steel)}
+.ticks span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.jumps{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.jumps button{font-family:var(--body);font-size:13.5px;font-weight:600;color:var(--text);background:rgba(154,167,184,.08);border:1px solid rgba(154,167,184,.3);padding:7px 12px;border-radius:99px;cursor:pointer;transition:background .2s,border-color .2s}
+.jumps button:hover,.jumps button.hit{background:rgba(224,149,90,.15);border-color:var(--copper2)}
+.jumps button b{color:var(--brass);font-family:var(--disp);font-stretch:70%;margin-right:4px}
+.cam-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.cam-list li{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:start;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:rgba(15,29,51,.6)}
+.cam-list .ft{font-family:var(--disp);font-stretch:70%;font-weight:800;color:var(--copper2);font-size:20px;line-height:1.1}
+.cam-list b{color:#fff}
+.cam-list span{color:var(--muted);font-size:15px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:4%;right:4%;top:34px;height:2px;background:linear-gradient(90deg,var(--copper),var(--brass),var(--steel));opacity:.5}
+.step{position:relative;padding:0 18px}
+.step .num{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:var(--navy);border:2px solid var(--copper2);font-family:var(--disp);font-stretch:130%;font-weight:800;font-size:24px;color:var(--copper2);position:relative;z-index:1;transition:transform .3s, background .3s}
+.step:hover .num{transform:scale(1.08);background:#1c2f4e}
+.step h3{font-stretch:115%;font-size:20px;margin:22px 0 8px}
+.step p{color:var(--muted);margin:0;font-size:15.5px}
+
+/* story timeline */
+.story{background:linear-gradient(180deg,var(--navy),var(--ink))}
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:start}
+.story-intro p{color:var(--muted)}
+.owner-card{margin-top:28px;padding:24px;border-radius:18px;border:1px solid rgba(217,180,90,.35);background:linear-gradient(135deg,rgba(217,180,90,.1),rgba(15,29,51,.4));display:flex;gap:18px;align-items:center}
+.owner-card svg{width:64px;height:64px;flex:none}
+.owner-card b{font-family:var(--disp);font-stretch:120%;font-size:21px;display:block}
+.owner-card span{color:var(--brass);font-size:14.5px}
+.timeline{list-style:none;margin:0;padding:0 0 0 46px;position:relative}
+.timeline::before{content:"";position:absolute;left:15px;top:8px;bottom:8px;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--steel),var(--copper2) 60%,var(--brass))}
+.timeline li{position:relative;padding:0 0 44px}
+.timeline li:last-child{padding-bottom:0}
+.timeline .dot{position:absolute;left:-46px;top:2px;width:33px;height:33px;border-radius:50%;background:var(--ink);border:3px solid var(--copper2);display:grid;place-items:center}
+.timeline .dot::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--copper2)}
+.timeline li.star .dot{border-color:var(--brass);background:#1a2234}
+.timeline li.star .dot::after{display:none}
+.timeline li.star .dot svg{width:20px;height:20px}
+.timeline .yr{font-family:var(--disp);font-stretch:140%;font-weight:850;font-size:34px;color:#fff;line-height:1}
+.timeline li.star .yr{font-size:24px;color:var(--brass)}
+.timeline h3{font-stretch:110%;font-weight:700;font-size:20px;margin:8px 0 6px;color:var(--copper2)}
+.timeline p{margin:0;color:var(--muted)}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:60px}
+.why div{padding:24px;border-radius:16px;border:1px solid var(--line);background:rgba(15,29,51,.55);transition:transform .25s,border-color .25s}
+.why div:hover{transform:translateY(-4px);border-color:rgba(224,149,90,.5)}
+.why h3{font-stretch:115%;font-size:19px;margin-bottom:8px}
+.why p{margin:0;color:var(--muted);font-size:15.5px}
+
+/* area */
+.area-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:12px;padding:0;margin:0;list-style:none}
+.chip{font-family:var(--disp);font-weight:700;letter-spacing:.02em;color:var(--text);background:rgba(15,29,51,.8);border:1.5px solid rgba(154,167,184,.3);border-radius:99px;padding:10px 18px;cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:8px}
+.chip::before{content:"★";color:var(--steel);font-size:12px;transition:color .2s}
+.chip:hover{border-color:var(--copper2);transform:translateY(-2px)}
+.chip[aria-pressed="true"]{background:linear-gradient(135deg,var(--copper2),var(--copper));color:#1b0e05;border-color:transparent}
+.chip[aria-pressed="true"]::before{color:#1b0e05}
+.chip.s1{font-size:22px;font-stretch:130%}
+.chip.s2{font-size:18px;font-stretch:115%}
+.chip.s3{font-size:15.5px;font-stretch:95%}
+.checker{padding:30px;border-radius:20px;border:1px solid rgba(217,180,90,.35);background:linear-gradient(160deg,#13233d,#0a1424)}
+.checker h3{font-stretch:120%;font-size:24px;margin-bottom:6px}
+.checker p{color:var(--muted);margin:0 0 18px;font-size:15.5px}
+.check-row{display:flex;gap:10px}
+.check-row input{flex:1;min-width:0}
+.result{margin-top:16px;min-height:52px;padding:12px 16px;border-radius:12px;font-size:15.5px;display:none}
+.result.ok{display:block;background:rgba(217,180,90,.12);border:1px solid rgba(217,180,90,.5);color:#f4e3b8}
+.result.no{display:block;background:rgba(154,167,184,.1);border:1px solid rgba(154,167,184,.4);color:#dbe3ec}
+.result a{color:var(--copper2);font-weight:700}
+
+/* form */
+input,select,textarea{font:inherit;font-size:16px;color:var(--text);background:#0a1528;border:1.5px solid rgba(154,167,184,.3);border-radius:10px;padding:12px 14px;width:100%;transition:border-color .2s, box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--copper2);box-shadow:0 0 0 3px rgba(224,149,90,.2)}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--brass) 50%),linear-gradient(135deg,var(--brass) 50%,transparent 50%);background-position:calc(100% - 20px) 52%,calc(100% - 14px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:40px}
+.quote-sec{background:radial-gradient(700px 500px at 85% 20%,rgba(199,119,63,.14),transparent 60%),var(--ink)}
+.quote-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.quote-side p{color:var(--muted)}
+.contact-list{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:14px}
+.contact-list li{display:flex;gap:14px;align-items:flex-start}
+.contact-list .ic{width:42px;height:42px;border-radius:12px;flex:none;display:grid;place-items:center;background:rgba(224,149,90,.12);border:1px solid rgba(224,149,90,.35)}
+.contact-list .ic svg{width:20px;height:20px}
+.contact-list small{display:block;font-family:var(--disp);font-stretch:70%;letter-spacing:.18em;text-transform:uppercase;color:var(--steel);font-size:12px}
+.contact-list a,.contact-list span.v{color:#fff;text-decoration:none;font-weight:600;word-break:break-word}
+.contact-list a:hover{color:var(--copper2)}
+form.quote{padding:34px;border-radius:22px;background:linear-gradient(160deg,#13233d,#0b1628);border:1px solid rgba(154,167,184,.22);box-shadow:0 30px 70px -30px rgba(0,0,0,.8)}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.f-grid .full{grid-column:1/-1}
+form.quote label{display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:#dbe3ec}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg label{margin:0;display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border:1.5px solid rgba(154,167,184,.3);border-radius:99px;cursor:pointer;font-weight:500}
+.seg input{width:auto;accent-color:var(--copper2)}
+.seg label:has(input:checked){border-color:var(--copper2);background:rgba(224,149,90,.12)}
+.photo-note{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:12px;border:1.5px dashed rgba(217,180,90,.5);background:rgba(217,180,90,.07);font-size:14.5px;color:#e9dcb8}
+.photo-note svg{width:22px;height:22px;flex:none;margin-top:2px}
+.form-msg{display:none;margin-top:18px;padding:16px;border-radius:12px;background:rgba(224,149,90,.13);border:1px solid var(--copper2);color:#fbe7d4}
+.form-msg.show{display:block}
+.form-msg a{color:#fff;font-weight:700}
+.f-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:6px}
+.f-actions small{color:var(--steel)}
+
+/* map */
+.map-sec{padding:0 0 96px}
+.map-card{display:grid;grid-template-columns:1fr 1.4fr;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:var(--navy)}
+.map-info{padding:36px}
+.map-info h3{font-stretch:125%;font-size:28px;margin-bottom:14px}
+.map-info p{color:var(--muted);margin:0 0 10px}
+.map-card iframe{width:100%;height:100%;min-height:340px;border:0;filter:grayscale(.4) contrast(1.05) brightness(.85)}
+
+footer{border-top:1px solid var(--line);padding:46px 0 40px;background:#060d18}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer p{margin:0;color:var(--steel);font-size:14.5px}
+footer .credit{font-size:12.5px;opacity:.8}
+
+.callfab{display:none}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  nav.main{display:none}
+  .hero .wrap,.cam-grid,.story-grid,.area-grid,.quote-grid,.map-card{grid-template-columns:1fr}
+  .badge-wrap{order:-1}
+  .badge{width:min(320px,80%)}
+  .license .wrap{grid-template-columns:1fr 1fr}
+  .license div:nth-child(3){border-left:0}
+  .license div:nth-child(n+3){border-top:1px solid var(--line)}
+  .steps{grid-template-columns:1fr 1fr;row-gap:40px}
+  .steps::before{display:none}
+  .why{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  body{font-size:16px;padding-bottom:78px}
+  section{padding:70px 0}
+  .wrap{width:calc(100% - 32px)}
+  .top .wrap{height:64px}
+  .top .btn .t{display:none}
+  .top .btn{padding:10px 12px}
+  .brand b{font-size:17px}
+  .hero{padding:44px 0 60px}
+  .spec-cols{display:none}
+  .group-head{grid-template-columns:auto 1fr;padding:18px 16px}
+  .group-head span.n{grid-column:1/-1}
+  .row button{grid-template-columns:1fr 36px;padding:14px 16px;gap:6px 12px}
+  .row .ref{display:none}
+  .row .tags{grid-row:2;grid-column:1}
+  .row .pm{grid-row:1/3;grid-column:2}
+  .panel p{padding:0 16px 18px}
+  .viewer{padding:14px;border-radius:20px}
+  .steps{grid-template-columns:1fr}
+  .step{padding:0;display:grid;grid-template-columns:68px 1fr;gap:0 18px}
+  .step h3{margin:8px 0 6px}
+  .step .num{grid-row:1/3}
+  .f-grid{grid-template-columns:1fr}
+  form.quote{padding:22px}
+  .check-row{flex-direction:column}
+  .map-info{padding:26px}
+  .callfab{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:70;justify-content:center;padding:16px;font-size:17px}
+  .timeline .yr{font-size:28px}
+  .callout{max-width:90%;padding:5px 10px;font-size:12px;top:6%}
+  .callout b{font-size:13px}
+  .callout small{font-size:9.5px;letter-spacing:.04em}
+  .viewer-top{font-size:10.5px;letter-spacing:.12em}
+  .viewer-top span{white-space:nowrap}
+  .license dd{font-size:16px}
+  .license div{padding:16px 14px}
+}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" role="note">Concept redesign prepared for <strong>Hunt Plumbing</strong>. Not the official website.</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="star" viewBox="0 0 100 100"><path d="M50 4l13.2 30.8 33.3 2.9-25.3 21.9 7.6 32.6L50 75 21.2 92.2l7.6-32.6L3.5 37.7l33.3-2.9z"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></symbol>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d78e"/><stop offset=".5" stop-color="#d9b45a"/><stop offset="1" stop-color="#9c7a2e"/></linearGradient>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Hunt Plumbing home">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star" fill="url(#gold)"/></svg>
+      <span><b>HUNT PLUMBING</b><small>Belton, Texas</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#camera">Camera Inspection</a>
+      <a href="#story">Our Story</a>
+      <a href="#area">Service Area</a>
+      <a href="#quote">Quote</a>
+    </nav>
+    <a class="btn btn-copper" href="tel:+12544930269" aria-label="Call Hunt Plumbing at 254-493-0269"><svg aria-hidden="true"><use href="#phone"/></svg><span class="t">254-493-0269</span></a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow">Family Owned &amp; Operated</div>
+      <h1 id="hero-h">Belton plumbing, run by a <span class="cu">Master Plumber.</span></h1>
+      <p class="lead">Hunt Plumbing LLC handles residential, commercial and new-construction plumbing across Bell County and beyond — led by owner Justis Hunt, Responsible Master Plumber, license M-43610.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-copper" href="tel:+12544930269"><svg aria-hidden="true"><use href="#phone"/></svg>Call 254-493-0269</a>
+        <a class="btn btn-ghost" href="#quote">Request a Quote</a>
+      </div>
+      <ul class="hero-facts">
+        <li>Residential &amp; Commercial</li>
+        <li>New Construction</li>
+        <li>Camera Inspection</li>
+        <li>Call for scheduling</li>
+      </ul>
+    </div>
+    <div class="badge-wrap reveal">
+      <svg class="badge" viewBox="0 0 500 500" role="img" aria-label="Lone star badge: Responsible Master Plumber, Texas license M-43610">
+        <defs>
+          <radialGradient id="disc" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#1c3256"/><stop offset="1" stop-color="#08111f"/></radialGradient>
+          <linearGradient id="cop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b07a"/><stop offset=".5" stop-color="#c7773f"/><stop offset="1" stop-color="#7d4520"/></linearGradient>
+          <path id="circ" d="M250,250 m-196,0 a196,196 0 1,1 392,0 a196,196 0 1,1 -392,0"/>
+          <clipPath id="starclip"><use href="#star" x="80" y="78" width="340" height="340"/></clipPath>
+          <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        </defs>
+        <circle cx="250" cy="250" r="238" fill="url(#cop)"/>
+        <circle cx="250" cy="250" r="226" fill="url(#disc)"/>
+        <circle cx="250" cy="250" r="176" fill="none" stroke="#c7773f" stroke-width="2" stroke-dasharray="2 8" opacity=".8"/>
+        <g class="ring">
+          <text font-family="Anybody, sans-serif" font-stretch="75%" font-weight="700" font-size="21" letter-spacing="5" fill="#d9b45a">
+            <textPath href="#circ">RESPONSIBLE MASTER PLUMBER ★ HUNT PLUMBING LLC ★ BELTON, TEXAS ★</textPath>
+          </text>
+        </g>
+        <use href="#star" x="80" y="78" width="340" height="340" fill="url(#gold)"/>
+        <use href="#star" x="104" y="104" width="292" height="292" fill="none" stroke="#7d5c1f" stroke-width="1.2" opacity=".6"/>
+        <g clip-path="url(#starclip)"><rect class="glint" x="60" y="60" width="120" height="380" fill="url(#gl)" transform="skewX(-20)"/></g>
+        <rect x="132" y="236" width="236" height="70" rx="10" fill="#08111f" stroke="#c7773f" stroke-width="2.5"/>
+        <text x="250" y="230" text-anchor="middle" font-family="Anybody, sans-serif" font-stretch="70%" font-weight="800" font-size="15" letter-spacing="4" fill="#3b2a0b">LICENSE</text>
+        <text x="250" y="286" text-anchor="middle" font-family="Anybody, sans-serif" font-stretch="125%" font-weight="900" font-size="42" fill="#e0955a">M-43610</text>
+        <text x="250" y="334" text-anchor="middle" font-family="Anybody, sans-serif" font-stretch="70%" font-weight="800" font-size="14" letter-spacing="3" fill="#3b2a0b">MASTER PLUMBER</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="license" aria-label="License and contact details">
+  <dl class="wrap" style="margin:0">
+    <div><dt>License</dt><dd class="gold">Responsible Master Plumber M-43610</dd></div>
+    <div><dt>Owner</dt><dd>Justis Hunt</dd></div>
+    <div><dt>Call</dt><dd><a href="tel:+12544930269">254-493-0269</a></dd></div>
+    <div><dt>Hours</dt><dd>Call for scheduling</dd></div>
+  </dl>
+</div>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="eyebrow">Service Spec Sheet</div><h2 id="svc-h">Everything we plumb.</h2></div>
+      <p>Seventeen services, grouped the way you'd look for them. Tap any row for a plain-English description.</p>
+    </div>
+    <div class="spec reveal" id="spec"></div>
+    <p class="svc-note">Not sure which line your job falls under? Call <a href="tel:+12544930269">254-493-0269</a> and describe it.</p>
+  </div>
+</section>
+
+<section class="cam-sec" id="camera" aria-labelledby="cam-h">
+  <div class="wrap cam-grid">
+    <div class="cam-copy reveal">
+      <div class="eyebrow">Camera Inspection</div>
+      <h2 id="cam-h">See inside the sewer line — before anyone digs.</h2>
+      <p>A camera inspection sends a waterproof camera down the line so the problem can be located and seen, instead of guessed at. Drag the slider to push the camera down this demo pipe.</p>
+      <div class="example-flag">★ Example: what a camera inspection can reveal</div>
+      <ul class="cam-list">
+        <li><span class="ft">14 ft</span><div><b>Root intrusion</b><br><span>Roots finding their way in through a joint.</span></div></li>
+        <li><span class="ft">31 ft</span><div><b>Belly / sag</b><br><span>A low spot where water and waste sit instead of flowing.</span></div></li>
+        <li><span class="ft">47 ft</span><div><b>Cracked joint</b><br><span>A separated or cracked connection between pipe sections.</span></div></li>
+      </ul>
+    </div>
+    <div class="viewer reveal" role="group" aria-labelledby="viewer-l">
+      <div class="viewer-top"><span id="viewer-l">Sewer cam · demo line</span><span class="rec"><i></i>Example view</span></div>
+      <div class="lens">
+        <svg id="pipe" viewBox="-200 -200 400 400" aria-hidden="true">
+          <defs>
+            <radialGradient id="dark" cx="0" cy="0" r="200" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#000"/><stop offset=".18" stop-color="#0b0b0a"/><stop offset=".6" stop-color="#2d2a25"/><stop offset="1" stop-color="#5a544a"/>
+            </radialGradient>
+            <radialGradient id="light" cx="0" cy="0" r="200" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#000" stop-opacity=".9"/><stop offset=".35" stop-color="#000" stop-opacity=".35"/><stop offset=".8" stop-color="#ffd9a0" stop-opacity=".06"/><stop offset="1" stop-color="#000" stop-opacity=".5"/>
+            </radialGradient>
+          </defs>
+          <rect x="-200" y="-200" width="400" height="400" fill="url(#dark)"/>
+          <g id="walls"></g>
+          <g id="feats"></g>
+          <rect x="-200" y="-200" width="400" height="400" fill="url(#light)"/>
+        </svg>
+        <div class="hud">
+          <div class="cross"></div>
+          <div class="callout" id="callout" aria-live="polite"><small>Example: what a camera inspection can reveal</small><b id="co-t">Root intrusion</b><span id="co-d"></span></div>
+          <div class="dist"><span id="dist">0.0</span> FT</div>
+        </div>
+      </div>
+      <div class="controls">
+        <label for="slide"><span>Camera distance</span><output id="out" for="slide">0 ft</output></label>
+        <input type="range" id="slide" min="0" max="60" step="0.5" value="0" aria-valuetext="0 feet">
+        <div class="ticks" aria-hidden="true"><span style="left:0%;transform:none">0</span><span style="left:25%">15</span><span style="left:50%">30</span><span style="left:75%">45</span><span style="left:100%;transform:translateX(-100%)">60 ft</span></div>
+        <div class="jumps">
+          <button type="button" data-ft="11"><b>14 ft</b>Roots</button>
+          <button type="button" data-ft="27"><b>31 ft</b>Belly</button>
+          <button type="button" data-ft="44"><b>47 ft</b>Cracked joint</button>
+          <button type="button" data-ft="0">Reset</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><div class="eyebrow">How It Works</div><h2 id="how-h">Four steps, no runaround.</h2></div>
+      <p>From first call to finished job, you're dealing with a family-owned company led by its Master Plumber.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">1</div><h3>Call or send a request</h3><p>Call 254-493-0269 or use the quote form. Tell us what's going on and where.</p></div>
+      <div class="step reveal"><div class="num">2</div><h3>Talk it through</h3><p>We ask the right questions, confirm your town is in our area and set up a time.</p></div>
+      <div class="step reveal"><div class="num">3</div><h3>Diagnose &amp; quote</h3><p>We look at the problem — with a camera if it's underground — and explain the fix.</p></div>
+      <div class="step reveal"><div class="num">4</div><h3>Licensed work, done right</h3><p>The job is completed under Responsible Master Plumber license M-43610.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story" aria-labelledby="story-h">
+  <div class="wrap">
+    <div class="story-grid">
+      <div class="story-intro reveal">
+        <div class="eyebrow">Our Story</div>
+        <h2 id="story-h">Home-grown in Bell County.</h2>
+        <p>Justis Hunt didn't stumble into plumbing. He trained for it, apprenticed in it, earned his Master license and then put his own name on the truck. Hunt Plumbing is family owned and operated — the person who answers for the work is the person who owns the company.</p>
+        <div class="owner-card">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star" fill="url(#gold)"/></svg>
+          <div><b>Justis Hunt</b><span>Master Plumber &amp; Owner · License M-43610</span></div>
+        </div>
+      </div>
+      <ol class="timeline" aria-label="Justis Hunt's journey">
+        <li class="reveal"><span class="dot" aria-hidden="true"></span><div class="yr">2007</div><h3>Temple High School graduate</h3><p>Grew up locally and graduated from Temple High School.</p></li>
+        <li class="reveal"><span class="dot" aria-hidden="true"></span><div class="yr">2010</div><h3>Plumbing degree, TSTC Waco</h3><p>Earned a plumbing degree from Texas State Technical College in Waco.</p></li>
+        <li class="reveal"><span class="dot" aria-hidden="true"></span><div class="yr">Apprenticeship</div><h3>Capstone Mechanical</h3><p>Learned the trade on real jobs as an apprentice at Capstone Mechanical.</p></li>
+        <li class="reveal star"><span class="dot" aria-hidden="true"><svg viewBox="0 0 100 100"><use href="#star" fill="#d9b45a"/></svg></span><div class="yr">Master License · M-43610</div><h3>Founded Hunt Plumbing</h3><p>After earning his Master Plumber license, Justis founded Hunt Plumbing LLC in Belton.</p></li>
+      </ol>
+    </div>
+    <div class="why">
+      <div class="reveal"><h3>License up front</h3><p>Responsible Master Plumber M-43610 — printed right where you can see it, not buried in a footer.</p></div>
+      <div class="reveal"><h3>Family owned &amp; operated</h3><p>A local company with the owner directly behind the work.</p></div>
+      <div class="reveal"><h3>Residential to commercial</h3><p>From a toilet swap to new construction, commercial builds and food trucks.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="area" aria-labelledby="area-h">
+  <div class="wrap area-grid">
+    <div class="reveal">
+      <div class="eyebrow">Service Area</div>
+      <h2 id="area-h" style="margin-bottom:30px">Belton and the towns around it.</h2>
+      <ul class="chips" id="chips" aria-label="Towns served — select one to check"></ul>
+    </div>
+    <div class="checker reveal">
+      <h3>Do you serve my town?</h3>
+      <p>Type your town or tap a chip.</p>
+      <form id="townForm" class="check-row" novalidate>
+        <label for="town" class="skip" style="position:absolute;left:-999px">Your town</label>
+        <input id="town" list="townlist" placeholder="e.g. Salado" autocomplete="address-level2">
+        <datalist id="townlist"></datalist>
+        <button class="btn btn-copper" type="submit">Check</button>
+      </form>
+      <div class="result" id="result" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="quote-sec" id="quote" aria-labelledby="q-h">
+  <div class="wrap quote-grid">
+    <div class="quote-side reveal">
+      <div class="eyebrow">Request a Quote</div>
+      <h2 id="q-h">Tell us about the job.</h2>
+      <p>Pick the service, tell us where, and add a few details. Prefer to talk? Calling is the fastest way to get on the schedule.</p>
+      <ul class="contact-list">
+        <li><span class="ic"><svg style="color:var(--copper2)"><use href="#phone"/></svg></span><div><small>Phone</small><a href="tel:+12544930269">254-493-0269</a></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0955a" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><small>Email</small><a href="mailto:JHunt@huntplumbing.com">JHunt@huntplumbing.com</a></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0955a" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><small>Address</small><span class="v">1845 Morgan's Point Rd., Belton, Texas</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0955a" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>Hours</small><span class="v">Call for scheduling</span></div></li>
+      </ul>
+    </div>
+    <form class="quote reveal" id="quoteForm" novalidate>
+      <div class="f-grid">
+        <div><label for="fn">Name</label><input id="fn" name="name" autocomplete="name" required></div>
+        <div><label for="fp">Phone</label><input id="fp" name="phone" type="tel" autocomplete="tel" required></div>
+        <div class="full"><label for="fe">Email</label><input id="fe" name="email" type="email" autocomplete="email"></div>
+        <div class="full"><span style="display:block;font-size:14px;font-weight:600;margin-bottom:6px;color:#dbe3ec" id="ptype">Property type</span>
+          <div class="seg" role="radiogroup" aria-labelledby="ptype">
+            <label><input type="radio" name="ptype" value="Residential" checked> Residential</label>
+            <label><input type="radio" name="ptype" value="Commercial"> Commercial</label>
+            <label><input type="radio" name="ptype" value="New construction"> New construction</label>
+          </div>
+        </div>
+        <div><label for="fs">Service needed</label><select id="fs" name="service"></select></div>
+        <div><label for="ft">Town</label><select id="ft" name="town"></select></div>
+        <div class="full"><label for="fm">What's going on?</label><textarea id="fm" name="msg" rows="4" placeholder="Where is the problem, what you're seeing, and anything we should know."></textarea></div>
+        <div class="full photo-note"><svg viewBox="0 0 24 24" fill="none" stroke="#d9b45a" stroke-width="2" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span><b>Have photos?</b> Attach them later by email to <a href="mailto:JHunt@huntplumbing.com">JHunt@huntplumbing.com</a> — a picture of the leak, fixture or water heater label helps.</span></div>
+        <div class="full f-actions"><button class="btn btn-copper" type="submit">Send Quote Request</button><small>Concept form — nothing is sent.</small></div>
+      </div>
+      <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<div class="map-sec">
+  <div class="wrap">
+    <div class="map-card reveal">
+      <div class="map-info">
+        <div class="eyebrow">Find Us</div>
+        <h3 style="margin-top:12px">Hunt Plumbing LLC</h3>
+        <p>1845 Morgan's Point Rd.<br>Belton, Texas</p>
+        <p><a href="tel:+12544930269">254-493-0269</a><br><a href="mailto:JHunt@huntplumbing.com">JHunt@huntplumbing.com</a></p>
+        <p>Hours: Call for scheduling</p>
+      </div>
+      <iframe title="Map showing Hunt Plumbing at 1845 Morgan's Point Rd., Belton, Texas" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=1845%20Morgan%27s%20Point%20Rd%2C%20Belton%2C%20Texas&output=embed"></iframe>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Back to top">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#star" fill="url(#gold)"/></svg>
+      <span><b>HUNT PLUMBING LLC</b><small>Family Owned &amp; Operated</small></span>
+    </a>
+    <p>Responsible Master Plumber M-43610 · 1845 Morgan's Point Rd., Belton, Texas · <a href="tel:+12544930269">254-493-0269</a></p>
+    <p class="credit">Concept preview by Phanny Sangeetham</p>
+  </div>
+</footer>
+
+<a class="btn btn-copper callfab" href="tel:+12544930269" aria-label="Call Hunt Plumbing at 254-493-0269"><svg aria-hidden="true"><use href="#phone"/></svg>Call 254-493-0269</a>
+
+<script>
+(function(){
+  const PHONE='254-493-0269';
+  // ---- services
+  const groups=[
+    {code:'RES',name:'Residential',items:[
+      ['Residential Remodels / Add-ons','Plumbing for kitchen and bath remodels and home additions — moving, adding or extending lines and fixtures.',['res']],
+      ['Leaking Pipes','Finding and repairing leaking supply or drain pipes.',['res','com']],
+      ['Toilet Repair / Replacement','Repairing or replacing toilets in homes and commercial buildings.',['res','com']],
+      ['Garbage Disposal Services','Installing, repairing or replacing kitchen garbage disposals.',['res']],
+      ['Sump Pumps','Installing and servicing sump pumps that move collected water away.',['res']]
+    ]},
+    {code:'COM',name:'Commercial & New Construction',items:[
+      ['Residential New Construction','Plumbing for newly built homes, from rough-in through finish.',['new','res']],
+      ['Commercial Construction','Plumbing for commercial construction projects.',['new','com']],
+      ['Food Truck Plumbing Install','Plumbing installation for food trucks.',['com']],
+      ['RPZ Valve Installation','Installing RPZ (reduced pressure zone) backflow valves that help keep the water supply protected.',['com','res']]
+    ]},
+    {code:'H2O',name:'Water & Gas',items:[
+      ['Gas & Electric Water Heater Installs & Troubleshooting','Installing gas or electric water heaters and troubleshooting ones that aren\u2019t working right.',['res','com']],
+      ['Whole-Home Water Filters / Softeners / Under-Sink Filters','Installing whole-home filtration, water softeners and under-sink filters.',['res']],
+      ['Gas Piping','Installing and working on gas piping.',['res','com']],
+      ['Water Line Repairs','Repairing the water lines that supply the property.',['res','com']]
+    ]},
+    {code:'DRN',name:'Drains & Sewer',items:[
+      ['Drain Cleaning','Clearing clogged or slow drains.',['res','com']],
+      ['Sewer Line Repair / Replacement','Repairing or replacing damaged sewer lines.',['res','com']],
+      ['Camera Inspection','Running a camera through drain and sewer lines to see what\u2019s inside. See the demo below.',['res','com']],
+      ['Sub Soil Drains','Installing sub soil drains that carry groundwater away.',['res','com']]
+    ]}
+  ];
+  const tagName={res:'Residential',com:'Commercial',new:'New build'};
+  const spec=document.getElementById('spec');
+  let html='',n=0;
+  groups.forEach((g,gi)=>{
+    html+=`<div class="spec-group"><div class="group-head"><span class="code">${g.code}</span><h3>${g.name}</h3><span class="n">${g.items.length} services</span></div>`;
+    if(gi===0) html+=`<div class="spec-cols" aria-hidden="true"><span>Ref</span><span>Service</span><span>Applies to</span><span></span></div>`;
+    g.items.forEach((it,ii)=>{
+      n++;const id='svc'+n;
+      html+=`<div class="row"><button type="button" aria-expanded="false" aria-controls="${id}"><span class="ref">${g.code}-${String(ii+1).padStart(2,'0')}</span><span class="name">${it[0]}</span><span class="tags">${it[2].map(t=>`<span class="tag ${t}">${tagName[t]}</span>`).join('')}</span><span class="pm" aria-hidden="true"></span></button><div class="panel" id="${id}" role="region"><div><p>${it[1]}</p></div></div></div>`;
+    });
+    html+='</div>';
+  });
+  spec.innerHTML=html;
+  spec.addEventListener('click',e=>{
+    const b=e.target.closest('.row button');if(!b)return;
+    const open=b.getAttribute('aria-expanded')==='true';
+    b.setAttribute('aria-expanded',String(!open));
+    b.parentElement.classList.toggle('open',!open);
+  });
+  // open first row by default
+  const first=spec.querySelector('.row button');first.click();
+
+  // service select
+  const fs=document.getElementById('fs');
+  fs.innerHTML='<option value="">Choose a service…</option>'+groups.map(g=>`<optgroup label="${g.name}">${g.items.map(i=>`<option>${i[0]}</option>`).join('')}</optgroup>`).join('')+'<option>Something else / not sure</option>';
+
+  // ---- towns
+  const towns=['Belton','Temple','Moody',"Morgan's Point Resort",'Salado','Jarrell','Harker Heights','Killeen','Troy','Waco'];
+  const sizes=['s1','s2','s3','s2','s2','s3','s2','s1','s3','s2'];
+  const chips=document.getElementById('chips');
+  chips.innerHTML=towns.map((t,i)=>`<li><button type="button" class="chip ${sizes[i]}" aria-pressed="false" data-town="${t}">${t}</button></li>`).join('');
+  document.getElementById('townlist').innerHTML=towns.map(t=>`<option value="${t}">`).join('');
+  document.getElementById('ft').innerHTML='<option value="">Choose your town…</option>'+towns.map(t=>`<option>${t}</option>`).join('')+'<option>Other</option>';
+  const norm=s=>s.toLowerCase().replace(/[’']/g,'').replace(/,?\s*(tx|texas)\.?$/,'').replace(/[^a-z ]/g,'').replace(/\s+/g,' ').trim();
+  const res=document.getElementById('result'),townIn=document.getElementById('town');
+  function check(v){
+    const q=norm(v);
+    chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));
+    if(!q){res.className='result no';res.textContent='Type a town name to check.';return;}
+    const hit=towns.find(t=>norm(t)===q||(q.length>3&&norm(t).startsWith(q))||(q==='morgans point'&&t.startsWith('Morgan')));
+    if(hit){
+      chips.querySelector(`[data-town="${hit}"]`).setAttribute('aria-pressed','true');
+      res.className='result ok';res.innerHTML=`<b>Yes — ${hit} is on our service list.</b> Call <a href="tel:+12544930269">${PHONE}</a> or <a href="#quote">request a quote</a>.`;
+      const sel=document.getElementById('ft');sel.value=hit;
+    }else{
+      res.className='result no';res.innerHTML=`<b>${v.replace(/[<>&]/g,'')}</b> isn't on our listed service area. Give us a call at <a href="tel:+12544930269">${PHONE}</a> to ask.`;
+    }
+  }
+  chips.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;townIn.value=c.dataset.town;check(c.dataset.town);});
+  document.getElementById('townForm').addEventListener('submit',e=>{e.preventDefault();check(townIn.value);});
+
+  // ---- quote form
+  document.getElementById('quoteForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const m=document.getElementById('formMsg');
+    m.innerHTML=`<b>Thanks — this is a concept preview, so nothing was sent.</b> To reach Hunt Plumbing, please call <a href="tel:+12544930269">${PHONE}</a>.`;
+    m.classList.add('show');m.scrollIntoView({block:'nearest',behavior:'smooth'});
+  });
+
+  // ---- camera viewer
+  const NS='http://www.w3.org/2000/svg';
+  const walls=document.getElementById('walls'),feats=document.getElementById('feats');
+  const slide=document.getElementById('slide'),out=document.getElementById('out'),dist=document.getElementById('dist');
+  const co=document.getElementById('callout'),coT=document.getElementById('co-t'),coD=document.getElementById('co-d');
+  const R=230,K=2.2,CX=0,CY=6;
+  const sc=d=>K/(d+K);
+  const features=[
+    {ft:14,name:'Root intrusion',desc:'Roots entering through a joint'},
+    {ft:31,name:'Belly / sag',desc:'Standing water in a low section'},
+    {ft:47,name:'Cracked joint',desc:'Separated, cracked connection'}
+  ];
+  const jumpBtns=[...document.querySelectorAll('.jumps button')];
+  function el(tag,attrs){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);return e;}
+  function alpha(d){return Math.max(0,Math.min(1,1-d/26))}
+  function render(cam){
+    walls.textContent='';feats.textContent='';
+    // longitudinal wall lines
+    for(let a=0;a<360;a+=22.5){
+      const r=a*Math.PI/180;
+      walls.appendChild(el('line',{x1:CX+Math.cos(r)*R*sc(0.05),y1:CY+Math.sin(r)*R*sc(0.05),x2:CX+Math.cos(r)*R*sc(30),y2:CY+Math.sin(r)*R*sc(30),stroke:'#8c7f6a','stroke-opacity':.14,'stroke-width':1}));
+    }
+    // joints every 4 ft (pipe sections)
+    for(let z=0;z<=96;z+=4){
+      const d=z-cam; if(d<=0.08||d>30)continue;
+      const s=sc(d),a=alpha(d);
+      walls.appendChild(el('circle',{cx:CX,cy:CY,r:R*s,fill:'none',stroke:'#c9b79a','stroke-opacity':(a*.55).toFixed(3),'stroke-width':Math.max(.6,7*s)}));
+      walls.appendChild(el('circle',{cx:CX,cy:CY,r:R*s*0.97,fill:'none',stroke:'#000','stroke-opacity':(a*.5).toFixed(3),'stroke-width':Math.max(.4,3*s)}));
+    }
+    // texture specks every ft
+    for(let z=Math.ceil(cam);z<cam+20;z+=1){
+      const d=z-cam+0.5; if(d<=0.1)continue; const s=sc(d),a=alpha(d);
+      for(let k=0;k<5;k++){
+        const ang=((z*137+k*71)%360)*Math.PI/180;
+        walls.appendChild(el('circle',{cx:CX+Math.cos(ang)*R*s*.93,cy:CY+Math.sin(ang)*R*s*.93,r:Math.max(.5,5*s),fill:'#a39478','fill-opacity':(a*.35).toFixed(3)}));
+      }
+    }
+    // belly: water pooling 28-35 ft
+    {
+      const z1=28,z2=35,steps=14,pts=[],pts2=[];
+      for(let i=0;i<=steps;i++){
+        const z=z1+(z2-z1)*i/steps,d=z-cam; if(d<=0.1)continue;
+        const depth=Math.sin(Math.PI*i/steps); // deepest at middle
+        const lvl=R*(1-0.42*depth), s=sc(d), hw=Math.sqrt(Math.max(0,R*R-lvl*lvl));
+        pts.push([CX-hw*s,CY+lvl*s]);pts2.unshift([CX+hw*s,CY+lvl*s]);
+      }
+      if(pts.length>1){
+        const d0=Math.max(0.1,z1-cam);
+        const poly=pts.concat(pts2).map(p=>p.map(v=>v.toFixed(1)).join(',')).join(' ');
+        feats.appendChild(el('polygon',{points:poly,fill:'#3d6e86','fill-opacity':(0.55*alpha(Math.max(0,z1-cam)-2)+.1).toFixed(3),stroke:'#9fd3ea','stroke-opacity':.5,'stroke-width':1.2}));
+      }
+    }
+    // roots at 14 ft
+    {
+      const d=14-cam;
+      if(d>0.1&&d<30){
+        const s=sc(d),a=alpha(d),g=el('g',{transform:`translate(${CX},${CY}) scale(${s})`,opacity:a.toFixed(3)});
+        const roots=['M150,-172 C120,-120 132,-90 90,-60 C70,-46 74,-20 52,-10','M120,-195 C96,-150 70,-140 64,-96 C60,-70 30,-66 22,-40','M182,-122 C140,-98 120,-60 100,-40 C86,-26 96,0 78,14','M98,-208 C88,-180 50,-170 40,-140','M196,-90 C170,-70 160,-30 128,-20'];
+        roots.forEach((p,i)=>{g.appendChild(el('path',{d:p,fill:'none',stroke:i%2?'#a07443':'#c99a5e','stroke-width':i<3?9:5,'stroke-linecap':'round'}));g.appendChild(el('path',{d:p,fill:'none',stroke:'#f1d3a2','stroke-width':1.5,'stroke-opacity':.5,'stroke-linecap':'round'}));});
+        feats.appendChild(g);
+      }
+    }
+    // cracked joint at 47 ft
+    {
+      const d=47-cam;
+      if(d>0.1&&d<30){
+        const s=sc(d),a=alpha(d),g=el('g',{transform:`translate(${CX},${CY}) scale(${s})`,opacity:a.toFixed(3)});
+        g.appendChild(el('circle',{cx:0,cy:0,r:R,fill:'none',stroke:'#e0955a','stroke-width':6,'stroke-opacity':.35}));
+        g.appendChild(el('circle',{cx:0,cy:0,r:R,fill:'none',stroke:'#0a0806','stroke-width':22,'stroke-dasharray':'160 50 260 80 900'}));
+        const cr=['M-150,-172 L-118,-128 L-150,-92 L-104,-52 L-126,-8 L-96,24','M-222,40 L-170,64 L-188,104 L-130,128','M206,-60 L160,-30 L184,10 L140,40','M60,-222 L48,-170 L76,-140'];
+        cr.forEach(d=>{g.appendChild(el('path',{d,fill:'none',stroke:'#050403','stroke-width':16,'stroke-linejoin':'round'}));g.appendChild(el('path',{d,fill:'none',stroke:'#e0955a','stroke-width':4,'stroke-opacity':.85,'stroke-linejoin':'round'}));});
+        feats.appendChild(g);
+      }
+    }
+    // HUD
+    const p=(cam/60*100);
+    slide.style.setProperty('--p',p+'%');
+    out.textContent=cam.toFixed(1)+' ft';dist.textContent=cam.toFixed(1);
+    slide.setAttribute('aria-valuetext',cam.toFixed(1)+' feet');
+    let act=null;
+    features.forEach((f,i)=>{const dd=f.ft-cam;if(dd>=0.5&&dd<=7)act=i;});
+    jumpBtns.forEach((b,i)=>b.classList.toggle('hit',i===act));
+    if(act!==null){const f=features[act];coT.textContent=f.name+' · '+f.ft+' ft';coD.textContent=f.desc;co.classList.add('on');}
+    else co.classList.remove('on');
+  }
+  let anim=null;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function goTo(target){
+    cancelAnimationFrame(anim);
+    if(reduce){slide.value=target;render(target);return;}
+    const start=parseFloat(slide.value),t0=performance.now(),dur=900;
+    (function step(t){const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3),v=start+(target-start)*e;slide.value=v;render(v);if(k<1)anim=requestAnimationFrame(step);})(t0);
+  }
+  slide.addEventListener('input',()=>{cancelAnimationFrame(anim);render(parseFloat(slide.value));});
+  jumpBtns.forEach(b=>b.addEventListener('click',()=>goTo(parseFloat(b.dataset.ft))));
+  render(0);
+
+  // ---- reveals
+  const els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window&&!reduce){
+    const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(e=>io.observe(e));
+  }else els.forEach(e=>e.classList.add('in'));
+})();
+</script>
+</body>
+</html>
