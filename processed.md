@@ -32,3 +32,7 @@
 | King Green Lawn | Temple, TX | 2026-12-25 | https://phannysangeetham.github.io/website-previews/king-green-lawn/ | Yes (rjaimes@kinggreenlawn.com) |
 | Complete Paint & Body Shop | Killeen, TX | 2026-12-25 | https://phannysangeetham.github.io/website-previews/complete-paint-body-killeen/ | Yes (s.olier68@gmail.com) |
 | Hunt Plumbing | Belton, TX | 2026-12-25 | https://phannysangeetham.github.io/website-previews/hunt-plumbing-belton/ | Yes (JHunt@huntplumbing.com) |
+| Galaxy Bakery & Coffee House | Georgetown, TX | 2026-12-26 | https://phannysangeetham.github.io/website-previews/galaxy-bakery-georgetown/ | Yes (info@galaxybakery.com) |
+| Handcrafts Unlimited | Georgetown, TX | 2026-12-26 | https://phannysangeetham.github.io/website-previews/handcrafts-unlimited-georgetown/ | Yes (handcraftsu@gmail.com) |
+| Craig Automotive | Georgetown, TX | 2026-12-26 | https://phannysangeetham.github.io/website-previews/craig-automotive-georgetown/ | No (phone only) |
+| Reyes Lawn Care | Round Rock, TX | 2026-12-26 | https://phannysangeetham.github.io/website-previews/reyes-lawn-care-round-rock/ | Form only |

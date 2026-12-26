@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Galaxy Bakery &amp; Coffee House | Georgetown, TX (Concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --void:#0d0a1c;--deep:#16112e;--nebula:#221a45;--card:#1b1538;
+  --pink:#ff6fa8;--pink2:#ff9cc6;--gold:#f6c65b;--teal:#62d6d0;--cream:#fbf2e6;--muted:#b9afd6;
+  --r:22px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Quicksand',system-ui,sans-serif;background:var(--void);color:var(--cream);line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3,.disp{font-family:'Shrikhand',Georgia,serif;font-weight:400;letter-spacing:.5px}
+.concept{position:sticky;top:0;z-index:60;background:var(--pink);color:#2a0d1d;text-align:center;font-weight:700;font-size:.86rem;padding:.45rem 1rem}
+/* starfield */
+#stars{position:fixed;inset:0;z-index:-1;background:radial-gradient(1200px 700px at 80% -10%,#2b1f5c 0%,transparent 60%),radial-gradient(900px 600px at -10% 40%,#3a1740 0%,transparent 55%),var(--void)}
+header{position:sticky;top:34px;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem clamp(1rem,4vw,3rem);background:rgba(13,10,28,.78);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+.logo .planet{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--pink2),var(--pink) 55%,#a83a72);position:relative;box-shadow:0 0 18px rgba(255,111,168,.5)}
+.logo .planet::after{content:"";position:absolute;left:-8px;right:-8px;top:15px;height:8px;border:2px solid var(--gold);border-radius:50%;transform:rotate(-18deg)}
+.logo b{font-family:'Shrikhand',serif;font-weight:400;font-size:1.35rem}
+.logo small{display:block;font-size:.7rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase;margin-top:-4px}
+nav{display:flex;gap:1.4rem;font-weight:600;font-size:.95rem}
+nav a{text-decoration:none;opacity:.85}
+nav a:hover{opacity:1;color:var(--gold)}
+.call{background:var(--gold);color:#2a1a00;padding:.6rem 1.1rem;border-radius:999px;font-weight:700;text-decoration:none;white-space:nowrap;transition:transform .2s}
+.call:hover{transform:translateY(-2px)}
+/* hero */
+.hero{overflow:hidden;min-height:88vh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:2rem;padding:4rem clamp(1rem,5vw,4rem) 3rem}
+.eyebrow{display:inline-block;color:var(--teal);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:.8rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5.2rem);line-height:1.02}
+.hero h1 span{color:var(--pink)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:34rem;margin:1.2rem 0 1.8rem}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn.p{background:var(--pink);color:#2a0d1d;box-shadow:0 8px 30px rgba(255,111,168,.35)}
+.btn.o{border:2px solid rgba(255,255,255,.2)}
+.btn:hover{transform:translateY(-3px)}
+.open-pill{margin-top:1.6rem;display:inline-flex;align-items:center;gap:.6rem;background:var(--card);border:1px solid rgba(255,255,255,.08);padding:.55rem 1rem;border-radius:999px;font-weight:600;font-size:.92rem}
+.dot{width:10px;height:10px;border-radius:50%;background:#888}
+.dot.on{background:#5be38f;box-shadow:0 0 0 4px rgba(91,227,143,.2)}
+/* orbit signature */
+.orbit-wrap{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.sun{position:absolute;inset:30%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fff4d6,var(--gold) 50%,#d8902a);box-shadow:0 0 60px rgba(246,198,91,.55),0 0 140px rgba(246,198,91,.25);display:grid;place-items:center;text-align:center;color:#3b2300;padding:1rem;cursor:pointer;transition:transform .3s}
+.sun:hover{transform:scale(1.03)}
+.sun .lbl,.sun .flav,.sun .hint{display:block}
+.sun .lbl{font-size:.7rem;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+.sun .flav{font-family:'Shrikhand',serif;font-size:clamp(1.1rem,2.6vw,1.6rem);line-height:1.1;margin:.3rem 0}
+.sun .hint{font-size:.72rem;font-weight:600;opacity:.8}
+.ring{position:absolute;border:1px dashed rgba(255,255,255,.14);border-radius:50%}
+.ring.r1{inset:20%}.ring.r2{inset:7%}
+.spin{position:absolute;inset:7%;animation:spin 40s linear infinite}
+.spin.s2{inset:20%;animation-duration:26s;animation-direction:reverse}
+.moon{position:absolute;width:64px;height:64px;margin:-32px;border-radius:50%;display:grid;place-items:center;font-size:.62rem;font-weight:700;text-align:center;line-height:1.1;color:#1a1030;padding:6px}
+.spin .moon{animation:counter 40s linear infinite}
+.spin.s2 .moon{animation:counter2 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes counter{to{transform:rotate(-360deg)}}
+@keyframes counter2{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+/* sections */
+section{padding:5rem clamp(1rem,5vw,4rem)}
+.sec-head{max-width:46rem;margin-bottom:2.6rem}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.08}
+.sec-head p{color:var(--muted);margin-top:.8rem;font-size:1.05rem}
+/* menu board */
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem}
+.item{background:linear-gradient(160deg,var(--nebula),var(--card));border:1px solid rgba(255,255,255,.07);border-radius:var(--r);padding:1.4rem;transition:transform .25s,border-color .25s}
+.item:hover{transform:translateY(-5px) rotate(-.4deg);border-color:rgba(255,111,168,.45)}
+.item .top{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem}
+.item h3{font-size:1.3rem;color:var(--pink2)}
+.price{font-weight:700;color:var(--gold);white-space:nowrap}
+.item p{color:var(--muted);font-size:.93rem;margin-top:.5rem}
+.item .sub{margin-top:.6rem;font-size:.85rem;color:var(--teal);font-weight:600}
+.note{margin-top:1.2rem;color:var(--muted);font-size:.85rem}
+/* flavors */
+.flavors{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{padding:.45rem .9rem;border-radius:999px;background:var(--card);border:1px solid rgba(255,255,255,.08);font-weight:600;font-size:.9rem;transition:background .2s,transform .2s}
+.chip.fav{background:var(--pink);color:#2a0d1d;border-color:transparent}
+.chip:hover{transform:scale(1.06)}
+.legend{display:flex;gap:1.2rem;margin:1rem 0 1.4rem;font-size:.85rem;color:var(--muted);flex-wrap:wrap}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:.4rem;vertical-align:-1px;background:var(--card);border:1px solid rgba(255,255,255,.2)}
+.legend span.f::before{background:var(--pink);border:0}
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;background:linear-gradient(180deg,transparent,rgba(34,26,69,.6),transparent)}
+.story blockquote{font-family:'Shrikhand',serif;font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.2;color:var(--gold)}
+.story p{color:var(--muted);margin-top:1rem}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fact{background:var(--card);border-radius:var(--r);padding:1.3rem;border:1px solid rgba(255,255,255,.07)}
+.fact b{display:block;color:var(--pink2);font-size:1.05rem;margin-bottom:.3rem}
+.fact span{color:var(--muted);font-size:.92rem}
+/* how */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{position:relative;padding:1.4rem;border-radius:var(--r);background:var(--card);border:1px solid rgba(255,255,255,.07)}
+.step::before{counter-increment:s;content:counter(s);font-family:'Shrikhand',serif;font-size:2.4rem;color:var(--teal);line-height:1}
+.step h3{font-family:'Quicksand';font-weight:700;font-size:1.1rem;margin:.4rem 0}
+.step p{color:var(--muted);font-size:.92rem}
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.why div{padding:1.5rem;border-radius:var(--r);border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02)}
+.why h3{font-family:'Quicksand';font-weight:700;font-size:1.1rem;color:var(--gold);margin-bottom:.4rem}
+.why p{color:var(--muted);font-size:.93rem}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+form{background:var(--card);border-radius:var(--r);padding:1.8rem;border:1px solid rgba(255,255,255,.08);display:grid;gap:.9rem}
+label{font-weight:600;font-size:.88rem;display:grid;gap:.35rem}
+input,select,textarea{font:inherit;padding:.8rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:#120e26;color:var(--cream)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--pink);border-color:transparent}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.form-msg{display:none;color:var(--teal);font-weight:700}
+.info{display:grid;gap:1rem;align-content:start}
+.info .box{background:var(--card);border-radius:var(--r);padding:1.4rem;border:1px solid rgba(255,255,255,.08)}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours td{padding:.35rem 0;border-bottom:1px dashed rgba(255,255,255,.08)}
+.hours td:last-child{text-align:right;color:var(--muted)}
+.hours tr.today td{color:var(--gold);font-weight:700}
+.map{border:0;width:100%;height:260px;border-radius:var(--r);filter:invert(.9) hue-rotate(200deg) saturate(.6)}
+footer{padding:2.5rem clamp(1rem,5vw,4rem) 6rem;border-top:1px solid rgba(255,255,255,.07);display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;color:var(--muted);font-size:.9rem}
+.mcall{display:none;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:70;text-align:center;background:var(--gold);color:#2a1a00;font-weight:700;padding:1rem;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:900px){
+  nav{display:none}
+  .hero,.story,.contact{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .why{grid-template-columns:1fr}
+  .orbit-wrap{max-width:380px}
+  .mcall{display:block}
+  header .call{padding:.5rem .8rem;font-size:.85rem}
+}
+@media (max-width:520px){
+  .steps,.facts,.row2{grid-template-columns:1fr}
+  .moon{width:52px;height:52px;margin:-26px;font-size:.55rem}
+  .concept{font-size:.75rem}
+  header{top:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<div class="concept">Concept redesign prepared for Galaxy Bakery. Not the official website.</div>
+<header>
+  <a class="logo" href="#top" aria-label="Galaxy Bakery home"><span class="planet"></span><span><b>Galaxy</b><small>Bakery &amp; Coffee House</small></span></a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#cupcakes">Cupcakes</a><a href="#story">Our Family</a><a href="#orders">Custom Orders</a><a href="#visit">Visit</a></nav>
+  <a class="call" href="tel:+15128680996">Call (512) 868-0996</a>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="reveal">
+    <span class="eyebrow">On the Georgetown Square · 107 E 7th St</span>
+    <h1>Welcome to Galaxy!<br><span>Come on in.</span></h1>
+    <p class="lead">A true family bakery owned by Ike &amp; Jen Thorpe. Real butter, house-made jams and icings, Ike's naturally leavened sourdough, and cupcakes that rotate every two weeks.</p>
+    <div class="btns">
+      <a class="btn p" href="#menu">See the menu</a>
+      <a class="btn o" href="#orders">Order a custom cake</a>
+    </div>
+    <div class="open-pill"><span class="dot" id="dot"></span><span id="openText">Checking today's hours…</span></div>
+  </div>
+  <div class="orbit-wrap reveal" aria-label="Cupcake flavor orbit">
+    <div class="ring r2"></div><div class="ring r1"></div>
+    <div class="spin" id="outer"></div>
+    <div class="spin s2" id="inner"></div>
+    <button class="sun" id="sun" aria-live="polite">
+      <span><span class="lbl">Universal favorite</span><span class="flav" id="flav">Red Velvet</span><span class="hint">Tap the sun to launch a new flavor</span></span>
+    </button>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="sec-head reveal">
+    <span class="eyebrow">The menu board</span>
+    <h2>Our kitchen only dishes up the very best treats.</h2>
+    <p>Everything below is baked in-house. Gluten-free cupcakes are available daily, and by the dozen on request.</p>
+  </div>
+  <div class="board">
+    <div class="item reveal"><div class="top"><h3>Cupcakes</h3><span class="price">$4.50</span></div><p>Rotating flavors every two weeks, plus our universal favorites every day.</p><div class="sub">Mini assorted dozen · $24</div></div>
+    <div class="item reveal"><div class="top"><h3>Gluten-Free Cupcakes</h3><span class="price">Daily</span></div><p>Available every day, or by the dozen upon request.</p></div>
+    <div class="item reveal"><div class="top"><h3>Cake</h3><span class="price">$5 / serving</span></div><p>Plus $40 / hour for custom decorations.</p></div>
+    <div class="item reveal"><div class="top"><h3>Cannoli</h3><span class="price">$4.25</span></div><p>Chocolate &amp; confectioners sugar.</p><div class="sub">Mini dozen · $24</div></div>
+    <div class="item reveal"><div class="top"><h3>Cheesecake Slice</h3><span class="price">$9.00</span></div><p>New York, Tuxedo, Chocolate, Coconut Cream, Peanut Butter.</p></div>
+    <div class="item reveal"><div class="top"><h3>Sticky Buns</h3><span class="price">$4.50</span></div><p>Gooey, golden and best while warm.</p><div class="sub">Dozen · $54</div></div>
+    <div class="item reveal"><div class="top"><h3>Cookies</h3><span class="price">$3.50</span></div><p>Chocolate Brownie, Chocolate Chunk, Cranberry Oatmeal Walnut, Peanut Butter. GF options.</p><div class="sub">Dozen minis · $24</div></div>
+    <div class="item reveal"><div class="top"><h3>Loaded Croissants</h3><span class="price">$9.00–$9.75</span></div><p>Almond, Chocolate, Ham &amp; Swiss, Jalapeño Popper, Boston Cream, Almond Joy.</p></div>
+    <div class="item reveal"><div class="top"><h3>Muffins</h3><span class="price">$6.00</span></div><p>Banana Nut, Chocolate, Pecan, Coconut, Toffee. Blueberry sometimes.</p><div class="sub">Dozen · $48</div></div>
+    <div class="item reveal"><div class="top"><h3>Pies</h3><span class="price">$6.50 mini</span></div><p>Apple, Cherry, Chocolate Cream, Coconut Cream, Key Lime, Lemon Meringue, Pecan, Pumpkin.</p><div class="sub">Big pies · $40–$42</div></div>
+    <div class="item reveal"><div class="top"><h3>Scones</h3><span class="price">$4.50</span></div><p>Almond, Blueberry, Cranberry Orange, Raspberry.</p><div class="sub">Mini dozen · $27</div></div>
+    <div class="item reveal"><div class="top"><h3>Coffee</h3><span class="price">Fresh daily</span></div><p>Cuvée coffee, locally roasted in Spicewood, Texas.</p></div>
+  </div>
+  <p class="note">Prices shown as listed on Galaxy's current menu page. Easy to update anytime.</p>
+</section>
+
+<section id="cupcakes">
+  <div class="sec-head reveal">
+    <span class="eyebrow">Cupcake flavors</span>
+    <h2>You have great taste, and so do our cupcakes.</h2>
+    <p>The lineup changes every two weeks. Call ahead to ask what's in the case today.</p>
+  </div>
+  <div class="legend reveal"><span class="f">Universal favorites (every day)</span><span>Rotating flavors</span></div>
+  <div class="flavors reveal" id="chips"></div>
+</section>
+
+<section id="story" class="story">
+  <div class="reveal">
+    <span class="eyebrow">A true family bakery</span>
+    <blockquote>"Galaxy Bakery wants your special occasion to be out of this world!"</blockquote>
+    <p>Galaxy is owned by husband-and-wife team Ike and Jen Thorpe. With six kids in the family and Ike's father helping in the back, this is family-run in every sense, right on the Georgetown Square.</p>
+  </div>
+  <div class="facts reveal">
+    <div class="fact"><b>Real butter</b><span>Always real butter, never shortening.</span></div>
+    <div class="fact"><b>House-made</b><span>All jams and icings are made in-house.</span></div>
+    <div class="fact"><b>Local eggs</b><span>Purchased locally from Hallsome Farms in Walburg.</span></div>
+    <div class="fact"><b>Ike's sourdough</b><span>True artisan sourdough, naturally leavened, no dough conditioners.</span></div>
+  </div>
+</section>
+
+<section id="orders">
+  <div class="sec-head reveal">
+    <span class="eyebrow">Custom cakes &amp; weddings</span>
+    <h2>We love parties. Don't plan one without us.</h2>
+    <p>"We want your wedding to be in a Galaxy all of its own." Wedding consultations are with Ike or Jen, by appointment.</p>
+  </div>
+  <div class="steps">
+    <div class="step reveal"><h3>Send your idea</h3><p>Email or use the form with an inspiration photo, flavors and number of servings.</p></div>
+    <div class="step reveal"><h3>We call to discuss</h3><p>Include your phone number so we can talk through the details.</p></div>
+    <div class="step reveal"><h3>Consultation</h3><p>For weddings, meet Ike or Jen by appointment. Bring your inspiration photos.</p></div>
+    <div class="step reveal"><h3>Pick up &amp; celebrate</h3><p>Your cake is baked fresh with real butter and house-made icing.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head reveal"><span class="eyebrow">Why Galaxy</span><h2>Small-batch, family-made, downtown.</h2></div>
+  <div class="why">
+    <div class="reveal"><h3>Something for everyone</h3><p>Gluten-free cupcakes daily and GF cookie options, so nobody at the party is left out.</p></div>
+    <div class="reveal"><h3>Always something new</h3><p>Cupcake flavors rotate every two weeks. There's a reason to stop back in.</p></div>
+    <div class="reveal"><h3>Local all the way</h3><p>Walburg eggs, Spicewood-roasted coffee and a family behind the counter.</p></div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="sec-head reveal"><span class="eyebrow">Visit or order</span><h2>Come on in, or send us your order.</h2></div>
+  <div class="contact">
+    <form id="form" class="reveal" onsubmit="return demo(event)">
+      <div class="row2"><label>Name<input required name="name" autocomplete="name"></label><label>Phone<input required name="phone" type="tel" autocomplete="tel"></label></div>
+      <label>Email<input required type="email" name="email" autocomplete="email"></label>
+      <div class="row2">
+        <label>What are you ordering?<select name="type"><option>Custom cake</option><option>Wedding cake consultation</option><option>Cupcakes by the dozen</option><option>Gluten-free dozen</option><option>Pies or pastries</option></select></label>
+        <label>Date needed<input type="date" name="date"></label>
+      </div>
+      <label>Servings, flavors &amp; ideas<textarea rows="4" name="msg" placeholder="e.g. 40 servings, Lemon with strawberry filling, photo to follow"></textarea></label>
+      <button class="btn p" type="submit">Send my order request</button>
+      <p class="form-msg" id="formMsg">Thanks! This is a concept preview, so nothing was sent. On the live site this goes straight to Galaxy.</p>
+    </form>
+    <div class="info reveal">
+      <div class="box">
+        <p><b>Galaxy Bakery &amp; Coffee House</b><br>107 E 7th Street, Georgetown, TX 78626</p>
+        <p style="margin-top:.6rem"><a href="tel:+15128680996">(512) 868-0996</a> · <a href="mailto:info@galaxybakery.com">info@galaxybakery.com</a></p>
+      </div>
+      <div class="box">
+        <table class="hours" id="hours">
+          <tr data-d="2"><td>Tuesday</td><td>9 AM – 8 PM</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9 AM – 8 PM</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9 AM – 8 PM</td></tr>
+          <tr data-d="5"><td>Friday</td><td>9 AM – 9 PM</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>9 AM – 8 PM</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+          <tr data-d="1"><td>Monday</td><td>Closed</td></tr>
+        </table>
+      </div>
+      <iframe class="map" title="Map to Galaxy Bakery" loading="lazy" src="https://www.google.com/maps?q=107+E+7th+St,+Georgetown,+TX+78626&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div><b style="color:var(--cream)">Galaxy Bakery &amp; Coffee House</b><br>107 E 7th Street · Georgetown, Texas</div>
+  <div>© 2026 Galaxy Bakery · Concept preview by Phanny Sangeetham</div>
+</footer>
+<a class="mcall" href="tel:+15128680996">Call Galaxy · (512) 868-0996</a>
+
+<script>
+const favs=["Dutch Chocolate","Vanilla","Strawberry","Lemon","Red Velvet","Old Fashioned Hostess"];
+const rot=["Banana Cream","Black Russian","Boston Cream","Bourbon & Cake","Candy Corn","Carrot Cake","Cherry Limeaide","Chocolate Chambord","Chocolate Covered Strawberry","Cookies & Cream","German Chocolate","Gingerbread","Irish Cream","Italian Cream","Key Lime","Limoncello","Mango","Maple Bacon","Margarita","Mimosa","Mojito","PB & Jelly","Peach Cobbler","Peanut Butter","Peppermint Patty","Piña Colada","Pineapple Upside Down","Pistachio","Pumpkin","Razzle Berry","Rocky Road","Strawberry Champagne","Strawberry Lemonade","Strawberry Margarita","Strawberry Shortcake","Tiramisu","Tres Leches","Turtle","Vanilla Chambord","White Chocolate Covered Strawberry","White & Dark Chocolate"];
+const chips=document.getElementById('chips');
+favs.forEach(f=>chips.insertAdjacentHTML('beforeend',`<span class="chip fav">${f}</span>`));
+rot.forEach(f=>chips.insertAdjacentHTML('beforeend',`<span class="chip">${f.replace('&','&amp;')}</span>`));
+// orbit moons
+const cols=['#ff9cc6','#62d6d0','#f6c65b','#c9b6ff','#ffb38a','#9ee6a8'];
+function place(el,list,n){list.slice(0,n).forEach((t,i)=>{const a=i/n*2*Math.PI;const m=document.createElement('div');m.className='moon';m.style.left=(50+50*Math.cos(a))+'%';m.style.top=(50+50*Math.sin(a))+'%';m.style.background=cols[i%cols.length];m.textContent=t;el.appendChild(m);});}
+place(document.getElementById('outer'),["Mimosa","Tiramisu","Key Lime","Turtle","Mango","Pistachio","Mojito","Rocky Road"],8);
+place(document.getElementById('inner'),favs,6);
+const all=favs.concat(rot);let last='';
+document.getElementById('sun').addEventListener('click',()=>{let f;do{f=all[Math.floor(Math.random()*all.length)]}while(f===last);last=f;
+  document.querySelector('.sun .lbl').textContent=favs.includes(f)?'Universal favorite':'Rotating flavor';document.getElementById('flav').textContent=f;});
+// open now (Central time)
+const sched={0:null,1:null,2:[9,20],3:[9,20],4:[9,20],5:[9,21],6:[9,20]};
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'}));
+const d=now.getDay(),h=now.getHours()+now.getMinutes()/60,s=sched[d];
+const tr=document.querySelector(`#hours tr[data-d="${d}"]`);if(tr)tr.classList.add('today');
+const dot=document.getElementById('dot'),ot=document.getElementById('openText');
+if(s&&h>=s[0]&&h<s[1]){dot.classList.add('on');ot.textContent=`Open now · until ${s[1]-12} PM today`;}
+else{ot.textContent=s&&h<s[0]?'Opens today at 9 AM':'Closed now · open Tue–Sat from 9 AM';}
+function demo(e){e.preventDefault();document.getElementById('formMsg').style.display='block';return false;}
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

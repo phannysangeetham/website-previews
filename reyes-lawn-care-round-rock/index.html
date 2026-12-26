@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reyes Lawn Care | Round Rock &amp; North Austin Lawn Service (Concept)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,600;0,700;1,600&family=Albert+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--pine:#0a140e;--moss:#12261a;--fern:#1c3a27;--lime:#a6d36b;--sun:#f2c14e;--cream:#f3efe2;--muted:#a9b8a5;--r:20px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Albert Sans',system-ui,sans-serif;background:var(--pine);color:var(--cream);line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+h1,h2,h3{font-family:'Gelasio',Georgia,serif;line-height:1.1}
+.concept{background:var(--lime);color:#0d1a08;text-align:center;font-weight:800;font-size:.86rem;padding:.45rem 1rem}
+/* centered-logo split nav */
+header{position:sticky;top:0;z-index:60;background:rgba(10,20,14,.9);backdrop-filter:blur(10px);border-bottom:1px solid rgba(166,211,107,.15)}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:.7rem clamp(1rem,4vw,3rem);gap:1rem}
+.nav .l,.nav .r{display:flex;gap:1.4rem;font-weight:600}
+.nav .r{justify-content:flex-end;align-items:center}
+.nav a{text-decoration:none}
+.nav .l a:hover,.nav .r a:not(.call):hover{color:var(--lime)}
+.logo{text-align:center;text-decoration:none}
+.logo b{font-family:'Gelasio';font-size:1.55rem;display:block;line-height:1}
+.logo b i{color:var(--lime);font-style:italic}
+.logo small{font-size:.68rem;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+.call{background:var(--sun);color:#1e1500;padding:.6rem 1.1rem;border-radius:999px;font-weight:800;white-space:nowrap}
+/* hero full bleed */
+.hero{position:relative;min-height:86vh;display:grid;place-items:center;text-align:center;padding:5rem clamp(1rem,5vw,4rem);overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(900px 500px at 50% 0%,#2c5a35 0%,transparent 60%),linear-gradient(180deg,var(--moss),var(--pine))}
+.blades{position:absolute;left:0;right:0;bottom:0;height:42%;z-index:-1;display:flex;align-items:flex-end;justify-content:space-between;opacity:.9}
+.blade{width:7px;border-radius:7px 7px 0 0;background:linear-gradient(180deg,var(--lime),#2f5e2c);transform-origin:bottom;animation:sway 4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.hero .since{display:inline-block;border:1px solid var(--lime);color:var(--lime);padding:.35rem .9rem;border-radius:999px;font-weight:800;letter-spacing:2px;font-size:.78rem;text-transform:uppercase}
+.hero h1{font-size:clamp(2.8rem,7.4vw,6rem);margin:1.2rem auto .8rem;max-width:14ch}
+.hero h1 em{color:var(--lime)}
+.hero p{max-width:38rem;margin:0 auto;color:var(--muted);font-size:1.15rem}
+.btns{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;margin-top:2rem}
+.btn{display:inline-block;padding:.9rem 1.4rem;border-radius:999px;font-weight:800;text-decoration:none;transition:transform .2s;border:0;cursor:pointer;font:inherit;font-weight:800}
+.btn.p{background:var(--lime);color:#0d1a08}.btn.o{border:2px solid rgba(243,239,226,.3);background:rgba(10,20,14,.4)}
+.btn:hover{transform:translateY(-3px)}
+.promise{display:flex;justify-content:center;gap:1rem 2rem;flex-wrap:wrap;margin-top:2.4rem;font-weight:800}
+.promise span::before{content:"✓ ";color:var(--sun)}
+section{padding:5rem clamp(1rem,5vw,4rem)}
+.head{max-width:44rem;margin-bottom:2.2rem}
+.kick{color:var(--sun);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.78rem}
+.head h2{font-size:clamp(2rem,4.6vw,3.3rem);margin-top:.4rem}
+.head p{color:var(--muted);margin-top:.6rem;font-size:1.05rem}
+/* tabs */
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.tab{background:var(--moss);color:var(--cream);border:1px solid rgba(166,211,107,.2);padding:.7rem 1.2rem;border-radius:999px;font:inherit;font-weight:800;cursor:pointer;transition:background .2s}
+.tab[aria-selected=true]{background:var(--lime);color:#0d1a08;border-color:transparent}
+.panel{display:none;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.panel.on{display:grid;animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.svc{background:linear-gradient(160deg,var(--fern),var(--moss));border-radius:var(--r);padding:1.5rem;border:1px solid rgba(166,211,107,.12);transition:transform .25s}
+.svc:hover{transform:translateY(-5px)}
+.svc h3{font-size:1.3rem;color:var(--lime);margin-bottom:.3rem}
+.svc p{color:var(--muted);font-size:.95rem}
+/* season dial signature */
+.season{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;background:var(--moss);border-block:1px solid rgba(166,211,107,.12)}
+.dial{position:relative;aspect-ratio:1;max-width:430px;width:100%;justify-self:center}
+.dial svg{width:100%;height:100%}
+.mseg{cursor:pointer;transition:opacity .2s}
+.mseg:hover{opacity:.85}
+.center{position:absolute;inset:27%;border-radius:50%;background:var(--pine);display:grid;place-items:center;text-align:center;padding:1rem;border:2px solid rgba(166,211,107,.25)}
+.center b{font-family:'Gelasio';font-size:clamp(1.4rem,3vw,2rem);color:var(--sun)}
+.center span{font-size:.8rem;color:var(--muted)}
+.picks{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;min-height:4rem}
+.pick{background:var(--fern);border:1px solid rgba(166,211,107,.3);padding:.45rem .9rem;border-radius:999px;font-weight:600;font-size:.92rem;animation:fade .4s}
+.small{font-size:.85rem;color:var(--muted)}
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.why div{padding:1.6rem;border-radius:var(--r);border:1px solid rgba(166,211,107,.15)}
+.why h3{color:var(--sun);font-size:1.3rem;margin-bottom:.4rem}
+.why p{color:var(--muted)}
+.quote{margin-top:2rem;padding:2rem;border-radius:var(--r);background:var(--fern);font-family:'Gelasio';font-size:clamp(1.3rem,2.6vw,1.8rem);font-style:italic}
+.quote small{display:block;font-family:'Albert Sans';font-style:normal;font-size:.9rem;color:var(--muted);margin-top:.6rem}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;counter-reset:s}
+.step{padding:1.6rem;border-radius:var(--r);background:var(--moss);position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:1rem;right:1.2rem;font-family:'Gelasio';font-size:3rem;color:rgba(166,211,107,.18)}
+.step h3{font-size:1.3rem;margin-bottom:.3rem}
+.step p{color:var(--muted)}
+/* area */
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chip{padding:.6rem 1.1rem;border-radius:999px;background:var(--moss);border:1px solid rgba(166,211,107,.25);font-weight:800;cursor:pointer;color:var(--cream);font:inherit;font-weight:800}
+.chip.on{background:var(--sun);color:#1e1500}
+#areaMsg{margin-top:1rem;font-weight:600;color:var(--lime);min-height:1.6rem}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+form{background:var(--moss);padding:1.8rem;border-radius:var(--r);display:grid;gap:.9rem}
+label{display:grid;gap:.3rem;font-weight:800;font-size:.88rem}
+input,select,textarea{font:inherit;padding:.8rem;border-radius:12px;border:1px solid rgba(166,211,107,.2);background:var(--pine);color:var(--cream)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--lime)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.fmsg{display:none;color:var(--lime);font-weight:800}
+.info{display:grid;gap:1rem;align-content:start}
+.box{background:var(--moss);padding:1.4rem;border-radius:var(--r)}
+.map{border:0;width:100%;height:260px;border-radius:var(--r);filter:hue-rotate(60deg) saturate(.7) brightness(.85)}
+footer{padding:2.4rem clamp(1rem,5vw,4rem) 6rem;border-top:1px solid rgba(166,211,107,.15);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;color:var(--muted);font-size:.9rem}
+.mcall{display:none;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:70;background:var(--sun);color:#1e1500;text-align:center;padding:1rem;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){.nav{grid-template-columns:1fr auto}.nav .l{display:none}.nav .r a:not(.call){display:none}.logo{text-align:left}.mcall{display:block}.season,.contact{grid-template-columns:1fr}.why,.steps{grid-template-columns:1fr}}
+@media(max-width:520px){.row2{grid-template-columns:1fr}.call{font-size:.82rem;padding:.5rem .8rem}.logo b{font-size:1.25rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="concept">Concept redesign prepared for Reyes Lawn Care. Not the official website.</div>
+<header><div class="nav">
+  <div class="l"><a href="#services">Services</a><a href="#seasons">Seasons</a></div>
+  <a class="logo" href="#top"><b>Reyes <i>Lawn Care</i></b><small>Round Rock · Since 1999</small></a>
+  <div class="r"><a href="#area">Service Area</a><a class="call" href="tel:+15127202929">Call or text 512-720-2929</a></div>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="blades" id="blades" aria-hidden="true"></div>
+  <div>
+    <span class="since reveal">Family owned · Round Rock &amp; Austin since 1999</span>
+    <h1 class="reveal">One call, and it's <em>taken care of.</em></h1>
+    <p class="reveal">Dependable, professional lawn care and ground maintenance at a reasonable price. When you call Reyes, you get the same people, every time.</p>
+    <div class="btns reveal"><a class="btn p" href="#quote">Get a free quote</a><a class="btn o" href="sms:+15127202929">Text us a photo of your yard</a></div>
+    <div class="promise reveal"><span>We show up.</span><span>We do it right.</span><span>We're easy to reach.</span></div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="head reveal"><span class="kick">Residential &amp; commercial</span><h2>Everything outside, handled.</h2><p>From first dig to final mulch, we handle it all.</p></div>
+  <div class="tabs reveal" role="tablist" aria-label="Service groups">
+    <button class="tab" role="tab" aria-selected="true" aria-controls="p1" id="t1">Lawn</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p2" id="t2">Beds &amp; Landscape</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p3" id="t3">Trees &amp; Cleanup</button>
+    <button class="tab" role="tab" aria-selected="false" aria-controls="p4" id="t4">Property Care</button>
+  </div>
+  <div class="panel on reveal" id="p1" role="tabpanel" aria-labelledby="t1">
+    <div class="svc"><h3>Lawn Mowing &amp; Maintenance</h3><p>Regular mowing that keeps your yard sharp all season.</p></div>
+    <div class="svc"><h3>Lawn Aeration</h3><p>Helps water and nutrients reach the roots.</p></div>
+    <div class="svc"><h3>Fertilizers / Weed Prevention</h3><p>Feed the lawn and stop weeds before they start.</p></div>
+    <div class="svc"><h3>Weed Control</h3><p>Including the weeds other companies skip.</p></div>
+  </div>
+  <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2">
+    <div class="svc"><h3>Flower Bed Cleanups</h3><p>Soil loosened and enriched, then finished with mulch.</p></div>
+    <div class="svc"><h3>Mulch &amp; Topdressing</h3><p>Mulch can cut water use by up to 50%.</p></div>
+    <div class="svc"><h3>Landscaping &amp; Native Plants</h3><p>Native plant installs that suit Central Texas.</p></div>
+    <div class="svc"><h3>Xeriscape</h3><p>Water-smart landscapes that look good in the heat.</p></div>
+  </div>
+  <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3">
+    <div class="svc"><h3>Shrub &amp; Tree Trimming</h3><p>Clean, healthy shape for shrubs and trees.</p></div>
+    <div class="svc"><h3>Leaf Removal</h3><p>We mulch leaves finely back into the lawn, and rake and bag heavier layers.</p></div>
+    <div class="svc"><h3>Debris Removal</h3><p>Storm or seasonal cleanup, hauled away.</p></div>
+  </div>
+  <div class="panel" id="p4" role="tabpanel" aria-labelledby="t4">
+    <div class="svc"><h3>Sprinkler / Irrigation Repair</h3><p>Fix leaks, heads and coverage so water goes where it should.</p></div>
+    <div class="svc"><h3>Roof &amp; Gutter Cleaning</h3><p>Clear gutters before the next big rain.</p></div>
+    <div class="svc"><h3>Power Wash, Chemical Free</h3><p>Driveways, walks and patios cleaned without harsh chemicals.</p></div>
+    <div class="svc"><h3>Fences &amp; Much More</h3><p>Not on the list? Ask us. We probably do it.</p></div>
+  </div>
+</section>
+
+<section id="seasons" class="season">
+  <div class="reveal">
+    <span class="kick">Your yard, month by month</span>
+    <h2 style="font-size:clamp(2rem,4.4vw,3rem);margin:.4rem 0 .8rem">Tap a month to plan ahead.</h2>
+    <p style="color:var(--muted)">Here are the Reyes services people in Central Texas often book at that time of year. Every yard is different, so call and we'll tell you what yours needs.</p>
+    <div class="picks" id="picks" aria-live="polite"></div>
+    <p class="small" style="margin-top:1rem">General seasonal guide only. Timing depends on your grass, weather and watering rules.</p>
+  </div>
+  <div class="dial reveal">
+    <svg viewBox="-110 -110 220 220" id="dialSvg" role="group" aria-label="Months"></svg>
+    <div class="center"><div><b id="mName">December</b><br><span>tap the ring</span></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="head reveal"><span class="kick">Why Reyes</span><h2>Same crew. Same care. Since 1999.</h2></div>
+  <div class="why">
+    <div class="reveal"><h3>The same people</h3><p>When you call Reyes, you get the same people. Owner Luis Reyes and his crew know your yard.</p></div>
+    <div class="reveal"><h3>Fast to respond</h3><p>Need it mowed in a hurry? Call or text and we'll get back to you quickly.</p></div>
+    <div class="reveal"><h3>Fair prices</h3><p>Professional, trustworthy ground maintenance at a reasonable price.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="head reveal"><span class="kick">How it works</span><h2>Three easy steps.</h2></div>
+  <div class="steps">
+    <div class="step reveal"><h3>Call, text or send the form</h3><p>Tell us what you need. Photos help.</p></div>
+    <div class="step reveal"><h3>Free quote</h3><p>We'll take a look and give you a clear, fair price.</p></div>
+    <div class="step reveal"><h3>Done right</h3><p>We show up when we say, and the job gets done right.</p></div>
+  </div>
+</section>
+
+<section id="area">
+  <div class="head reveal"><span class="kick">Proudly serving the Austin area</span><h2>Do we come to you?</h2><p>Tap your town. Not on the list? Give us a call. We probably do.</p></div>
+  <div class="chips reveal" id="chips"></div>
+  <p id="areaMsg" aria-live="polite"></p>
+</section>
+
+<section id="quote">
+  <div class="head reveal"><span class="kick">Free quote</span><h2>Let's get your yard looking right.</h2></div>
+  <div class="contact">
+    <form class="reveal" onsubmit="return demo(event)">
+      <div class="row2"><label>Name<input required autocomplete="name"></label><label>Phone<input required type="tel" autocomplete="tel"></label></div>
+      <div class="row2"><label>City<select id="citySel"></select></label><label>Property<select><option>Residential</option><option>Commercial</option></select></label></div>
+      <label>Services needed<select><option>Lawn mowing &amp; maintenance</option><option>Flower beds &amp; mulch</option><option>Leaf removal</option><option>Shrub &amp; tree trimming</option><option>Sprinkler / irrigation repair</option><option>Gutter cleaning or power washing</option><option>Landscaping / xeriscape</option><option>Something else</option></select></label>
+      <label>Message<textarea rows="4" placeholder="Yard size, what you'd like done, best time to reach you"></textarea></label>
+      <button class="btn p" type="submit">Send my quote request</button>
+      <p class="fmsg" id="fmsg">Thanks! This is a concept preview, so nothing was sent.</p>
+    </form>
+    <div class="info reveal">
+      <div class="box"><b style="font-size:1.1rem">Reyes Lawn Care</b><br>Owner: Luis Reyes<br>Call or text: <a href="tel:+15127202929">512-720-2929</a><br><span class="small">Serving Round Rock, Austin, Cedar Park, Georgetown, Leander, Pflugerville and Hutto</span></div>
+      <iframe class="map" title="Reyes Lawn Care service area map" loading="lazy" src="https://www.google.com/maps?q=Round+Rock,+TX&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div><b style="color:var(--cream)">Reyes Lawn Care</b> · Family owned since 1999<br>Round Rock &amp; North Austin, Texas</div><div>© 2026 Reyes Lawn Care · Concept preview by Phanny Sangeetham</div></footer>
+<a class="mcall" href="tel:+15127202929">Call or text · 512-720-2929</a>
+<script>
+// grass
+const bl=document.getElementById('blades');const n=innerWidth<600?40:90;
+for(let i=0;i<n;i++){const b=document.createElement('span');b.className='blade';b.style.height=(30+Math.random()*70)+'%';b.style.animationDelay=(-Math.random()*4)+'s';b.style.opacity=.35+Math.random()*.6;bl.appendChild(b)}
+// tabs
+const tabs=[...document.querySelectorAll('.tab')];
+tabs.forEach(t=>t.onclick=()=>{tabs.forEach(x=>{x.setAttribute('aria-selected',x===t);document.getElementById(x.getAttribute('aria-controls')).classList.toggle('on',x===t)});document.getElementById(t.getAttribute('aria-controls')).classList.add('in')});
+// season dial
+const M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+const plan={0:['Leaf removal','Shrub & tree trimming','Flower bed cleanups'],1:['Shrub & tree trimming','Fertilizers / weed prevention','Flower bed cleanups'],2:['Lawn mowing starts','Fertilizers / weed prevention','Mulch & topdressing'],3:['Lawn mowing','Lawn aeration','Native plant installs','Sprinkler checkup'],4:['Lawn mowing','Mulch & topdressing','Weed control'],5:['Lawn mowing','Sprinkler / irrigation repair','Xeriscape'],6:['Lawn mowing','Sprinkler / irrigation repair','Weed control'],7:['Lawn mowing','Xeriscape','Power washing'],8:['Lawn mowing','Lawn aeration','Fertilizers / weed prevention'],9:['Lawn mowing','Flower bed cleanups','Gutter cleaning'],10:['Leaf removal','Gutter cleaning','Lawn mowing'],11:['Leaf removal','Roof & gutter cleaning','Shrub & tree trimming']};
+const svg=document.getElementById('dialSvg');const ns='http://www.w3.org/2000/svg';
+const pal=['#2f5e2c','#3b6e33','#a6d36b','#8cc35a','#6fae4a','#f2c14e','#e9a93a','#df8f2e','#c9a54b','#b87a2e','#8a5a2a','#2a4a33'];
+function arc(i){const a0=(i/12)*2*Math.PI-Math.PI/2,a1=((i+1)/12)*2*Math.PI-Math.PI/2,R=100,r=62;
+ const p=(a,rr)=>[rr*Math.cos(a),rr*Math.sin(a)];const [x0,y0]=p(a0,R),[x1,y1]=p(a1,R),[x2,y2]=p(a1,r),[x3,y3]=p(a0,r);
+ return `M${x0} ${y0}A${R} ${R} 0 0 1 ${x1} ${y1}L${x2} ${y2}A${r} ${r} 0 0 0 ${x3} ${y3}Z`}
+function sel(i){document.getElementById('mName').textContent=M[i];svg.querySelectorAll('.mseg').forEach((s,j)=>{s.setAttribute('stroke',j===i?'#f3efe2':'#0a140e');s.setAttribute('stroke-width',j===i?3:1.5)});
+ const pk=document.getElementById('picks');pk.innerHTML='';plan[i].forEach(t=>{const s=document.createElement('span');s.className='pick';s.textContent=t;pk.appendChild(s)})}
+M.forEach((m,i)=>{const g=document.createElementNS(ns,'path');g.setAttribute('d',arc(i));g.setAttribute('fill',pal[i]);g.setAttribute('class','mseg');g.setAttribute('tabindex','0');g.setAttribute('role','button');g.setAttribute('aria-label',m);
+ g.addEventListener('click',()=>sel(i));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sel(i)}});svg.appendChild(g);
+ const a=((i+.5)/12)*2*Math.PI-Math.PI/2,t=document.createElementNS(ns,'text');t.setAttribute('x',81*Math.cos(a));t.setAttribute('y',81*Math.sin(a)+3.5);t.setAttribute('text-anchor','middle');t.setAttribute('font-size','10');t.setAttribute('font-weight','800');t.setAttribute('fill',i>=2&&i<=8?'#0a140e':'#f3efe2');t.setAttribute('pointer-events','none');t.textContent=m.slice(0,3);svg.appendChild(t)});
+sel(new Date(new Date().toLocaleString('en-US',{timeZone:'America/Chicago'})).getMonth());
+// area
+const towns=['Round Rock','Austin','Cedar Park','Georgetown','Leander','Pflugerville','Hutto'];
+const ch=document.getElementById('chips'),cs=document.getElementById('citySel');
+towns.forEach(t=>{const b=document.createElement('button');b.type='button';b.className='chip';b.textContent=t;b.onclick=()=>{ch.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));b.classList.add('on');document.getElementById('areaMsg').textContent=`Yes, we serve ${t}! Call or text 512-720-2929 for a free quote.`;cs.value=t};ch.appendChild(b);cs.insertAdjacentHTML('beforeend',`<option>${t}</option>`)});
+cs.insertAdjacentHTML('beforeend','<option>Somewhere else nearby</option>');
+function demo(e){e.preventDefault();document.getElementById('fmsg').style.display='block';return false}
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
